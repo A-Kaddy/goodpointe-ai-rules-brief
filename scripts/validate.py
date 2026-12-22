@@ -102,9 +102,94 @@ for i, b in enumerate(briefs[:-1]):
         elif wt.get("url") and not https(wt["url"]):
             err(f"{where} watch {j}: link must start with https://")
 
+# ---- rules.json: the standing list of current rules and guidelines ----
+RULE_TOPICS = {"business": 0, "deepseek": 1, "other": 2}
+RULE_GROUPS = {
+    "business": {"US federal", "US states", "International"},
+    "deepseek": {"DeepSeek"},
+    "other": {"AI tools and models"},
+}
+KINDS = {"law", "regulation", "order", "guidance", "policy"}
+rules = []
+try:
+    with open("rules.json", encoding="utf-8") as fh:
+        rdata = json.load(fh)
+except Exception as exc:  # noqa: BLE001
+    err(f"rules.json does not parse: {exc}")
+    rdata = None
+
+if rdata is not None:
+    rules = rdata.get("rules") if isinstance(rdata, dict) else None
+    updated = rdata.get("updated") if isinstance(rdata, dict) else None
+    if not (isinstance(updated, str) and DATE.match(updated)):
+        err("rules.json: updated must be a YYYY-MM-DD date")
+        updated = "9999-12-31"
+    if not isinstance(rules, list):
+        err('rules.json must be an object with a "rules" list')
+        rules = []
+    if not 15 <= len(rules) <= 40:
+        err(f"rules.json: expected 15 to 40 rules, found {len(rules)}")
+    ids = set()
+    last_rank = 0
+    for j, r in enumerate(rules):
+        if not isinstance(r, dict):
+            err(f"rule {j}: not an object")
+            continue
+        w = f"rule {r.get('id', j)!r}"
+        rid = r.get("id")
+        if not (isinstance(rid, str) and re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", rid)):
+            err(f"{w}: id must be kebab-case")
+        elif rid in ids:
+            err(f"{w}: id appears more than once")
+        ids.add(rid)
+        topic = r.get("topic")
+        if topic not in RULE_TOPICS:
+            err(f"{w}: unknown topic {topic!r}")
+        else:
+            if r.get("group") not in RULE_GROUPS[topic]:
+                err(f"{w}: group {r.get('group')!r} does not fit topic {topic}")
+            if RULE_TOPICS[topic] < last_rank:
+                err(f"{w}: rules must be ordered business, deepseek, other")
+            last_rank = max(last_rank, RULE_TOPICS[topic])
+        if r.get("kind") not in KINDS:
+            err(f"{w}: unknown kind {r.get('kind')!r}")
+        for field in ("title", "jurisdiction", "summary", "impact"):
+            if not (isinstance(r.get(field), str) and r[field].strip()):
+                err(f"{w}: {field} is missing")
+        if isinstance(r.get("title"), str) and len(r["title"]) > 110:
+            err(f"{w}: title is too long")
+        for field in ("effective", "changed"):
+            if r.get(field) is not None and not DATE.match(str(r[field])):
+                err(f"{w}: bad {field} date")
+        if not (isinstance(r.get("checked"), str) and DATE.match(r["checked"])):
+            err(f"{w}: checked must be a YYYY-MM-DD date")
+        elif r["checked"] > updated:
+            err(f"{w}: checked is later than the list's updated date")
+        status = r.get("status")
+        if status not in ("in_force", "upcoming"):
+            err(f"{w}: status must be in_force or upcoming")
+        elif status == "upcoming":
+            eff = r.get("effective")
+            if not (isinstance(eff, str) and DATE.match(eff)):
+                err(f"{w}: an upcoming rule needs an effective date")
+            elif eff <= updated:
+                err(f"{w}: effective date has passed, so status should be in_force")
+        links = [r.get(k) for k in ("officialUrl", "coverageUrl") if r.get(k)]
+        if not links:
+            err(f"{w}: needs an officialUrl or a coverageUrl")
+        for link in links:
+            if not https(link):
+                err(f"{w}: link must start with https://")
+        for value in r.values():
+            if isinstance(value, str) and re.search(r"<[a-zA-Z/!]", value):
+                err(f"{w}: fields must be plain text, no HTML")
+    for topic in RULE_TOPICS:
+        if not any(isinstance(r, dict) and r.get("topic") == topic for r in rules):
+            err(f"rules.json: no rules for topic {topic}")
+
 if errors:
-    print("briefs.json failed the check:")
+    print("The data check failed:")
     for e in errors:
         print(" -", e)
     sys.exit(1)
-print(f"briefs.json OK: {len(briefs) - 1} brief(s)")
+print(f"briefs.json OK: {len(briefs) - 1} brief(s); rules.json OK: {len(rules)} rule(s)")

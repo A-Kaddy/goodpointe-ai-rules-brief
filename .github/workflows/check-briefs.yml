@@ -1,7 +1,7 @@
 name: Check briefs
 on:
   push:
-    paths: ["briefs.json", "scripts/validate.py"]
+    paths: ["briefs.json", "rules.json", "scripts/validate.py"]
   workflow_dispatch:
 permissions:
   contents: read

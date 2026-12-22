@@ -4,6 +4,7 @@ Goodpointe Technology's daily brief on AI advancements, AI rules that affect a g
 
 - `index.html` is the page. It reads `briefs.json`.
 - `briefs.json` holds one entry per day, newest first.
+- `rules.json` holds the standing list of current rules and guidelines, rechecked by the daily run.
 - `AGENT.md` is the instruction file a scheduled Claude task follows each morning to add that day's brief.
 - `scripts/validate.py` checks the data file; the "Check briefs" workflow runs it on every change.
 

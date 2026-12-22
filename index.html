@@ -45,6 +45,14 @@ h1 { font-family: var(--display); font-weight: 700; font-size: 32px; line-height
 .dates button:disabled { color: #bbbbbb; cursor: default; }
 select, input[type="search"] { font: inherit; font-size: 14px; color: var(--ink); background: var(--paper); border: 1px solid #cccccc; border-radius: 2px; padding: 6px 8px; }
 
+.views { display: flex; flex-wrap: wrap; gap: 0 28px; margin-top: 18px; border-bottom: 1px solid var(--rule); }
+.views button { font: inherit; font-family: var(--display); font-size: 17px; background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 10px 0 9px; color: var(--ink); cursor: pointer; }
+.views button:hover { color: var(--blue); }
+.views button[aria-pressed="true"] { color: var(--heading); font-weight: 700; border-bottom-color: var(--blue-dark); }
+.entry .impact { margin-top: 8px; }
+.entry .impact b { color: var(--heading); font-weight: 600; }
+.entry .checked { margin-top: 6px; font-size: 12px; color: var(--muted); }
+.entry .meta .new { color: var(--blue-dark); font-weight: 600; }
 .summary { padding: 18px 0 26px; border-bottom: 1px solid var(--rule); }
 .summary p { margin: 0; }
 .summary .lead { font-size: 19px; line-height: 1.5; color: var(--heading); max-width: 46em; }
@@ -105,15 +113,20 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
       <h1>AI advancements and rules brief</h1>
       <p id="dateline">Daily brief for Goodpointe Technology</p>
     </div>
-    <div class="dates">
+    <div class="dates" id="dates">
       <button type="button" id="prev">&lsaquo; Earlier</button>
       <select id="datepick" aria-label="Brief date"></select>
       <button type="button" id="next">Later &rsaquo;</button>
     </div>
   </div>
 
+  <div class="views" role="group" aria-label="View">
+    <button type="button" data-view="brief" aria-pressed="true">Daily brief</button>
+    <button type="button" data-view="rules" aria-pressed="false">Current rules and guidelines</button>
+  </div>
+
   <div class="summary">
-    <h2 class="sumhead">Summary</h2>
+    <h2 class="sumhead" id="sumhead">Summary</h2>
     <p class="lead" id="lead">Loading the latest brief.</p>
     <ul class="points" id="points" hidden></ul>
     <p class="note" id="note" hidden></p>
@@ -135,7 +148,7 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
   <div class="cols">
     <div id="main"></div>
     <aside>
-      <h2>Upcoming dates</h2>
+      <h2 id="watchhead">Upcoming dates</h2>
       <table><tbody id="watch"></tbody></table>
       <p class="about">Each item links to the official document where one exists. Read it before acting on a summary.</p>
     </aside>
@@ -157,7 +170,12 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
     { key: "other", title: "AI advancements", empty: "Nothing notable in this brief." }
   ];
   var FLAGGED = { ban: 1, enforcement: 1 };
-  var state = { briefs: [], date: null, topic: "all", jur: "all", q: "" };
+  var RULE_SECTIONS = [
+    { key: "business", title: "AI rules for businesses" },
+    { key: "deepseek", title: "DeepSeek rules" },
+    { key: "other", title: "AI tools and models" }
+  ];
+  var state = { briefs: [], rules: [], rulesUpdated: null, rulesFailed: false, view: "brief", date: null, topic: "all", jur: "all", q: "" };
   var $ = function (id) { return document.getElementById(id); };
 
   function el(tag, cls, text) {
@@ -203,6 +221,75 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
     return box;
   }
 
+  function sources(box, it) {
+    var o = safeUrl(it.officialUrl), c = safeUrl(it.coverageUrl);
+    if (!o && !c) return;
+    var src = el("p", "src");
+    if (o) { src.appendChild(el("span", null, "Official source: ")); src.appendChild(link(it.officialName || "document", o)); }
+    if (o && c) src.appendChild(el("span", null, " \u00a0|\u00a0 "));
+    if (c) { src.appendChild(el("span", null, "Coverage: ")); src.appendChild(link(it.coverageName || "news report", c)); }
+    box.appendChild(src);
+  }
+  function daysSince(s) { var d = parseDate(s); return d ? (Date.now() - d.getTime()) / 86400000 : Infinity; }
+  function ruleEntry(r) {
+    var box = el("article", "entry");
+    box.appendChild(el("h3", null, r.title || "Untitled rule"));
+    var meta = el("p", "meta"), parts = [];
+    if (r.kind) parts.push(cap(r.kind));
+    if (r.jurisdiction) parts.push(r.jurisdiction);
+    if (parts.length) meta.appendChild(document.createTextNode(parts.join(" \u00b7 ")));
+    var when = r.status === "upcoming"
+      ? "Takes effect " + (r.effective ? fmtShort(r.effective) : "soon")
+      : "In force" + (r.effective ? " since " + fmtShort(r.effective) : "");
+    if (parts.length) meta.appendChild(document.createTextNode(" \u00b7 "));
+    meta.appendChild(el("span", r.status === "upcoming" ? "flag" : null, when));
+    if (r.changed && daysSince(r.changed) < 8) {
+      meta.appendChild(document.createTextNode(" \u00b7 "));
+      meta.appendChild(el("span", "new", "Updated " + fmtShort(r.changed)));
+    }
+    box.appendChild(meta);
+    if (r.summary) box.appendChild(el("p", null, r.summary));
+    if (r.impact) {
+      var imp = el("p", "impact");
+      imp.appendChild(el("b", null, "For Goodpointe: "));
+      imp.appendChild(document.createTextNode(r.impact));
+      box.appendChild(imp);
+    }
+    sources(box, r);
+    if (r.checked) box.appendChild(el("p", "checked", "Last checked " + fmtShort(r.checked)));
+    return box;
+  }
+  function ruleMatches(r) {
+    if (state.topic !== "all" && r.topic !== state.topic) return false;
+    if (state.jur !== "all" && r.jurisdiction !== state.jur) return false;
+    if (state.q) {
+      var hay = [r.title, r.summary, r.impact, r.jurisdiction, r.kind, r.group, r.officialName, r.coverageName].join(" ").toLowerCase();
+      if (hay.indexOf(state.q) === -1) return false;
+    }
+    return true;
+  }
+  function renderRules() {
+    var main = $("main");
+    main.textContent = "";
+    RULE_SECTIONS.forEach(function (s) {
+      if (state.topic !== "all" && state.topic !== s.key) return;
+      var all = state.rules.filter(function (r) { return r.topic === s.key; });
+      var shown = all.filter(ruleMatches);
+      if (state.q && !shown.length) return;
+      var sec = el("section"), h = el("h2", null, s.title);
+      if (shown.length) h.appendChild(el("small", null, count(shown.length)));
+      sec.appendChild(h);
+      var lastGroup = null;
+      shown.forEach(function (r) {
+        if (s.key === "business" && r.group && r.group !== lastGroup) { sec.appendChild(el("p", "day", r.group)); lastGroup = r.group; }
+        sec.appendChild(ruleEntry(r));
+      });
+      if (!shown.length) sec.appendChild(el("p", "none", state.rulesFailed ? "The rules list could not be loaded. Reload the page to try again." : (all.length ? "No rules match the current filters." : "Nothing listed yet.")));
+      main.appendChild(sec);
+    });
+    if (!main.childNodes.length) main.appendChild(el("p", "none", "No current rule matches that search. Try a shorter word or clear the filters."));
+  }
+
   function matches(it) {
     if (state.topic !== "all" && it.topic !== state.topic) return false;
     if (state.jur !== "all" && it.jurisdiction !== state.jur) return false;
@@ -223,6 +310,19 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
     points.textContent = "";
     var list = b && Array.isArray(b.summary) ? b.summary.filter(function (s) { return typeof s === "string" && s.trim(); }) : [];
     list.forEach(function (s) { points.appendChild(el("li", null, s)); });
+    var rulesView = state.view === "rules";
+    $("dates").hidden = rulesView;
+    $("dates").style.display = rulesView ? "none" : "";
+    $("sumhead").textContent = rulesView ? "About this list" : "Summary";
+    $("watchhead").textContent = rulesView ? "Taking effect soon" : "Upcoming dates";
+    $("q").placeholder = rulesView ? "Search current rules" : "Search all briefs";
+    document.querySelector('.tabs button[data-topic="other"]').textContent = rulesView ? "AI tools and models" : "AI advancements";
+    if (rulesView) {
+      points.hidden = true; note.hidden = true;
+      $("dateline").textContent = state.rulesUpdated ? "Last updated " + fmtLong(state.rulesUpdated) : "Current rules and guidelines";
+      $("lead").textContent = "The AI rules and guidelines that apply to Goodpointe today: those in force, and those enacted and about to take effect. The list is rechecked every morning and updated when a rule is added, changed or withdrawn.";
+      return;
+    }
     points.hidden = !list.length;
     if (!b) {
       $("dateline").textContent = "Daily brief for Goodpointe Technology";
@@ -236,6 +336,7 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
   }
 
   function renderMain() {
+    if (state.view === "rules") { renderRules(); return; }
     var main = $("main");
     main.textContent = "";
     if (state.q) {
@@ -277,9 +378,13 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
     body.textContent = "";
     var b = current();
     var rows = b && Array.isArray(b.watch) ? b.watch.slice() : [];
+    if (state.view === "rules") {
+      rows = state.rules.filter(function (r) { return r.status === "upcoming"; })
+        .map(function (r) { return { date: r.effective, text: r.title, url: r.officialUrl || r.coverageUrl }; });
+    }
     rows.sort(function (x, y) { return String(x.date || "9999").localeCompare(String(y.date || "9999")); });
     if (!rows.length) {
-      var tr0 = el("tr"), td0 = el("td", null, "No dates listed in this brief.");
+      var tr0 = el("tr"), td0 = el("td", null, state.view === "rules" ? "Nothing scheduled to take effect." : "No dates listed in this brief.");
       td0.style.color = "var(--muted)";
       tr0.appendChild(td0); body.appendChild(tr0);
       return;
@@ -305,7 +410,8 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
     $("prev").disabled = i === -1 || i >= state.briefs.length - 1;
 
     var jur = $("jur"), seen = {};
-    state.briefs.forEach(function (b) { (b.items || []).forEach(function (it) { if (it.jurisdiction) seen[it.jurisdiction] = 1; }); });
+    if (state.view === "rules") state.rules.forEach(function (r) { if (r.jurisdiction) seen[r.jurisdiction] = 1; });
+    else state.briefs.forEach(function (b) { (b.items || []).forEach(function (it) { if (it.jurisdiction) seen[it.jurisdiction] = 1; }); });
     jur.textContent = "";
     var all = el("option", null, "All"); all.value = "all"; jur.appendChild(all);
     Object.keys(seen).sort().forEach(function (j) { var o = el("option", null, j); o.value = j; jur.appendChild(o); });
@@ -332,7 +438,25 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
     });
   });
 
+  document.querySelectorAll(".views button").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      state.view = btn.dataset.view;
+      state.jur = "all";
+      document.querySelectorAll(".views button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === btn)); });
+      render();
+    });
+  });
+
   render();
+  fetch("rules.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error("status " + r.status); return r.json(); })
+    .then(function (data) {
+      var order = { "business": 0, "deepseek": 1, "other": 2 };
+      state.rules = (data && Array.isArray(data.rules) ? data.rules : []).filter(function (r) { return r && r.title && order[r.topic] != null; });
+      state.rulesUpdated = data && parseDate(data.updated) ? data.updated : null;
+      if (state.view === "rules") render();
+    })
+    .catch(function () { state.rulesFailed = true; if (state.view === "rules") render(); });
   fetch("briefs.json", { cache: "no-store" })
     .then(function (r) { if (!r.ok) throw new Error("status " + r.status); return r.json(); })
     .then(function (data) {
