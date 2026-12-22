@@ -102,11 +102,11 @@ Field rules:
 
 ## Step 4: store
 
-1. `git pull` so you have the latest `briefs.json`.
+1. The checkout may not be on a branch. Run `git fetch origin main && git checkout -B main origin/main` so you are on `main` with the latest `briefs.json`.
 2. Insert today's brief as the FIRST element of the `briefs` list. Keep every earlier brief unchanged, and keep the placeholder entry as the last element. If a brief with today's date already exists, replace that one entry instead of adding a second.
 3. Run `python3 scripts/validate.py`. Fix your brief until it passes.
 4. Run `git diff --stat` and confirm only `briefs.json` changed.
-5. Commit with the message `Brief YYYY-MM-DD` and push to the default branch. If the push is rejected, `git pull --rebase` and push once more.
+5. Commit with the message `Brief YYYY-MM-DD` and push with `git push origin HEAD:main`. If the push is rejected, run `git pull --rebase origin main` and push once more.
 6. If the push still fails, do not try other ways of publishing. Put the full brief in your final reply.
 
 ## Final reply
