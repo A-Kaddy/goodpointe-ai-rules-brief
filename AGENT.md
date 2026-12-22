@@ -85,6 +85,10 @@ One JSON object in exactly this shape. Leave out optional fields rather than lea
 {
   "date": "YYYY-MM-DD",
   "topLine": "One or two plain sentences on the most important thing today for Goodpointe.",
+  "summary": [
+    "Three to five short key points, one sentence each.",
+    "Cover the day across rules, DeepSeek and AI advancements."
+  ],
   "note": "Optional. Caveats such as a widened time window or sources that could not be reached.",
   "deepseekStanding": "One sentence on the current standing situation for DeepSeek restrictions, shown when there are no new DeepSeek items.",
   "items": [
@@ -110,6 +114,7 @@ One JSON object in exactly this shape. Leave out optional fields rather than lea
 Field rules:
 
 - `date`: today's date in Central time. Get it with `TZ=America/Chicago date +%F`.
+- `summary`: three to five key points shown at the top of the page, each one plain sentence of at most 30 words. Write them last, from the finished items: what happened and why it matters to Goodpointe. Include a DeepSeek point (say "no new DeepSeek action" if so) and at least one AI advancement when there is one. Do not repeat the `topLine` word for word.
 - `topic`: exactly `business`, `deepseek` or `other`.
 - `jurisdiction`: a consistent short label: `US federal`, `Minnesota`, another US state by name, `EU`, `UK`, `Canada`, `China`, `Global`, or a country name.
 - `type`: exactly one of `law`, `guidance`, `enforcement`, `ban`, `court`, `policy`, `news`.
@@ -121,7 +126,7 @@ Field rules:
 
 Do this after the draft brief is complete and before storing it. Its job is to catch what the first pass missed or got wrong, so treat the draft as someone else's work. If you have a tool for starting a subagent, give this whole section and the draft to a fresh subagent and apply what it reports; otherwise do it yourself as a separate pass.
 
-1. **Missed stories.** Build a fresh list of the day's main headlines without looking at the draft: fetch the Google News feeds for `artificial+intelligence+regulation`, `artificial+intelligence+law`, `AI+government`, `DeepSeek` and `AI+model+release`, and run two broad web searches for today's AI policy news and today's AI news. Write down the 12 most widely covered stories. For each one that is not in the draft, decide: add it (confirm it from a page you open, as in Step 2), or leave it out because it fails the relevance test or is outside the window. A story covered by three or more outlets that affects governments, software vendors, DeepSeek or major AI models should be in the brief.
+1. **Missed stories.** Build a fresh list of the day's main headlines without looking at the draft: fetch the Google News feeds for `artificial+intelligence+regulation`, `artificial+intelligence+law`, `AI+government`, `DeepSeek` and `AI+model+release`, and run two broad web searches for today's AI policy news and today's AI news. Write down the 8 most widely covered stories. For each one that is not in the draft, decide: add it (confirm it from a page you open, as in Step 2), or leave it out because it fails the relevance test or is outside the window. A story covered by three or more outlets that affects governments, software vendors, DeepSeek or major AI models should be in the brief.
 2. **Fact check.** For every item in the draft, reopen its source page and check each specific claim in the headline and summary against it: dates, amounts, vote counts, names of laws and agencies, and who did what. Correct anything the page does not support. Remove any claim you cannot find on a page you opened.
 3. **Outdated status.** For every item about something still moving (a bill, a lawsuit, a proposed rule, a pending order), search for news from the last 24 hours on it and update the summary to the newest confirmed status.
 4. **Limits and order.** Re-apply the item limits. If there are too many, keep the items that matter most to a government software vendor. Put the most important item first within each topic.

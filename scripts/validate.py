@@ -55,6 +55,11 @@ for i, b in enumerate(briefs[:-1]):
     # Briefs written after the review pass was introduced must record it.
     if d >= "2026-12-23" and "Review pass:" not in str(b.get("note", "")):
         err(f'{where}: note must end with the "Review pass: ..." sentence from Step 3b')
+    points = b.get("summary")
+    if d >= "2026-12-23" or points is not None:
+        if not (isinstance(points, list) and 3 <= len(points) <= 5
+                and all(isinstance(p, str) and p.strip() for p in points)):
+            err(f"{where}: summary must be a list of 3 to 5 sentences")
     items = b.get("items")
     if not isinstance(items, list):
         err(f"{where}: items must be a list")
