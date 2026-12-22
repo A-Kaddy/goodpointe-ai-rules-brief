@@ -1,3 +1,166 @@
-{"briefs":[
-{"date":"0000-00-00","placeholder":true}
-]}
+{
+ "briefs": [
+  {
+   "date": "2026-12-22",
+   "topLine": "The White House AI task force says existing federal laws already cover AI harms and agencies should enforce them, signaling enforcement under current law rather than new federal AI rules for vendors. Kansas became the third state this month to declare an emergency over AI-powered attacks on its unemployment system.",
+   "summary": [
+    "A 19-page White House Super Intelligence Force memo lists federal laws agencies can use against AI harms, including FTC action on unsupported AI claims.",
+    "Kansas declared a disaster emergency after an AI-driven breach of its unemployment system; over 30 states have been hit by similar attacks.",
+    "The House passed an AI chip export-control package 331-0, sending it to President Trump, and China's top legislature will deliberate a draft AI law Dec. 28-31.",
+    "No new DeepSeek government action today; a report says its newest Flash model can break into some web apps in under five minutes.",
+    "Anthropic released Claude Opus 5.6 and Sonnet 5.6, and OpenAI launched a cyber-defense model and an invitation-only program for its newest model."
+   ],
+   "note": "Window: roughly the last 24 to 48 hours (Dec. 21-22, 2026). Skipped: congress.gov and thehill.com returned 403 (used Roll Call and CNBC instead); china.org.cn and Beijing Review returned 503 (used the Belt and Road Portal's Xinhua copy); the Illinois General Assembly site returned 403 (used Fox 32 and a Norton Rose Fulbright summary). No official copy of the White House task force memo was found online, so that item cites AP coverage only. Agent Reach was not used: its install step was blocked by the run's permission controls. Review pass: checked 8 headlines, added 4, corrected 4, removed 0.",
+   "deepseekStanding": "DeepSeek remains barred for federal civilian agencies under an October 2026 DHS order that also covers third-party products built on DeepSeek, and for defense contractors since October; a Senate proposal to extend the defense ban to other Chinese AI firms stalled with the fiscal 2027 defense bill.",
+   "items": [
+    {
+     "topic": "business",
+     "headline": "White House AI task force says existing laws already cover AI harms",
+     "summary": "A 19-page memo prepared by FTC Chairman Andrew Ferguson for the White House Super Intelligence Force lists existing federal authorities agencies can use against AI risks, including FTC action on false, misleading or unsubstantiated claims about AI performance, safety or efficacy, while leaving room for new authorities later. For a government software vendor, the near-term federal risk comes from enforcement of existing consumer-protection and fraud laws, so claims about ICON's AI features should be accurate and backed by evidence.",
+     "jurisdiction": "US federal",
+     "type": "guidance",
+     "coverageName": "Associated Press via WSLS",
+     "coverageUrl": "https://www.wsls.com/news/politics/2026/12/22/under-pressure-on-ai-trump-task-force-says-in-new-memo-it-already-has-tools-to-protect-americans/",
+     "date": "2026-12-22"
+    },
+    {
+     "topic": "business",
+     "headline": "Kansas declares disaster emergency after AI-powered attack on its unemployment system",
+     "summary": "Kansas Gov. Laura Kelly declared a state of disaster emergency on Dec. 21 after an AI agent got into the state's unemployment insurance system and obtained some personal information of claimants who filed between July 1, 2018 and Dec. 9; Kansas follows Maryland and Missouri this month, and the proclamation says over 30 states have been hit by AI-powered attacks on unemployment systems. For a government software vendor, AI-driven attacks on public systems are now a live threat, so agencies will expect stronger security, monitoring and incident-response commitments in contracts.",
+     "jurisdiction": "Kansas",
+     "type": "policy",
+     "coverageName": "GovTech",
+     "coverageUrl": "https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency",
+     "date": "2026-12-21"
+    },
+    {
+     "topic": "business",
+     "headline": "Congress sends AI chip export-control package to President Trump",
+     "summary": "The House voted 331-0 on Dec. 21 to pass a Senate package combining the AI OVERWATCH Act, the Chip Security Act and the MATCH Act; it requires licenses to export powerful AI chips to countries of concern, pushes allied suppliers to keep chipmaking equipment from China and codifies controls on remotely accessible chips. Trump has not said whether he will sign it, chip stocks fell on Dec. 22, and the curbs could affect AI hardware supply and cloud costs for software vendors over time.",
+     "jurisdiction": "US federal",
+     "type": "law",
+     "coverageName": "Roll Call",
+     "coverageUrl": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+     "date": "2026-12-21"
+    },
+    {
+     "topic": "business",
+     "headline": "China's top legislature to deliberate a draft AI law at Dec. 28-31 session",
+     "summary": "The Council of Chairpersons of China's NPC Standing Committee decided on Dec. 21 that lawmakers will deliberate a proposal on a draft artificial intelligence law at the Dec. 28-31 session; the text has not been published. Vendors with Asian clients or staff should watch for obligations on AI providers and data handling once the draft is released.",
+     "jurisdiction": "China",
+     "type": "law",
+     "coverageName": "Xinhua via Belt and Road Portal",
+     "coverageUrl": "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html",
+     "date": "2026-12-28"
+    },
+    {
+     "topic": "business",
+     "headline": "Pennsylvania AI ad disclosure law takes effect",
+     "summary": "Pennsylvania's Artificial Intelligence Deceptive Advertising Act (Act 99 of 2026) took effect Dec. 21, requiring advertisers to clearly disclose AI-generated or significantly AI-modified images, video or audio when it creates a false impression about the goods or services advertised, with fines of up to US$3,000 enforced by the attorney general or district attorneys. A government software vendor using AI-made visuals or demos in its marketing should label them or make sure they do not misrepresent what the product does.",
+     "jurisdiction": "Pennsylvania",
+     "type": "law",
+     "coverageName": "The Next Web",
+     "coverageUrl": "https://thenextweb.com/news/pennsylvania-ai-ads-label-law-act-99",
+     "date": "2026-12-21"
+    },
+    {
+     "topic": "business",
+     "headline": "Illinois frontier AI safety law takes effect Jan. 1",
+     "summary": "Illinois's Artificial Intelligence Safety Measures Act (SB 315) takes effect Jan. 1, 2027, first requiring large frontier developers (over US$500 million in revenue) to file disclosure statements, with published safety frameworks and annual third-party audits starting Jan. 1, 2028. It applies to the model makers, not to companies like Goodpointe, but it adds transparency obligations on the vendors whose models government software products build on.",
+     "jurisdiction": "Illinois",
+     "type": "law",
+     "coverageName": "Norton Rose Fulbright",
+     "coverageUrl": "https://www.nortonrosefulbright.com/en/insights/publications/2026/07/illinois-enacts-artificial-intelligence-safety-measures-act",
+     "date": "2027-01-01"
+    },
+    {
+     "topic": "deepseek",
+     "headline": "Report says DeepSeek's newest model can break into some web apps in under five minutes",
+     "summary": "The Information reported on Dec. 21 that an evaluation by cybersecurity AI startup Thoughtful found the open-weight DeepSeek V4.1 Flash could find and exploit vulnerabilities to break into some web applications and steal data in under five minutes, at a cost of less than 25 cents. Cheap, freely downloadable attack tools raise the security bar for SaaS vendors hosting government data and strengthen the case for keeping DeepSeek out of their own AI supply chain.",
+     "jurisdiction": "China",
+     "type": "news",
+     "coverageName": "The Information",
+     "coverageUrl": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes",
+     "date": "2026-12-21"
+    },
+    {
+     "topic": "deepseek",
+     "headline": "DeepSeek's newest Flash model takes the top three spots on OpenRouter",
+     "summary": "TechNode reports that DeepSeek V4.1 Flash 1214 processed 110 trillion tokens in its first week on OpenRouter, and that three DeepSeek models together took nearly 56% of the platform's tokens from Dec. 14 to 20. This growing use of cheap Chinese models makes it more important for government software vendors to confirm that no DeepSeek model sits anywhere in their AI supply chain, given existing federal bans.",
+     "jurisdiction": "China",
+     "type": "news",
+     "coverageName": "TechNode",
+     "coverageUrl": "https://technode.com/2026/12/21/deepseek-sweeps-top-three-spots-on-openrouter-as-latest-flash-model-hits-110-trillion-tokens-in-first-week/"
+    },
+    {
+     "topic": "deepseek",
+     "headline": "DeepSeek reportedly plans to charge app and website users for the first time",
+     "summary": "TechNode, citing Yicai, reports that DeepSeek plans pay-as-you-go charges for its website and mobile app, with free users keeping a usage allowance and paid pricing expected to match its developer API rates; DeepSeek has not announced pricing. The change does not alter existing US government bans, so government software vendors should still keep DeepSeek apps and models out of their tools and staff workflows.",
+     "jurisdiction": "China",
+     "type": "news",
+     "coverageName": "TechNode",
+     "coverageUrl": "https://technode.com/2026/12/22/deepseek-reportedly-plans-to-charge-consumers-for-the-first-time/",
+     "date": "2026-12-22"
+    },
+    {
+     "topic": "other",
+     "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+     "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec. 21 with gains in coding, analysis and vision, at unchanged prices (Opus US$4/US$20 and Sonnet US$2/US$10 per million input/output tokens), available through AWS, Google Cloud and Microsoft Foundry. Stronger models at the same price make it cheaper to add AI analysis and coding help to products like ICON through cloud platforms agencies already use.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "Anthropic",
+     "officialUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "date": "2026-12-21"
+    },
+    {
+     "topic": "other",
+     "headline": "OpenAI launches GPT-6.2 Cyber for exploit finding and patching",
+     "summary": "OpenAI introduced GPT-6.2 Cyber on Dec. 21, a model for finding exploits, patching the bugs behind them and analyzing binaries and firmware, offered to select customers through its Daybreak program, including via Amazon Bedrock. Attackers and defenders now have more capable automated vulnerability tools, which raises the security bar for SaaS vendors hosting government data.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "OpenAI",
+     "officialUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+     "date": "2026-12-21"
+    },
+    {
+     "topic": "other",
+     "headline": "OpenAI limits its newest model, GPT-Ada, to an invitation-only program",
+     "summary": "OpenAI launched Voyager on Dec. 21, giving a small group of companies and researchers access to GPT-Ada, a new model with capabilities not broadly available, which OpenAI says warrant particular care. Frontier capabilities increasingly reach a few large partners first, so smaller vendors may wait longer to get the newest models.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "OpenAI",
+     "officialUrl": "https://openai.com/index/voyager/",
+     "coverageName": "CNBC",
+     "coverageUrl": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+     "date": "2026-12-21"
+    },
+    {
+     "topic": "other",
+     "headline": "Google DeepMind tests a security agent that checks AI agent actions before they run",
+     "summary": "Google DeepMind shared an early assessment on Dec. 22 of a built-in security oversight agent that inspects AI agent actions before they run; in testing it cut successful prompt injections roughly threefold while letting nearly 99% of actions proceed. Checks before an agent acts are becoming a standard safeguard that public-sector buyers may expect from vendors that add AI agents to their products.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "Google",
+     "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+     "date": "2026-12-22"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-28",
+     "text": "China's NPC Standing Committee session opens (through Dec. 31) and deliberates a proposal for a draft AI law.",
+     "url": "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Illinois Artificial Intelligence Safety Measures Act takes effect; large frontier developers must file disclosure statements.",
+     "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/07/illinois-enacts-artificial-intelligence-safety-measures-act"
+    }
+   ]
+  },
+  {
+   "date": "0000-00-00",
+   "placeholder": true
+  }
+ ]
+}
