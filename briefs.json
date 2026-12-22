@@ -1,3 +1,114 @@
 {"briefs":[
+{
+  "date": "2026-12-22",
+  "topLine": "Several state AI laws take effect on January 1, including Colorado's rewritten law covering automated decisions in government services, while a new White House task force memo says federal agencies will police AI under existing laws rather than new rules. Congress has also sent a broad AI chip export-control bill to the President.",
+  "note": "The last 24 hours were thin, so the window was widened to 72 hours, and a few major items from December 11 to 17 that are still developing are included and dated in their summaries. All three feeds responded: the Federal Register search and the European Commission feed had nothing new on AI rules in the window, and Google News supplied most leads. Congress.gov, the Rhode Island Attorney General's site and the Federal Register page for the DeepSeek order blocked automated reading, so those items carry coverage links without the official document. No new Minnesota, UK or Canadian AI rule was found. The task force memo is reported by the Associated Press from a copy obtained before public release; the official text was not found.",
+  "deepseekStanding": "DeepSeek remains barred from US federal civilian agency systems under a Department of Homeland Security order made public in October 2026, which also reaches third-party products built on it, and defense contractors have been forbidden to use DeepSeek models since October.",
+  "items": [
+    {
+      "topic": "business",
+      "headline": "White House AI task force says it will enforce existing laws rather than write new rules",
+      "summary": "The Associated Press reports that a 19-page legal memorandum from the White House Super Intelligence Force, prepared under FTC Chairman Andrew Ferguson and released Tuesday, sets out how agencies will use current law against four AI risks: harms to children and families, fraud and financial crime, cyberattacks on critical infrastructure, and national security threats. For a vendor selling to governments, the practical point is that claims about an AI feature's performance, safety or effectiveness can be pursued by the FTC as deception today, so marketing and contract language about AI in ICON should be accurate and supportable.",
+      "jurisdiction": "US federal",
+      "type": "policy",
+      "coverageName": "Associated Press via KSTP 5 Eyewitness News",
+      "coverageUrl": "https://kstp.com/ap-top-news/ap-top-news-us-headlines/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/"
+    },
+    {
+      "topic": "business",
+      "headline": "Colorado's rewritten AI law and four other state AI laws start January 1",
+      "summary": "CFO Dive reports that five state AI laws take effect January 1: Colorado SB 26-189 on automated decision-making, California SB 951 on layoff notices tied to AI, Illinois SB 315 and New York's RAISE Act on frontier model developers, and Washington HB 2225 on companion chatbots. Colorado's is the one to check, because it covers technology that materially influences decisions about government services and requires developers to give deployers technical documentation, so a Colorado public agency using an AI-driven feature may ask its vendor for that documentation.",
+      "jurisdiction": "Colorado",
+      "type": "law",
+      "officialName": "Colorado General Assembly",
+      "officialUrl": "https://leg.colorado.gov/bills/sb26-189",
+      "coverageName": "CFO Dive",
+      "coverageUrl": "https://www.cfodive.com/news/5-state-ai-laws-watch-2027-technology-regulation-cyber/886535/",
+      "date": "2027-01-01"
+    },
+    {
+      "topic": "business",
+      "headline": "Four states sue major AI developers, including DeepSeek, over high-risk AI",
+      "summary": "On December 16 the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico sued OpenAI, Meta, Anthropic, Google, SpaceX, DeepSeek, Alibaba, Moonshot and Z.ai in federal court in Rhode Island, seeking an injunction that would require independent safety assessors and pause advanced model releases until a monitor approves; they seek no financial penalties. The suit targets model developers, not companies that build on their models, but a court-ordered pause or new conditions could affect which models are available to software vendors and on what terms.",
+      "jurisdiction": "Rhode Island",
+      "type": "court",
+      "coverageName": "Education Week (Associated Press)",
+      "coverageUrl": "https://www.edweek.org/technology/4-states-sue-ai-companies-seek-safety-measures-before-release-of-high-risk-tech/2026/12"
+    },
+    {
+      "topic": "business",
+      "headline": "FTC: Google to pay record 1 billion dollars for turning Gemini on by default for children",
+      "summary": "On December 16 the FTC announced a proposed order requiring Google to pay 1 billion dollars, delete children's data collected through Gemini, and give parents and schools a way to use Search without AI chat, after alleging it enabled the chatbot by default for under-13 accounts without proper notice and consent; a federal judge must still approve the order. The lesson for any vendor is that switching on AI features by default for public-sector customers without clear notice and an off switch is now an enforcement risk.",
+      "jurisdiction": "US federal",
+      "type": "enforcement",
+      "officialName": "Federal Trade Commission",
+      "officialUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    },
+    {
+      "topic": "business",
+      "headline": "Presidential cyber memorandum sets 60 and 120 day fix deadlines and eyes funding conditions",
+      "summary": "A national security memorandum signed December 11 directs federal civilian agencies to inventory internet-facing systems, fix high-impact systems within 60 days and low-impact systems within 120 days, and look for ways to condition federal funding on minimum cybersecurity practices for critical infrastructure, while mobilizing state and local governments. Goodpointe's city and county clients may face new cybersecurity conditions on federal grants, which would flow down as security questions and requirements for their cloud software vendors.",
+      "jurisdiction": "US federal",
+      "type": "policy",
+      "officialName": "The White House",
+      "officialUrl": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/"
+    },
+    {
+      "topic": "deepseek",
+      "headline": "Defense contractors already barred from DeepSeek; wider limits on Chinese AI for all federal contractors proposed",
+      "summary": "Nextgov reported on December 17 that defense contractors have been forbidden to use DeepSeek models since October, that the Senate version of the 2027 defense bill would extend the ban to Moonshot, Alibaba, Zhipu and others, and that a November 20 House committee report urges keeping all China-developed models out of federal systems and federal contract work, starting with the largest contractors; these wider steps are proposals, not law. A vendor selling to governments should keep DeepSeek and other China-developed models, including open-weight ones inside third-party tools, out of its products and development work and be ready to state that in bids.",
+      "jurisdiction": "US federal",
+      "type": "policy",
+      "officialName": "House Committee on Homeland Security",
+      "officialUrl": "https://homeland.house.gov/2026/11/20/chairmen-garbarino-moolenaar-release-joint-investigative-report-urging-removal-of-prc-open-weight-models-from-federal-systems-high-risk-critical-infrastructure/",
+      "coverageName": "Nextgov/FCW",
+      "coverageUrl": "https://www.nextgov.com/defense/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417873/"
+    },
+    {
+      "topic": "other",
+      "headline": "Congress sends AI chip export-control package to the President on a 331-0 House vote",
+      "summary": "The House passed the Export Controls Modernization Act 331-0 on December 21 after unanimous Senate passage; it bars export licenses to China for the most advanced AI chips, tightens rules on renting such chips through cloud providers, and requires tracking of advanced chips shipped abroad, and the White House has not said whether the President will sign. It places no direct duty on a software company like Goodpointe, but it signals a harder line on Chinese AI that is likely to keep shaping what government buyers will accept.",
+      "jurisdiction": "US federal",
+      "type": "law",
+      "coverageName": "ABC News",
+      "coverageUrl": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+      "topic": "other",
+      "headline": "Mistral releases Mistral 5 open-weight models that can run on a single GPU",
+      "summary": "On December 17 Mistral released preview versions of Mistral 5 Nano and Mistral 5 Flash, open-weight models built with NVIDIA, priced from about 0.10 dollars per million input tokens, with the smaller model able to run on one GPU. This gives software companies a capable non-Chinese open-weight option to host themselves, which helps where government clients want data kept in a controlled environment; the license is free unless a company earns substantial revenue from the models, so the terms need checking before commercial use.",
+      "jurisdiction": "Global",
+      "type": "news",
+      "officialName": "Mistral AI",
+      "officialUrl": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "topic": "other",
+      "headline": "Google releases real-time voice and video models for developers",
+      "summary": "On December 16 Google released Gemini Live 1, a voice agent model supporting more than 70 languages, and Gemini Live Duplex 1, its first model that can watch, listen and speak at the same time, both available to developers through Google AI Studio and its APIs. This makes hands-free, spoken assistants practical inside software, for example for field crews recording road conditions by voice and camera, subject to the same data-handling checks as any AI service.",
+      "jurisdiction": "Global",
+      "type": "news",
+      "officialName": "Google",
+      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "topic": "other",
+      "headline": "FTC and Justice Department: AI talent-and-license deals need merger filings",
+      "summary": "On December 17 the FTC and Justice Department issued a joint policy statement saying reverse acquihires, where a large company licenses a startup's technology and hires its key staff instead of buying it, are generally reportable under the Hart-Scott-Rodino premerger rules. For a software company this mainly matters as supplier risk: deals that hollow out an AI provider will now get antitrust review and a 30-day waiting period, which may slow sudden changes to the AI services a product depends on.",
+      "jurisdiction": "US federal",
+      "type": "guidance",
+      "officialName": "Federal Trade Commission",
+      "officialUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires"
+    }
+  ],
+  "watch": [
+    {
+      "date": "2027-01-01",
+      "text": "Colorado SB 26-189 developer documentation duties begin; California, Illinois, New York and Washington AI laws also take effect.",
+      "url": "https://leg.colorado.gov/bills/sb26-189"
+    }
+  ]
+}
+,
 {"date":"0000-00-00","placeholder":true}
 ]}
