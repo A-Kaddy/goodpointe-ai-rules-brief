@@ -1,3 +1,53 @@
-{"briefs":[
-{"date":"0000-00-00","placeholder":true}
-]}
+{
+ "briefs": [
+  {
+   "date": "2026-12-22",
+   "topLine": "The FTC's record $1 billion COPPA settlement with Google over Gemini shows regulators will penalize AI features switched on by default for children, which matters for any vendor selling to schools and local governments.",
+   "note": "Quiet 72-hour window. Official FTC and Reuters pages blocked automated access, so the Google item links to coverage only. No new DeepSeek action was confirmed today. No AI advancement item could be confirmed from a page opened this run. Agent Reach was not used.",
+   "deepseekStanding": "The US Department of Homeland Security ordered federal civilian agencies in October 2026 to stop buying and remove DeepSeek products, including third-party products built on its technology, and no new action was confirmed today.",
+   "items": [
+    {
+     "topic": "business",
+     "headline": "Google to pay record $1 billion in FTC settlement over Gemini and children's data",
+     "summary": "The FTC alleges Google made Gemini available to children under 13 without adequate parental notice or consent. In the proposed settlement, filed in a California federal court and awaiting approval, Google must let schools and parents turn off AI features, may not charge extra for non-AI search, and must follow new rules for children's data collected through Gemini. For a vendor selling to schools and governments, AI features that are on by default need opt-out controls and clear consent handling.",
+     "jurisdiction": "US federal",
+     "type": "enforcement",
+     "officialName": "Federal Trade Commission",
+     "coverageName": "Tech Startups",
+     "coverageUrl": "https://techstartups.com/2026/12/16/google-to-pay-record-1-billion-in-ftc-settlement-let-schools-opt-out-of-ai-mode-and-other-ai-features/",
+     "date": "2026-12-16"
+    },
+    {
+     "topic": "business",
+     "headline": "Senate passes package of AI chip and model-theft export bills; House vote expected",
+     "summary": "The Senate passed S.6088 by unanimous consent on December 20. It combines the AI Overwatch, Chip Security and MATCH Acts and the BLADE Act, and it raises export-control penalties. If the House passes it and the President signs, hardware costs and cloud AI supply could shift for a cloud vendor, though the bill does not regulate software sold to governments directly.",
+     "jurisdiction": "US federal",
+     "type": "law",
+     "coverageName": "The Next Web",
+     "coverageUrl": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    },
+    {
+     "topic": "business",
+     "headline": "NIST seeks input on forensic practices for deepfake detection",
+     "summary": "NIST published a request for information on the operational challenges AI-driven deepfakes create for forensic examiners, including detection limits and tools. Comments are open until February 16, 2027, and vendors with media or imagery evidence workflows can shape future federal guidelines.",
+     "jurisdiction": "US federal",
+     "type": "guidance",
+     "officialName": "NIST, Federal Register",
+     "officialUrl": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+     "date": "2027-02-16"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2027-02-16",
+     "text": "Comments due on NIST request for information on forensic practices in deepfake detection",
+     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection"
+    }
+   ]
+  },
+  {
+   "date": "0000-00-00",
+   "placeholder": true
+  }
+ ]
+}
