@@ -12,7 +12,7 @@ News from roughly the last 24 hours. Stretch to 72 hours if the last day is quie
 
 1. Topic `business`: AI rules that affect how a company like this may build, sell or use AI. Priorities: government procurement rules and policies for AI in purchased software (US federal, state and local); obligations on software vendors (disclosure, data handling, liability); US state AI laws, with Minnesota first; EU AI Act implementation and deadlines; UK and Canadian rules; notable enforcement and court rulings.
 2. Topic `deepseek`: bans or restrictions on DeepSeek (national, state, agency, government-device or government-contractor level), investigations, privacy or export-control actions, and DeepSeek policy changes relevant to business users.
-3. Topic `other`: the few most significant other AI developments a business leader should know (major model releases, security incidents, large industry moves).
+3. Topic `other` (shown on the page as "AI advancements"): the few most significant AI advancements a business leader should know: major model releases, new capabilities and products, notable research results, security incidents and large industry moves. Say in the summary what the advancement makes possible or changes for a software company.
 
 Limits: at most 6 `business` items, 4 `deepseek` items, 4 `other` items. Fewer is fine. Never pad with old or marginal stories.
 

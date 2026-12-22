@@ -3,205 +3,155 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Goodpointe AI rules brief</title>
-<meta name="claude:search" content="A daily briefing page on AI rules for a government software vendor. It lists new AI laws, guidance and enforcement, rules and bans affecting DeepSeek, other AI news and upcoming deadlines, each with a link to the official source. Readers pick a date, filter by topic or jurisdiction, and search past briefs. Blue and white business layout, also called a regulatory news digest or morning brief.">
+<title>AI advancements and rules brief</title>
+<meta name="description" content="Goodpointe Technology's daily brief on AI advancements, AI rules for businesses, and rules affecting DeepSeek.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: white masthead with the logo, a navy top-line band, then one reading column
-   of sections with the deadline watch list pinned alongside on wide screens. */
+/* Layout idea: the plain corporate page of goodpointe.com. White sheet, charcoal text,
+   hairline rules instead of boxes, one blue for links. A reading column with a dates column beside it. */
 :root {
-  --page: #f3f5f7;
-  --panel: #ffffff;
-  --ink: #33383d;
-  --muted: #6a7178;
-  --line: #dfe3e7;
-  --brand: #0277b5;
-  --brand-bright: #1499d7;
-  --navy: #003777;
-  --on-navy: #ffffff;
-  --chip: #e8f3fa;
-  --chip-ink: #025a8a;
-  --alert: #b3261e;
-  --alert-bg: #fbeceb;
-  --display: "Lato", "Helvetica Neue", Arial, sans-serif;
-  --body: "Open Sans", "Helvetica Neue", Arial, sans-serif;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --page: #10161d;
-    --panel: #18212b;
-    --ink: #e4e9ee;
-    --muted: #9aa5b0;
-    --line: #2a3643;
-    --brand: #4db5e8;
-    --brand-bright: #1499d7;
-    --navy: #0b2f5c;
-    --on-navy: #ffffff;
-    --chip: #17354a;
-    --chip-ink: #9ad4f3;
-    --alert: #ff8a80;
-    --alert-bg: #3a1c1a;
-  }
-}
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --page: #10161d;
-  --panel: #18212b;
-  --ink: #e4e9ee;
-  --muted: #9aa5b0;
-  --line: #2a3643;
-  --brand: #4db5e8;
-  --brand-bright: #1499d7;
-  --navy: #0b2f5c;
-  --on-navy: #ffffff;
-  --chip: #17354a;
-  --chip-ink: #9ad4f3;
-  --alert: #ff8a80;
-  --alert-bg: #3a1c1a;
+  color-scheme: light;
+  --paper: #ffffff;
+  --ink: #444444;
+  --heading: #333333;
+  --muted: #777777;
+  --rule: #e1e1e1;
+  --blue: #0277b5;
+  --blue-dark: #003777;
+  --footer: #454545;
+  --display: "Lato", Helvetica, Arial, sans-serif;
+  --body: "Open Sans", Helvetica, Arial, sans-serif;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
-body {
-  background: var(--page);
-  color: var(--ink);
-  font-family: var(--body);
-  font-size: 16px;
-  line-height: 1.55;
-}
-a { color: var(--brand); }
-:focus-visible { outline: 3px solid var(--brand-bright); outline-offset: 2px; }
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.65; }
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.wrap { max-width: 1010px; margin: 0 auto; padding: 0 24px; }
 
-.masthead { background: var(--panel); border-bottom: 1px solid var(--line); }
-.masthead .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; padding-top: 14px; padding-bottom: 14px; }
-.logo { background: #ffffff; border-radius: 6px; padding: 6px 10px; display: flex; }
-.logo img { height: 44px; width: auto; display: block; }
-.masthead h1 { font-family: var(--display); font-weight: 900; font-size: 1.5rem; margin: 0; letter-spacing: 0.01em; flex: 1 1 auto; }
-.datenav { display: flex; align-items: center; gap: 6px; }
-.datenav button, .datenav select, .tools select, .tools input {
-  font: inherit; color: var(--ink); background: var(--panel);
-  border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; min-height: 38px;
-}
-.datenav button { cursor: pointer; font-weight: 600; min-width: 38px; }
-.datenav button:disabled { opacity: 0.4; cursor: default; }
-.datenav button:not(:disabled):hover { border-color: var(--brand); color: var(--brand); }
+.site { border-bottom: 1px solid var(--rule); }
+.site .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 18px; padding-bottom: 18px; }
+.site img { height: 52px; width: auto; display: block; }
+.site .back { font-size: 13px; color: var(--muted); }
 
-.topline { background: var(--navy); color: var(--on-navy); }
-.topline .wrap { padding-top: 22px; padding-bottom: 24px; }
-.eyebrow { font-family: var(--display); font-weight: 700; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.8; margin: 0 0 6px; }
-.topline p.lead { font-family: var(--display); font-size: 1.3rem; line-height: 1.4; margin: 0; max-width: 60ch; text-wrap: balance; }
-.topline p.note { margin: 10px 0 0; font-size: 0.9rem; opacity: 0.85; max-width: 70ch; }
+.title { padding: 34px 0 6px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: 32px; line-height: 1.2; color: var(--heading); margin: 0; }
+.title p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+.dates { display: flex; align-items: center; gap: 12px; font-size: 14px; }
+.dates button { font: inherit; background: none; border: 0; padding: 4px 0; color: var(--blue); cursor: pointer; }
+.dates button:hover:not(:disabled) { text-decoration: underline; }
+.dates button:disabled { color: #bbbbbb; cursor: default; }
+select, input[type="search"] { font: inherit; font-size: 14px; color: var(--ink); background: var(--paper); border: 1px solid #cccccc; border-radius: 2px; padding: 6px 8px; }
 
-.tools { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; padding: 16px 0; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chips button {
-  font: inherit; font-size: 0.92rem; font-weight: 600; cursor: pointer;
-  color: var(--ink); background: var(--panel); border: 1px solid var(--line);
-  border-radius: 999px; padding: 6px 14px; min-height: 36px;
-}
-.chips button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #ffffff; }
-:root[data-theme="dark"] .chips button[aria-pressed="true"] { color: #06202f; }
-.tools input { flex: 1 1 200px; min-width: 0; }
-.tools label { font-size: 0.85rem; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.summary { padding: 18px 0 26px; border-bottom: 1px solid var(--rule); }
+.summary p { margin: 0; }
+.summary .lead { font-size: 19px; line-height: 1.5; color: var(--heading); max-width: 46em; }
+.summary .note { margin-top: 10px; font-size: 13px; color: var(--muted); max-width: 60em; }
 
-.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding-bottom: 48px; }
-@media (min-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr) 290px; align-items: start; } }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; border-bottom: 1px solid var(--rule); }
+.tabs { display: flex; flex-wrap: wrap; gap: 0 26px; }
+.tabs button { font: inherit; font-family: var(--display); font-size: 15px; background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 14px 0 11px; color: var(--ink); cursor: pointer; }
+.tabs button:hover { color: var(--blue); }
+.tabs button[aria-pressed="true"] { color: var(--heading); font-weight: 700; border-bottom-color: var(--blue); }
+.find { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 8px 0; font-size: 13px; color: var(--muted); }
+.find label { display: flex; align-items: center; gap: 6px; }
+.find input { width: 190px; max-width: 100%; }
 
-section.group { margin-bottom: 26px; }
-section.group > h2 {
-  font-family: var(--display); font-weight: 900; font-size: 1.05rem; letter-spacing: 0.06em; text-transform: uppercase;
-  color: var(--navy); margin: 0 0 10px; padding-bottom: 6px; border-bottom: 3px solid var(--brand-bright);
-  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
-}
-:root[data-theme="dark"] section.group > h2 { color: var(--ink); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) section.group > h2 { color: var(--ink); } }
-section.group > h2 span { font-family: var(--body); font-weight: 400; font-size: 0.85rem; letter-spacing: 0; text-transform: none; color: var(--muted); }
-.items { display: flex; flex-direction: column; gap: 10px; }
-.item { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; }
-.meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
-.tag { font-size: 0.75rem; font-weight: 600; border-radius: 4px; padding: 2px 8px; background: var(--chip); color: var(--chip-ink); }
-.tag.alert { background: var(--alert-bg); color: var(--alert); }
-.tag.plain { background: transparent; border: 1px solid var(--line); color: var(--muted); }
-.item h3 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; line-height: 1.3; margin: 0 0 6px; text-wrap: balance; }
-.item p { margin: 0; max-width: 68ch; }
-.links { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-top: 12px; }
-.links a.official {
-  display: inline-flex; align-items: center; gap: 6px; text-decoration: none; font-weight: 600; font-size: 0.92rem;
-  background: var(--brand); color: #ffffff; border-radius: 6px; padding: 7px 12px;
-}
-:root[data-theme="dark"] .links a.official { color: #06202f; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .links a.official, :root:not([data-theme="light"]) .chips button[aria-pressed="true"] { color: #06202f; } }
-.links a.official:hover { filter: brightness(1.1); }
-.links a.coverage { font-size: 0.92rem; }
-.empty { color: var(--muted); background: var(--panel); border: 1px dashed var(--line); border-radius: 8px; padding: 14px 18px; margin: 0; }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px 56px; padding: 30px 0 60px; }
+@media (min-width: 880px) { .cols { grid-template-columns: minmax(0, 1fr) 260px; } }
 
-aside.watch { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--navy); border-radius: 8px; padding: 16px 18px; }
-aside.watch h2 { font-family: var(--display); font-weight: 900; font-size: 1.05rem; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 4px; }
-aside.watch .sub { font-size: 0.85rem; color: var(--muted); margin: 0 0 12px; }
-.watchlist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
-.watchlist li { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 10px; font-size: 0.92rem; }
-.watchlist .when { font-family: var(--display); font-weight: 700; color: var(--brand); font-variant-numeric: tabular-nums; line-height: 1.25; }
-.watchlist .when small { display: block; font-weight: 400; color: var(--muted); font-size: 0.75rem; }
-.datehead { font-family: var(--display); font-weight: 700; color: var(--muted); margin: 18px 0 8px; font-size: 0.95rem; }
-footer { color: var(--muted); font-size: 0.85rem; padding: 0 0 36px; }
+section { margin-bottom: 38px; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 21px; color: var(--heading); margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+h2 small { font-family: var(--body); font-weight: 400; font-size: 13px; color: var(--muted); margin-left: 8px; }
+.entry { padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.entry h3 { font-family: var(--display); font-weight: 700; font-size: 17px; line-height: 1.35; color: var(--heading); margin: 0 0 2px; }
+.entry .meta { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
+.entry .meta .flag { color: #a3261c; font-weight: 600; }
+.entry p { margin: 0; max-width: 44em; }
+.entry .src { margin-top: 8px; font-size: 14px; }
+.entry .src span { color: var(--muted); }
+.none { padding: 16px 0; margin: 0; color: var(--muted); border-bottom: 1px solid var(--rule); }
+.day { font-family: var(--display); font-weight: 700; font-size: 14px; color: var(--muted); margin: 22px 0 0; }
+
+aside h2 { font-size: 17px; }
+aside table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.5; }
+aside td { vertical-align: top; padding: 11px 0; border-bottom: 1px solid var(--rule); }
+aside td.when { width: 78px; padding-right: 12px; color: var(--heading); font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+aside td.when span { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
+aside .about { margin: 26px 0 0; font-size: 13px; color: var(--muted); }
+
+footer { background: var(--footer); color: #d6d6d6; font-size: 13px; }
+footer .wrap { padding-top: 22px; padding-bottom: 24px; }
+footer p { margin: 0; max-width: 62em; }
+footer p + p { margin-top: 6px; color: #b0b0b0; }
 </style>
 </head>
 <body>
-<header class="masthead">
+<header class="site">
   <div class="wrap">
-    <div class="logo"><img src="logo.png" alt="Goodpointe Technology"></div>
-    <h1>AI rules brief</h1>
-    <div class="datenav">
-      <button type="button" id="prev" aria-label="Earlier brief">&#8592;</button>
-      <select id="datepick" aria-label="Brief date"></select>
-      <button type="button" id="next" aria-label="Later brief">&#8594;</button>
-    </div>
+    <a href="https://goodpointe.com/"><img src="logo.png" alt="Goodpointe Technology"></a>
+    <a class="back" href="https://goodpointe.com/">goodpointe.com</a>
   </div>
 </header>
 
-<div class="topline">
-  <div class="wrap">
-    <p class="eyebrow" id="eyebrow">Top line</p>
+<main class="wrap">
+  <div class="title">
+    <div>
+      <h1>AI advancements and rules brief</h1>
+      <p id="dateline">Daily brief for Goodpointe Technology</p>
+    </div>
+    <div class="dates">
+      <button type="button" id="prev">&lsaquo; Earlier</button>
+      <select id="datepick" aria-label="Brief date"></select>
+      <button type="button" id="next">Later &rsaquo;</button>
+    </div>
+  </div>
+
+  <div class="summary">
     <p class="lead" id="lead">Loading the latest brief.</p>
     <p class="note" id="note" hidden></p>
   </div>
-</div>
 
-<main class="wrap">
-  <div class="tools">
-    <div class="chips" role="group" aria-label="Topic">
+  <div class="bar">
+    <div class="tabs" role="group" aria-label="Topic">
       <button type="button" data-topic="all" aria-pressed="true">All</button>
       <button type="button" data-topic="business" aria-pressed="false">Business rules</button>
       <button type="button" data-topic="deepseek" aria-pressed="false">DeepSeek</button>
-      <button type="button" data-topic="other" aria-pressed="false">Other AI news</button>
+      <button type="button" data-topic="other" aria-pressed="false">AI advancements</button>
     </div>
-    <label>Jurisdiction
-      <select id="jur"><option value="all">All</option></select>
-    </label>
-    <input type="search" id="q" placeholder="Search all briefs" aria-label="Search all briefs">
+    <div class="find">
+      <label>Jurisdiction <select id="jur"><option value="all">All</option></select></label>
+      <input type="search" id="q" placeholder="Search all briefs" aria-label="Search all briefs">
+    </div>
   </div>
 
-  <div class="layout">
+  <div class="cols">
     <div id="main"></div>
-    <aside class="watch" id="watch">
-      <h2>Watch list</h2>
-      <p class="sub">Deadlines and effective dates ahead</p>
-      <ul class="watchlist" id="watchlist"></ul>
+    <aside>
+      <h2>Upcoming dates</h2>
+      <table><tbody id="watch"></tbody></table>
+      <p class="about">Each item links to the official document where one exists. Read it before acting on a summary.</p>
     </aside>
   </div>
-  <footer>Prepared each morning by an automated search of public sources. Summaries are a starting point, not legal advice; open the official source before acting on an item.</footer>
 </main>
+
+<footer>
+  <div class="wrap">
+    <p>Goodpointe Technology &middot; 287 E. 6th Street, Suite 200 &middot; St. Paul, MN 55101</p>
+    <p>This brief is compiled each morning from public sources by an automated search. It is a starting point for discussion and is not legal advice.</p>
+  </div>
+</footer>
 
 <script>
 (function () {
   var SECTIONS = [
     { key: "business", title: "AI rules for businesses", empty: "No new developments in this brief." },
     { key: "deepseek", title: "DeepSeek rules", empty: "No new developments in this brief." },
-    { key: "other", title: "Other AI news", empty: "Nothing notable in this brief." }
+    { key: "other", title: "AI advancements", empty: "Nothing notable in this brief." }
   ];
-  var ALERT_TYPES = { ban: 1, enforcement: 1 };
+  var FLAGGED = { ban: 1, enforcement: 1 };
   var state = { briefs: [], date: null, topic: "all", jur: "all", q: "" };
   var $ = function (id) { return document.getElementById(id); };
 
@@ -215,40 +165,37 @@ footer { color: var(--muted); font-size: 0.85rem; padding: 0 0 36px; }
     var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || "");
     return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
   }
-  function fmtLong(s) {
-    var d = parseDate(s);
-    return d ? d.toLocaleDateString(undefined, { weekday: "long", year: "numeric", month: "long", day: "numeric" }) : s;
-  }
-  function fmtShort(s) {
-    var d = parseDate(s);
-    return d ? d.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : s;
-  }
+  function fmt(s, opts) { var d = parseDate(s); return d ? d.toLocaleDateString("en-US", opts) : s; }
+  function fmtLong(s) { return fmt(s, { weekday: "long", year: "numeric", month: "long", day: "numeric" }); }
+  function fmtShort(s) { return fmt(s, { year: "numeric", month: "short", day: "numeric" }); }
   function safeUrl(u) { return typeof u === "string" && /^https:\/\//i.test(u) ? u : null; }
   function cap(s) { s = String(s || ""); return s.charAt(0).toUpperCase() + s.slice(1); }
+  function link(text, url) {
+    var a = el("a", null, text);
+    a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer";
+    return a;
+  }
 
-  function itemNode(it) {
-    var card = el("article", "item");
-    var meta = el("div", "meta");
-    if (it.type) meta.appendChild(el("span", "tag" + (ALERT_TYPES[String(it.type).toLowerCase()] ? " alert" : ""), cap(it.type)));
-    if (it.jurisdiction) meta.appendChild(el("span", "tag plain", it.jurisdiction));
-    if (it.date) meta.appendChild(el("span", "tag plain", "Key date " + fmtShort(it.date)));
-    if (meta.childNodes.length) card.appendChild(meta);
-    card.appendChild(el("h3", null, it.headline || "Untitled item"));
-    if (it.summary) card.appendChild(el("p", null, it.summary));
-    var links = el("div", "links");
+  function entry(it) {
+    var box = el("article", "entry");
+    box.appendChild(el("h3", null, it.headline || "Untitled item"));
+    var meta = el("p", "meta");
+    if (it.type) meta.appendChild(el("span", FLAGGED[String(it.type).toLowerCase()] ? "flag" : null, cap(it.type)));
+    var rest = [];
+    if (it.jurisdiction) rest.push(it.jurisdiction);
+    if (it.date) rest.push("Key date " + fmtShort(it.date));
+    if (rest.length) meta.appendChild(document.createTextNode((it.type ? " \u00b7 " : "") + rest.join(" \u00b7 ")));
+    if (meta.childNodes.length) box.appendChild(meta);
+    if (it.summary) box.appendChild(el("p", null, it.summary));
     var o = safeUrl(it.officialUrl), c = safeUrl(it.coverageUrl);
-    if (o) {
-      var a = el("a", "official", "Official source: " + (it.officialName || "document") + " \u2197");
-      a.href = o; a.target = "_blank"; a.rel = "noopener noreferrer";
-      links.appendChild(a);
+    if (o || c) {
+      var src = el("p", "src");
+      if (o) { src.appendChild(el("span", null, "Official source: ")); src.appendChild(link(it.officialName || "document", o)); }
+      if (o && c) src.appendChild(el("span", null, " \u00a0|\u00a0 "));
+      if (c) { src.appendChild(el("span", null, "Coverage: ")); src.appendChild(link(it.coverageName || "news report", c)); }
+      box.appendChild(src);
     }
-    if (c) {
-      var b = el("a", "coverage", "Coverage: " + (it.coverageName || "news report"));
-      b.href = c; b.target = "_blank"; b.rel = "noopener noreferrer";
-      links.appendChild(b);
-    }
-    if (links.childNodes.length) card.appendChild(links);
-    return card;
+    return box;
   }
 
   function matches(it) {
@@ -260,101 +207,89 @@ footer { color: var(--muted); font-size: 0.85rem; padding: 0 0 36px; }
     }
     return true;
   }
-
   function current() {
     for (var i = 0; i < state.briefs.length; i++) if (state.briefs[i].date === state.date) return state.briefs[i];
     return null;
   }
+  function count(n) { return n + (n === 1 ? " item" : " items"); }
 
   function renderTop() {
-    var b = current();
-    var note = $("note");
+    var b = current(), note = $("note");
     if (!b) {
-      $("eyebrow").textContent = "Top line";
-      $("lead").textContent = "The first brief has not arrived yet. A new brief is added each morning.";
+      $("dateline").textContent = "Daily brief for Goodpointe Technology";
+      $("lead").textContent = "The first brief has not been added yet. A new brief is added each morning.";
       note.hidden = true;
       return;
     }
-    $("eyebrow").textContent = "Top line \u00b7 " + fmtLong(b.date);
-    $("lead").textContent = b.topLine || "No top line was written for this brief.";
-    if (b.note) { note.textContent = b.note; note.hidden = false; } else { note.hidden = true; }
+    $("dateline").textContent = fmtLong(b.date);
+    $("lead").textContent = b.topLine || "No summary was written for this brief.";
+    if (b.note) { note.textContent = "Note: " + b.note; note.hidden = false; } else { note.hidden = true; }
   }
 
   function renderMain() {
     var main = $("main");
     main.textContent = "";
     if (state.q) {
-      var total = 0;
-      var head = el("section", "group");
-      var h = el("h2", null, "Search results");
-      head.appendChild(h);
+      var sec = el("section"), h = el("h2", null, "Search results"), total = 0;
+      sec.appendChild(h);
       state.briefs.forEach(function (b) {
         var hits = (b.items || []).filter(matches);
         if (!hits.length) return;
         total += hits.length;
-        head.appendChild(el("p", "datehead", fmtLong(b.date)));
-        var list = el("div", "items");
-        hits.forEach(function (it) { list.appendChild(itemNode(it)); });
-        head.appendChild(list);
+        sec.appendChild(el("p", "day", fmtLong(b.date)));
+        hits.forEach(function (it) { sec.appendChild(entry(it)); });
       });
-      h.appendChild(el("span", null, total + (total === 1 ? " item" : " items") + " across all briefs"));
-      if (!total) head.appendChild(el("p", "empty", "Nothing in any brief matches that search. Try a shorter word or clear the filters."));
-      main.appendChild(head);
+      h.appendChild(el("small", null, count(total) + " in all briefs"));
+      if (!total) sec.appendChild(el("p", "none", "Nothing in any brief matches that search. Try a shorter word or clear the filters."));
+      main.appendChild(sec);
       return;
     }
     var b = current();
     SECTIONS.forEach(function (s) {
       if (state.topic !== "all" && state.topic !== s.key) return;
-      var sec = el("section", "group");
+      var sec = el("section");
       var all = b ? (b.items || []).filter(function (it) { return it.topic === s.key; }) : [];
       var shown = all.filter(matches);
       var h = el("h2", null, s.title);
-      h.appendChild(el("span", null, shown.length + (shown.length === 1 ? " item" : " items")));
+      if (shown.length) h.appendChild(el("small", null, count(shown.length)));
       sec.appendChild(h);
-      if (shown.length) {
-        var list = el("div", "items");
-        shown.forEach(function (it) { list.appendChild(itemNode(it)); });
-        sec.appendChild(list);
-      } else {
+      if (shown.length) shown.forEach(function (it) { sec.appendChild(entry(it)); });
+      else {
         var msg = !b ? "Waiting for the first brief." : (all.length ? "No items match the current filters." : s.empty);
         if (b && !all.length && s.key === "deepseek" && b.deepseekStanding) msg = "No new developments. " + b.deepseekStanding;
-        sec.appendChild(el("p", "empty", msg));
+        sec.appendChild(el("p", "none", msg));
       }
       main.appendChild(sec);
     });
   }
 
   function renderWatch() {
-    var ul = $("watchlist");
-    ul.textContent = "";
+    var body = $("watch");
+    body.textContent = "";
     var b = current();
     var rows = b && Array.isArray(b.watch) ? b.watch.slice() : [];
     rows.sort(function (x, y) { return String(x.date || "9999").localeCompare(String(y.date || "9999")); });
-    if (!rows.length) { ul.appendChild(el("li", null, "No dates listed in this brief.")).style.display = "block"; return; }
+    if (!rows.length) {
+      var tr0 = el("tr"), td0 = el("td", null, "No dates listed in this brief.");
+      td0.style.color = "var(--muted)";
+      tr0.appendChild(td0); body.appendChild(tr0);
+      return;
+    }
     rows.forEach(function (w) {
-      var li = el("li");
-      var d = parseDate(w.date);
-      var when = el("div", "when", d ? d.toLocaleDateString(undefined, { month: "short", day: "numeric" }) : (w.date || "TBD"));
-      if (d) when.appendChild(el("small", null, String(d.getFullYear())));
-      li.appendChild(when);
-      var body = el("div");
-      var u = safeUrl(w.url);
-      if (u) { var a = el("a", null, w.text || "Details"); a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer"; body.appendChild(a); }
-      else body.textContent = w.text || "";
-      li.appendChild(body);
-      ul.appendChild(li);
+      var tr = el("tr"), d = parseDate(w.date);
+      var when = el("td", "when", d ? d.toLocaleDateString("en-US", { month: "short", day: "numeric" }) : (w.date || "TBD"));
+      if (d) when.appendChild(el("span", null, String(d.getFullYear())));
+      var what = el("td"), u = safeUrl(w.url);
+      if (u) what.appendChild(link(w.text || "Details", u)); else what.textContent = w.text || "";
+      tr.appendChild(when); tr.appendChild(what); body.appendChild(tr);
     });
   }
 
   function renderNav() {
     var pick = $("datepick");
     pick.textContent = "";
-    if (!state.briefs.length) {
-      var o = el("option", null, "No briefs yet"); o.value = ""; pick.appendChild(o);
-    }
-    state.briefs.forEach(function (b) {
-      var o = el("option", null, fmtShort(b.date)); o.value = b.date; pick.appendChild(o);
-    });
+    if (!state.briefs.length) { var o0 = el("option", null, "No briefs yet"); o0.value = ""; pick.appendChild(o0); }
+    state.briefs.forEach(function (b) { var o = el("option", null, fmtShort(b.date)); o.value = b.date; pick.appendChild(o); });
     pick.value = state.date || "";
     var i = state.briefs.findIndex(function (b) { return b.date === state.date; });
     $("next").disabled = i <= 0;
@@ -370,7 +305,6 @@ footer { color: var(--muted); font-size: 0.85rem; padding: 0 0 36px; }
   }
 
   function render() { renderNav(); renderTop(); renderMain(); renderWatch(); }
-
   function step(delta) {
     var i = state.briefs.findIndex(function (b) { return b.date === state.date; });
     var n = state.briefs[i + delta];
@@ -381,10 +315,10 @@ footer { color: var(--muted); font-size: 0.85rem; padding: 0 0 36px; }
   $("datepick").addEventListener("change", function (e) { if (e.target.value) { state.date = e.target.value; render(); } });
   $("jur").addEventListener("change", function (e) { state.jur = e.target.value; renderMain(); });
   $("q").addEventListener("input", function (e) { state.q = e.target.value.trim().toLowerCase(); renderMain(); });
-  document.querySelectorAll(".chips button").forEach(function (btn) {
+  document.querySelectorAll(".tabs button").forEach(function (btn) {
     btn.addEventListener("click", function () {
       state.topic = btn.dataset.topic;
-      document.querySelectorAll(".chips button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === btn)); });
+      document.querySelectorAll(".tabs button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === btn)); });
       renderMain();
     });
   });
@@ -400,9 +334,7 @@ footer { color: var(--muted); font-size: 0.85rem; padding: 0 0 36px; }
       state.date = state.briefs.length ? state.briefs[0].date : null;
       render();
     })
-    .catch(function () {
-      $("lead").textContent = "The briefs could not be loaded. Reload the page to try again.";
-    });
+    .catch(function () { $("lead").textContent = "The briefs could not be loaded. Reload the page to try again."; });
 })();
 </script>
 </body>

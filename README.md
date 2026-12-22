@@ -1,6 +1,6 @@
-# Goodpointe AI rules brief
+# AI advancements and rules brief
 
-A daily brief on AI rules that affect a government software vendor, and on rules and bans affecting DeepSeek.
+Goodpointe Technology's daily brief on AI advancements, AI rules that affect a government software vendor, and on rules and bans affecting DeepSeek.
 
 - `index.html` is the page. It reads `briefs.json`.
 - `briefs.json` holds one entry per day, newest first.
