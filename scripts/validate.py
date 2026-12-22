@@ -110,6 +110,7 @@ RULE_GROUPS = {
     "other": {"AI tools and models"},
 }
 KINDS = {"law", "regulation", "order", "guidance", "policy"}
+ROLES = {"selling", "building", "internal", "background"}
 rules = []
 try:
     with open("rules.json", encoding="utf-8") as fh:
@@ -124,6 +125,12 @@ if rdata is not None:
     if not (isinstance(updated, str) and DATE.match(updated)):
         err("rules.json: updated must be a YYYY-MM-DD date")
         updated = "9999-12-31"
+    overview = rdata.get("overview") if isinstance(rdata, dict) else None
+    if not (isinstance(overview, list) and 3 <= len(overview) <= 5
+            and all(isinstance(s, str) and s.strip() and len(s) <= 320 for s in overview)):
+        err("rules.json: overview must be a list of 3 to 5 short sentences")
+    elif any(re.search(r"<[a-zA-Z/!]", s) for s in overview):
+        err("rules.json: overview must be plain text, no HTML")
     if not isinstance(rules, list):
         err('rules.json must be an object with a "rules" list')
         rules = []
@@ -151,6 +158,8 @@ if rdata is not None:
             if RULE_TOPICS[topic] < last_rank:
                 err(f"{w}: rules must be ordered business, deepseek, other")
             last_rank = max(last_rank, RULE_TOPICS[topic])
+        if r.get("role") not in ROLES:
+            err(f"{w}: role must be selling, building, internal or background")
         if r.get("kind") not in KINDS:
             err(f"{w}: unknown kind {r.get('kind')!r}")
         for field in ("title", "jurisdiction", "summary", "impact"):

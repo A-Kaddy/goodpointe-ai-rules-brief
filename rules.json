@@ -1,8 +1,16 @@
 {
   "updated": "2026-12-22",
+  "overview": [
+    "Keep DeepSeek out of products and off work devices. Federal agencies, the Defense Department, Texas and several other states ban it, and government buyers ask for that in writing.",
+    "Most state AI laws target decisions about people, such as hiring. Pavement and asset scoring is likely outside them, but AI used in Goodpointe's own hiring can be covered in Illinois, Colorado and California.",
+    "Label every AI assistant as AI, and keep evidence on file for each AI claim in sales material. Those two habits cover the main duties under the FTC, Texas and Utah rules.",
+    "Government buyers are the main source of AI requirements. Expect questions on data use, model providers and security, and answer them with the NIST framework and GovRAMP guidance.",
+    "No federal law has replaced state AI laws. The executive order pushing to override them has not changed what applies today."
+  ],
   "rules": [
     {
       "id": "us-omb-m-25-22-ai-acquisition",
+      "role": "background",
       "topic": "business",
       "group": "US federal",
       "title": "OMB M-25-22: how federal agencies must buy AI",
@@ -18,6 +26,7 @@
     },
     {
       "id": "us-omb-m-26-04-unbiased-ai",
+      "role": "selling",
       "topic": "business",
       "group": "US federal",
       "title": "OMB M-26-04 and EO 14319: disclosure terms for LLMs sold to agencies",
@@ -33,6 +42,7 @@
     },
     {
       "id": "us-ftc-ai-marketing-claims",
+      "role": "building",
       "topic": "business",
       "group": "US federal",
       "title": "FTC enforcement against deceptive AI marketing claims",
@@ -47,6 +57,7 @@
     },
     {
       "id": "us-eo-14365-state-ai-law-preemption",
+      "role": "background",
       "topic": "business",
       "group": "US federal",
       "title": "Executive Order 14365: federal push to override state AI laws",
@@ -64,6 +75,7 @@
     },
     {
       "id": "mn-mnit-public-ai-services-security-standard",
+      "role": "selling",
       "topic": "business",
       "group": "US states",
       "title": "Minnesota IT Services AI security standard for state government",
@@ -77,7 +89,25 @@
       "checked": "2026-12-22"
     },
     {
+      "id": "mn-mndot-it-003-generative-ai-standard",
+      "role": "selling",
+      "topic": "business",
+      "group": "US states",
+      "title": "MnDOT Generative AI Standard (IT-003)",
+      "jurisdiction": "Minnesota",
+      "kind": "policy",
+      "status": "in_force",
+      "effective": "2025-07-14",
+      "summary": "Minnesota Department of Transportation standard on generative AI. Data that is not public must not be entered into publicly available generative AI tools. Third parties working on MnDOT's behalf with MnDOT data must work with MnDOT staff so that any generative AI solution is MnDOT-approved before not-public data is submitted.",
+      "impact": "On MnDOT work, get MnDOT approval before any AI feature or tool touches not-public MnDOT data. Whether a software vendor counts as working on MnDOT's behalf depends on the contract, so ask the MnDOT contact.",
+      "officialName": "MnDOT Standard IT-003, Generative Artificial Intelligence Standard",
+      "officialUrl": "https://www.dot.state.mn.us/policy/it-data/it-003.html",
+      "checked": "2026-12-22",
+      "changed": "2026-12-22"
+    },
+    {
       "id": "mn-consumer-data-privacy-act-profiling",
+      "role": "internal",
       "topic": "business",
       "group": "US states",
       "title": "Minnesota Consumer Data Privacy Act: profiling and automated decisions",
@@ -92,6 +122,7 @@
     },
     {
       "id": "co-sb26-189-automated-decision-making",
+      "role": "internal",
       "topic": "business",
       "group": "US states",
       "title": "Colorado SB 26-189: automated decision-making technology law",
@@ -109,6 +140,7 @@
     },
     {
       "id": "tx-traiga-hb149",
+      "role": "selling",
       "topic": "business",
       "group": "US states",
       "title": "Texas Responsible AI Governance Act (HB 149)",
@@ -126,6 +158,7 @@
     },
     {
       "id": "ca-ccpa-admt-regulations",
+      "role": "internal",
       "topic": "business",
       "group": "US states",
       "title": "California CCPA rules on automated decision-making technology",
@@ -143,6 +176,7 @@
     },
     {
       "id": "il-hb3773-ai-in-employment",
+      "role": "internal",
       "topic": "business",
       "group": "US states",
       "title": "Illinois HB 3773: AI in employment decisions",
@@ -158,6 +192,7 @@
     },
     {
       "id": "ut-ai-policy-act",
+      "role": "building",
       "topic": "business",
       "group": "US states",
       "title": "Utah Artificial Intelligence Policy Act: generative AI disclosure",
@@ -173,6 +208,7 @@
     },
     {
       "id": "eu-ai-act-obligations-in-force",
+      "role": "background",
       "topic": "business",
       "group": "International",
       "title": "EU AI Act: obligations already applying",
@@ -188,6 +224,7 @@
     },
     {
       "id": "eu-ai-act-high-risk-dates",
+      "role": "background",
       "topic": "business",
       "group": "International",
       "title": "EU AI Act: high-risk rules delayed to December 2027 and August 2028",
@@ -205,6 +242,7 @@
     },
     {
       "id": "deepseek-dhs-fascsa-order-civilian-agencies",
+      "role": "selling",
       "topic": "deepseek",
       "group": "DeepSeek",
       "title": "DHS order removing DeepSeek from federal civilian agencies",
@@ -220,6 +258,7 @@
     },
     {
       "id": "deepseek-far-52-204-30-contractor-duties",
+      "role": "selling",
       "topic": "deepseek",
       "group": "DeepSeek",
       "title": "Federal contractor duties under the DeepSeek order (FAR 52.204-30)",
@@ -234,6 +273,7 @@
     },
     {
       "id": "deepseek-ndaa-fy2026-section-1532",
+      "role": "selling",
       "topic": "deepseek",
       "group": "DeepSeek",
       "title": "FY2026 defense law bans DeepSeek in the Defense Department",
@@ -249,6 +289,7 @@
     },
     {
       "id": "deepseek-texas-prohibited-technologies",
+      "role": "selling",
       "topic": "deepseek",
       "group": "DeepSeek",
       "title": "Texas prohibited technologies list includes DeepSeek",
@@ -263,6 +304,7 @@
     },
     {
       "id": "deepseek-state-government-device-bans",
+      "role": "internal",
       "topic": "deepseek",
       "group": "DeepSeek",
       "title": "Other state government device bans on DeepSeek (New York, Virginia)",
@@ -277,6 +319,7 @@
     },
     {
       "id": "deepseek-foreign-government-bans",
+      "role": "background",
       "topic": "deepseek",
       "group": "DeepSeek",
       "title": "Foreign government restrictions on DeepSeek",
@@ -291,6 +334,7 @@
     },
     {
       "id": "tools-nist-ai-rmf",
+      "role": "building",
       "topic": "other",
       "group": "AI tools and models",
       "title": "NIST AI Risk Management Framework and Generative AI Profile",
@@ -307,6 +351,7 @@
     },
     {
       "id": "tools-anthropic-usage-policy-commercial-terms",
+      "role": "building",
       "topic": "other",
       "group": "AI tools and models",
       "title": "Anthropic Usage Policy and Commercial Terms (Claude API)",
@@ -324,6 +369,7 @@
     },
     {
       "id": "tools-openai-usage-policies",
+      "role": "building",
       "topic": "other",
       "group": "AI tools and models",
       "title": "OpenAI Usage Policies (API and business use)",
@@ -339,6 +385,7 @@
     },
     {
       "id": "tools-google-gemini-api-terms",
+      "role": "building",
       "topic": "other",
       "group": "AI tools and models",
       "title": "Google Gemini API Additional Terms of Service",
@@ -354,6 +401,7 @@
     },
     {
       "id": "tools-cisa-ai-data-security",
+      "role": "building",
       "topic": "other",
       "group": "AI tools and models",
       "title": "CISA, NSA and FBI guidance: AI Data Security best practices",
@@ -369,6 +417,7 @@
     },
     {
       "id": "tools-owasp-top-10-llm",
+      "role": "building",
       "topic": "other",
       "group": "AI tools and models",
       "title": "OWASP Top 10 for LLM and generative AI applications",
@@ -383,6 +432,7 @@
     },
     {
       "id": "tools-govramp-ai-security-task-force",
+      "role": "selling",
       "topic": "other",
       "group": "AI tools and models",
       "title": "GovRAMP AI guidance for cloud products sold to state and local government",

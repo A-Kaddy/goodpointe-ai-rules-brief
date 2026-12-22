@@ -129,9 +129,9 @@ Field rules:
 Do this after the draft brief is complete and before storing it. Its job is to catch what the first pass missed or got wrong, so treat the draft as someone else's work. If you have a tool for starting a subagent, give this whole section and the draft to a fresh subagent and apply what it reports; otherwise do it yourself as a separate pass.
 
 1. **Missed stories.** Build a fresh list of the day's main headlines without looking at the draft: fetch the Google News feeds for `artificial+intelligence+regulation`, `artificial+intelligence+law`, `AI+government`, `DeepSeek` and `AI+model+release`, and run two broad web searches for today's AI policy news and today's AI news. Write down the 8 most widely covered stories. For each one that is not in the draft, decide: add it (confirm it from a page you open, as in Step 2), or leave it out because it fails the relevance test or is outside the window. A story covered by three or more outlets that affects governments, software vendors, DeepSeek or major AI models should be in the brief.
-2. **Fact check.** For every item in the draft, reopen its source page and check each specific claim in the headline and summary against it: dates, amounts, vote counts, names of laws and agencies, and who did what. Correct anything the page does not support. Remove any claim you cannot find on a page you opened.
+2. **Fact check.** For every item in the draft, reopen its source page and check each specific claim in the headline and summary against it: dates, amounts, vote counts, names of laws and agencies, and who did what. Correct anything the page does not support. Remove any claim you cannot find on a page you opened. A link is not proof: the linked page itself must state the rule, its status and its date as the item gives them. If it does not, find a page that does or drop the claim.
 3. **Outdated status.** For every item about something still moving (a bill, a lawsuit, a proposed rule, a pending order), search for news from the last 24 hours on it and update the summary to the newest confirmed status.
-4. **Limits and order.** Re-apply the item limits. If there are too many, keep the items that matter most to a government software vendor. Put the most important item first within each topic.
+4. **Limits, duplicates and order.** One event is one item, however many outlets covered it; match on the bill, order or case itself, and do not repeat an item from an earlier brief unless something about it changed. Re-apply the item limits; if there are too many, keep the items that matter most to a government software vendor. Order each topic by fixed rules, not by how striking a story is: binding or enacted before proposed, then the nearest effective date or deadline, then the most direct effect on a vendor selling to US state and local government.
 5. **Record it.** End the `note` field with one sentence in this form: "Review pass: checked N headlines, added A, corrected C, removed R." Use real counts, including zeros.
 
 ## Step 3c: keep the current rules list up to date
@@ -151,12 +151,14 @@ Each run, after the brief and its review pass are done:
 3. **Record changes.** When an entry's substance changes (not just `checked`), set its `changed` field to today. New entries get `changed` set to today too. Set the top-level `updated` field to today on every run.
 4. **Removing.** Remove an entry only when you confirmed from an opened page that the rule was repealed, struck down, expired or replaced. Mention each removal in today's brief if it is not already an item, and in your final reply.
 5. Keep the list between 15 and 40 entries, ordered `business`, then `deepseek`, then `other`, and within `business` by group in the order US federal, US states, International. Keep each entry's `id` stable forever.
+6. **Keep the short version true.** The top-level `overview` list is three to five short points, each at most 40 words, giving the company-wide takeaways of the whole list. Rewrite a point only when the entries behind it changed.
 
 Entry shape:
 
 ```json
 {
   "id": "short-kebab-case-unique-id",
+  "role": "selling",
   "topic": "business",
   "group": "US states",
   "title": "Short plain name of the rule, at most 90 characters",
@@ -174,6 +176,8 @@ Entry shape:
   "changed": "YYYY-MM-DD"
 }
 ```
+
+`role` decides which section of the page the entry appears in, and says what Goodpointe is doing when the rule applies: `selling` (what government customers and procurement rules require of a vendor, including restrictions on DeepSeek in government work), `building` (rules and guidance for AI features inside the product: disclosure, marketing claims, model provider terms, security practice), `internal` (Goodpointe's own use of AI: hiring, staff tools, personal data) or `background` (policy direction and foreign rules with nothing to act on today). Pick the one role where the entry asks the most of Goodpointe. `impact` is shown first on the page, so write it as what to do or know, starting with the condition if it only applies in some cases.
 
 `jurisdiction` uses the same labels as the brief; use `Global` for a model provider's terms or an industry framework, and `US states` or `International` for an entry that covers several places. `kind` is one of `law`, `regulation`, `order`, `guidance`, `policy`. `status` is `in_force` or `upcoming`; `upcoming` requires an `effective` date in the future. `effective` and `changed` are optional. At least one https link is required, to a page you opened. The same rules as the brief apply: plain text only, and nothing you could not confirm from a page you opened in this run. If you could not complete this step, leave `rules.json` exactly as it was and say so in your final reply.
 

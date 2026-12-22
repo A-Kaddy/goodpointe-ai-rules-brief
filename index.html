@@ -49,8 +49,17 @@ select, input[type="search"] { font: inherit; font-size: 14px; color: var(--ink)
 .views button { font: inherit; font-family: var(--display); font-size: 17px; background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 10px 0 9px; color: var(--ink); cursor: pointer; }
 .views button:hover { color: var(--blue); }
 .views button[aria-pressed="true"] { color: var(--heading); font-weight: 700; border-bottom-color: var(--blue-dark); }
-.entry .impact { margin-top: 8px; }
-.entry .impact b { color: var(--heading); font-weight: 600; }
+.rule { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px 24px; padding: 16px 0; }
+.rule .impact { margin-top: 2px; }
+.rule details { margin-top: 6px; font-size: 14px; }
+.rule details summary { cursor: pointer; color: var(--blue); width: fit-content; }
+.rule details p { margin-top: 8px; }
+.rule .facts { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; line-height: 1.6; color: var(--muted); }
+.rule .facts .status { color: var(--heading); font-weight: 600; }
+.rule .facts .soon { color: #a3261c; }
+.rule .facts .new { color: var(--blue-dark); font-weight: 600; }
+.why { margin: 8px 0 0; font-size: 14px; color: var(--muted); }
+@media (min-width: 640px) { .rule { grid-template-columns: minmax(0, 1fr) 150px; } .rule .facts { display: block; text-align: right; } .rule .facts span { display: block; } }
 .entry .checked { margin-top: 6px; font-size: 12px; color: var(--muted); }
 .entry .meta .new { color: var(--blue-dark); font-weight: 600; }
 .summary { padding: 18px 0 26px; border-bottom: 1px solid var(--rule); }
@@ -175,7 +184,7 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
     { key: "deepseek", title: "DeepSeek rules" },
     { key: "other", title: "AI tools and models" }
   ];
-  var state = { briefs: [], rules: [], rulesUpdated: null, rulesFailed: false, view: "brief", date: null, topic: "all", jur: "all", q: "" };
+  var state = { briefs: [], rules: [], rulesOverview: [], rulesUpdated: null, rulesFailed: false, view: "brief", date: null, topic: "all", jur: "all", q: "" };
   var $ = function (id) { return document.getElementById(id); };
 
   function el(tag, cls, text) {
@@ -232,33 +241,32 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
   }
   function daysSince(s) { var d = parseDate(s); return d ? (Date.now() - d.getTime()) / 86400000 : Infinity; }
   function ruleEntry(r) {
-    var box = el("article", "entry");
-    box.appendChild(el("h3", null, r.title || "Untitled rule"));
-    var meta = el("p", "meta"), parts = [];
-    if (r.kind) parts.push(cap(r.kind));
-    if (r.jurisdiction) parts.push(r.jurisdiction);
-    if (parts.length) meta.appendChild(document.createTextNode(parts.join(" \u00b7 ")));
-    var when = r.status === "upcoming"
-      ? "Takes effect " + (r.effective ? fmtShort(r.effective) : "soon")
-      : "In force" + (r.effective ? " since " + fmtShort(r.effective) : "");
-    if (parts.length) meta.appendChild(document.createTextNode(" \u00b7 "));
-    meta.appendChild(el("span", r.status === "upcoming" ? "flag" : null, when));
-    if (r.changed && daysSince(r.changed) < 8) {
-      meta.appendChild(document.createTextNode(" \u00b7 "));
-      meta.appendChild(el("span", "new", "Updated " + fmtShort(r.changed)));
-    }
-    box.appendChild(meta);
-    if (r.summary) box.appendChild(el("p", null, r.summary));
-    if (r.impact) {
-      var imp = el("p", "impact");
-      imp.appendChild(el("b", null, "For Goodpointe: "));
-      imp.appendChild(document.createTextNode(r.impact));
-      box.appendChild(imp);
-    }
-    sources(box, r);
-    if (r.checked) box.appendChild(el("p", "checked", "Last checked " + fmtShort(r.checked)));
+    var box = el("article", "entry rule"), body = el("div"), side = el("div", "facts");
+    body.appendChild(el("h3", null, r.title || "Untitled rule"));
+    if (r.impact) body.appendChild(el("p", "impact", r.impact));
+    var more = document.createElement("details");
+    more.appendChild(el("summary", null, "What it says and sources"));
+    if (r.summary) more.appendChild(el("p", null, r.summary));
+    sources(more, r);
+    if (state.q) more.open = true;
+    body.appendChild(more);
+    var where = [r.jurisdiction, r.kind ? cap(r.kind) : ""].filter(Boolean).join(" \u00b7 ");
+    if (where) side.appendChild(el("span", null, where));
+    var up = r.status === "upcoming";
+    side.appendChild(el("span", up ? "status soon" : "status", up ? "Starts " + (r.effective ? fmtShort(r.effective) : "soon") : "In force"));
+    if (!up && r.effective) side.appendChild(el("span", null, "Since " + fmtShort(r.effective)));
+    if (r.changed && daysSince(r.changed) < 8) side.appendChild(el("span", "new", "Updated " + fmtShort(r.changed)));
+    if (r.checked) side.appendChild(el("span", null, "Verified " + fmtShort(r.checked)));
+    box.appendChild(body); box.appendChild(side);
     return box;
   }
+  var ROLES = [
+    { key: "selling", title: "Selling to government", why: "What government customers and procurement rules require of a vendor." },
+    { key: "building", title: "Building AI into products", why: "Disclosure, marketing claims, model provider terms and security practice." },
+    { key: "internal", title: "Using AI inside the company", why: "Hiring, staff tools and personal data." },
+    { key: "background", title: "Background", why: "Federal policy direction and rules abroad. Nothing to act on today." }
+  ];
+  function roleOf(r) { return r.role === "selling" || r.role === "building" || r.role === "internal" ? r.role : "background"; }
   function ruleMatches(r) {
     if (state.topic !== "all" && r.topic !== state.topic) return false;
     if (state.jur !== "all" && r.jurisdiction !== state.jur) return false;
@@ -271,23 +279,23 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
   function renderRules() {
     var main = $("main");
     main.textContent = "";
-    RULE_SECTIONS.forEach(function (s) {
-      if (state.topic !== "all" && state.topic !== s.key) return;
-      var all = state.rules.filter(function (r) { return r.topic === s.key; });
-      var shown = all.filter(ruleMatches);
-      if (state.q && !shown.length) return;
-      var sec = el("section"), h = el("h2", null, s.title);
-      if (shown.length) h.appendChild(el("small", null, count(shown.length)));
+    if (state.rulesFailed || !state.rules.length) {
+      main.appendChild(el("p", "none", state.rulesFailed ? "The rules list could not be loaded. Reload the page to try again." : "Nothing listed yet."));
+      return;
+    }
+    var n = 0;
+    ROLES.forEach(function (s) {
+      var shown = state.rules.filter(function (r) { return roleOf(r) === s.key && ruleMatches(r); });
+      if (!shown.length) return;
+      n += 1;
+      var sec = el("section"), h = el("h2", null, n + ". " + s.title);
+      h.appendChild(el("small", null, shown.length + (shown.length === 1 ? " rule" : " rules")));
       sec.appendChild(h);
-      var lastGroup = null;
-      shown.forEach(function (r) {
-        if (s.key === "business" && r.group && r.group !== lastGroup) { sec.appendChild(el("p", "day", r.group)); lastGroup = r.group; }
-        sec.appendChild(ruleEntry(r));
-      });
-      if (!shown.length) sec.appendChild(el("p", "none", state.rulesFailed ? "The rules list could not be loaded. Reload the page to try again." : (all.length ? "No rules match the current filters." : "Nothing listed yet.")));
+      sec.appendChild(el("p", "why", s.why));
+      shown.forEach(function (r) { sec.appendChild(ruleEntry(r)); });
       main.appendChild(sec);
     });
-    if (!main.childNodes.length) main.appendChild(el("p", "none", "No current rule matches that search. Try a shorter word or clear the filters."));
+    if (!main.childNodes.length) main.appendChild(el("p", "none", "No current rule matches. Try a shorter word or clear the filters."));
   }
 
   function matches(it) {
@@ -313,14 +321,18 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
     var rulesView = state.view === "rules";
     $("dates").hidden = rulesView;
     $("dates").style.display = rulesView ? "none" : "";
-    $("sumhead").textContent = rulesView ? "About this list" : "Summary";
+    $("sumhead").textContent = rulesView ? "The short version" : "Summary";
     $("watchhead").textContent = rulesView ? "Taking effect soon" : "Upcoming dates";
     $("q").placeholder = rulesView ? "Search current rules" : "Search all briefs";
     document.querySelector('.tabs button[data-topic="other"]').textContent = rulesView ? "AI tools and models" : "AI advancements";
     if (rulesView) {
-      points.hidden = true; note.hidden = true;
+      points.textContent = "";
+      state.rulesOverview.forEach(function (s) { points.appendChild(el("li", null, s)); });
+      points.hidden = !state.rulesOverview.length;
+      note.textContent = "Rechecked every morning and updated when a rule is added, changed or withdrawn. A working reference, not legal advice.";
+      note.hidden = false;
       $("dateline").textContent = state.rulesUpdated ? "Last updated " + fmtLong(state.rulesUpdated) : "Current rules and guidelines";
-      $("lead").textContent = "The AI rules and guidelines that apply to Goodpointe today: those in force, and those enacted and about to take effect. The list is rechecked every morning and updated when a rule is added, changed or withdrawn.";
+      $("lead").textContent = "The standing AI rules and guidelines that bear on Goodpointe, grouped by what the company is doing when they apply.";
       return;
     }
     points.hidden = !list.length;
@@ -454,6 +466,7 @@ footer p + p { margin-top: 6px; color: #b0b0b0; }
       var order = { "business": 0, "deepseek": 1, "other": 2 };
       state.rules = (data && Array.isArray(data.rules) ? data.rules : []).filter(function (r) { return r && r.title && order[r.topic] != null; });
       state.rulesUpdated = data && parseDate(data.updated) ? data.updated : null;
+      state.rulesOverview = (data && Array.isArray(data.overview) ? data.overview : []).filter(function (s) { return typeof s === "string" && s.trim(); });
       if (state.view === "rules") render();
     })
     .catch(function () { state.rulesFailed = true; if (state.view === "rules") render(); });
