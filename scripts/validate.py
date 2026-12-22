@@ -52,6 +52,9 @@ for i, b in enumerate(briefs[:-1]):
     previous = d
     if not (isinstance(b.get("topLine"), str) and b["topLine"].strip()):
         err(f"{where}: topLine is missing")
+    # Briefs written after the review pass was introduced must record it.
+    if d >= "2026-12-23" and "Review pass:" not in str(b.get("note", "")):
+        err(f'{where}: note must end with the "Review pass: ..." sentence from Step 3b')
     items = b.get("items")
     if not isinstance(items, list):
         err(f"{where}: items must be a list")

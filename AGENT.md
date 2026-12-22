@@ -117,6 +117,16 @@ Field rules:
 - `watch`: upcoming effective dates, comment deadlines and hearings surfaced today, soonest first. May be an empty list.
 - Plain text only in every field: no HTML and no Markdown.
 
+## Step 3b: review pass
+
+Do this after the draft brief is complete and before storing it. Its job is to catch what the first pass missed or got wrong, so treat the draft as someone else's work. If you have a tool for starting a subagent, give this whole section and the draft to a fresh subagent and apply what it reports; otherwise do it yourself as a separate pass.
+
+1. **Missed stories.** Build a fresh list of the day's main headlines without looking at the draft: fetch the Google News feeds for `artificial+intelligence+regulation`, `artificial+intelligence+law`, `AI+government`, `DeepSeek` and `AI+model+release`, and run two broad web searches for today's AI policy news and today's AI news. Write down the 12 most widely covered stories. For each one that is not in the draft, decide: add it (confirm it from a page you open, as in Step 2), or leave it out because it fails the relevance test or is outside the window. A story covered by three or more outlets that affects governments, software vendors, DeepSeek or major AI models should be in the brief.
+2. **Fact check.** For every item in the draft, reopen its source page and check each specific claim in the headline and summary against it: dates, amounts, vote counts, names of laws and agencies, and who did what. Correct anything the page does not support. Remove any claim you cannot find on a page you opened.
+3. **Outdated status.** For every item about something still moving (a bill, a lawsuit, a proposed rule, a pending order), search for news from the last 24 hours on it and update the summary to the newest confirmed status.
+4. **Limits and order.** Re-apply the item limits. If there are too many, keep the items that matter most to a government software vendor. Put the most important item first within each topic.
+5. **Record it.** End the `note` field with one sentence in this form: "Review pass: checked N headlines, added A, corrected C, removed R." Use real counts, including zeros.
+
 ## Step 4: store
 
 1. The checkout may not be on a branch. Run `git fetch origin main && git checkout -B main origin/main` so you are on `main` with the latest `briefs.json`.
