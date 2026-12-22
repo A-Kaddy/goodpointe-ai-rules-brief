@@ -10,7 +10,7 @@
     "No new DeepSeek government action today; a report says its newest Flash model can break into some web apps in under five minutes.",
     "Anthropic released Claude Opus 5.6 and Sonnet 5.6, and OpenAI launched a cyber-defense model and an invitation-only program for its newest model."
    ],
-   "note": "Window: roughly the last 24 to 48 hours (Dec. 21-22, 2026). Skipped: congress.gov and thehill.com returned 403 (used Roll Call and CNBC instead); china.org.cn and Beijing Review returned 503 (used the Belt and Road Portal's Xinhua copy); the Illinois General Assembly site returned 403 (used Fox 32 and a Norton Rose Fulbright summary). No official copy of the White House task force memo was found online, so that item cites AP coverage only. Agent Reach was not used: its install step was blocked by the run's permission controls. Review pass: checked 8 headlines, added 4, corrected 4, removed 0.",
+   "note": "Covers December 21 and 22. Several government sites blocked automated reading, so some laws are cited through news or law-firm coverage, and the White House task force memo is cited from Associated Press coverage because no official copy was found online. Review pass: checked 8 headlines, added 4, corrected 4, removed 0.",
    "deepseekStanding": "DeepSeek remains barred for federal civilian agencies under an October 2026 DHS order that also covers third-party products built on DeepSeek, and for defense contractors since October; a Senate proposal to extend the defense ban to other Chinese AI firms stalled with the fiscal 2027 defense bill.",
    "items": [
     {
@@ -150,6 +150,11 @@
      "date": "2026-12-28",
      "text": "China's NPC Standing Committee session opens (through Dec. 31) and deliberates a proposal for a draft AI law.",
      "url": "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Colorado SB 26-189 takes effect: developers of AI that materially influences decisions about government services must give deployers technical documentation.",
+     "url": "https://leg.colorado.gov/bills/sb26-189"
     },
     {
      "date": "2027-01-01",
