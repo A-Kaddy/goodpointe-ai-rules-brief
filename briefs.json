@@ -1,3 +1,86 @@
-{"briefs":[
-{"date":"0000-00-00","placeholder":true}
-]}
+{
+"briefs": [
+{
+"date": "2026-12-22",
+"topLine": "The FTC's record $1 billion COPPA settlement with Google over default-on Gemini for children shows regulators will act on AI features switched on by default, which matters for any vendor whose products reach school or public-sector users. Anthropic and OpenAI both shipped major models on Dec 21.",
+"note": "Window widened to 72 hours. Searches found no new DeepSeek action in that window. The House vote on the Senate-passed AI chip export bill (S.6088) and the White House cybersecurity memo NSPM-19 (Dec 11) were left out because the vote result could not be confirmed and the memo is outside the window; NSPM-19 is on the watch list. The Illinois, FTC and EU sources could not all be opened on official sites (ilga.gov blocked; no official EU page opened), so those items carry coverage links only where noted. Federal Register search showed no relevant new AI rules; the Federal Register page for a deepfake-detection notice was blocked. Agent Reach was not used.",
+"deepseekStanding": "DeepSeek is barred from US defense contractors since October, and House committee leaders have called for a near-total ban on Chinese-developed AI for federal agencies and contractors, with Senate defense bill language that would name Moonshot AI, Alibaba and Zhipu; the annual defense bill had not passed as of mid-December.",
+"items": [
+{
+"topic": "business",
+"headline": "FTC and Google settle for a record $1 billion over default-on Gemini for children",
+"summary": "The FTC filed a proposed order on Dec 16 requiring Google to pay $1 billion, delete certain children's data collected through Gemini, and let schools and parents use Search without Gemini chat features; it still needs approval by a federal judge. For a vendor selling to schools and local governments, it signals that AI features enabled by default for minors, without parental or school consent, draw major penalties.",
+"jurisdiction": "US federal",
+"type": "enforcement",
+"officialName": "Federal Trade Commission",
+"officialUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+"coverageName": "Tech Startups",
+"coverageUrl": "https://techstartups.com/2026/12/16/google-to-pay-record-1-billion-in-ftc-settlement-let-schools-opt-out-of-ai-mode-and-other-ai-features/"
+},
+{
+"topic": "business",
+"headline": "Illinois frontier AI safety law takes effect Jan 1, 2027",
+"summary": "Illinois' Artificial Intelligence Safety Measures Act, signed July 6, 2026, requires developers of frontier models to publish safety frameworks and report incidents, with annual third-party audits for large developers from Jan 1, 2028 and fines up to $3 million for repeat violations. It targets model developers rather than software vendors, but a company building on those models should expect their providers to pass along new disclosure and contract terms.",
+"jurisdiction": "Illinois",
+"type": "law",
+"coverageName": "DLA Piper",
+"coverageUrl": "https://www.dlapiper.com/en-ie/insights/publications/2026/07/the-artificial-intelligence-safety-measures-act-illinois",
+"date": "2027-01-01"
+},
+{
+"topic": "business",
+"headline": "EU AI Act high-risk deadlines pushed back to December 2027 and August 2028",
+"summary": "Under the EU's Digital Omnibus on AI, stand-alone high-risk AI obligations (such as employment, education and essential services) now apply from Dec 2, 2027, and those for AI embedded in regulated products from Aug 2, 2028; Article 50 transparency duties still apply from Aug 2026. This gives vendors selling into European public bodies more time, but commentators advise against pausing compliance work.",
+"jurisdiction": "EU",
+"type": "law",
+"coverageName": "Diginomica",
+"coverageUrl": "https://www.diginomica.com/more-time-eu-ai-compliance-enterprises-shouldnt-wait",
+"date": "2027-12-02"
+},
+{
+"topic": "other",
+"headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+"summary": "Anthropic released both models on Dec 21 for coding, analysis and visual work, at unchanged API prices ($4 and $20 per million tokens for Opus, $2 and $10 for Sonnet), available on AWS, Google Cloud and Microsoft Foundry. For a software company, stronger coding and document and chart reading can lower the cost of building features and processing inspection or asset documents, and the vendor reports improved vulnerability finding.",
+"jurisdiction": "Global",
+"type": "news",
+"officialName": "Anthropic",
+"officialUrl": "https://www.anthropic.com/news/claude-opus-5-6",
+"coverageName": "Anthropic news page",
+"coverageUrl": "https://www.anthropic.com/news"
+},
+{
+"topic": "other",
+"headline": "OpenAI launches GPT-6.2 Cyber for finding and patching vulnerabilities",
+"summary": "OpenAI released GPT-6.2 Cyber on Dec 21 to select customers, able to find, validate and patch vulnerabilities, including in compiled binaries and firmware, and expanded access to other models with fewer cybersecurity refusals. For a cloud vendor to governments, this means faster defensive scanning is available, and attackers are likely to gain similar tools, which raises expectations in security reviews.",
+"jurisdiction": "Global",
+"type": "news",
+"officialName": "OpenAI",
+"officialUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+"coverageName": "OpenAI news page",
+"coverageUrl": "https://openai.com/news/"
+}
+],
+"watch": [
+{
+"date": "2027-01-01",
+"text": "Illinois Artificial Intelligence Safety Measures Act main provisions take effect",
+"url": "https://www.dlapiper.com/en-ie/insights/publications/2026/07/the-artificial-intelligence-safety-measures-act-illinois"
+},
+{
+"date": "2027-01-10",
+"text": "About 30 days after NSPM-19 (signed Dec 11): federal interagency process on incident reporting and response due; agencies also to identify conditions on state and local cybersecurity grants",
+"url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/"
+},
+{
+"date": "2027-12-02",
+"text": "EU AI Act high-risk obligations for stand-alone systems begin to apply under the Omnibus extension",
+"url": "https://www.diginomica.com/more-time-eu-ai-compliance-enterprises-shouldnt-wait"
+}
+]
+},
+{
+"date": "0000-00-00",
+"placeholder": true
+}
+]
+}
