@@ -24,6 +24,23 @@ Limits: at most 6 `business` items, 4 `deepseek` items, 4 `other` items. Fewer i
 - A source that fails or is blocked is skipped after one attempt and named in the `note` field. The brief still ships.
 - Never include anything you could not confirm from a page you opened in this run.
 
+## How thorough to be
+
+This brief is read by company leaders, and a thin brief on a busy news day is a failure. Expect a proper run to take 10 to 20 minutes and several dozen tool calls. Do not write the brief until every line below is done:
+
+- **All seven Google News queries** fetched, and the headlines from the last 72 hours listed for yourself.
+- **One search pass per area**, each with at least two differently worded searches: (a) US federal AI policy, enforcement and executive actions; (b) US state AI laws, including which take effect soon; (c) AI in government procurement and contracting; (d) EU, UK and Canada; (e) AI lawsuits and court rulings; (f) DeepSeek and other China-developed models in government and contractor use; (g) AI advancements.
+- **AI advancements pass**: check what the major labs released in the last 72 hours (OpenAI, Anthropic, Google, Meta, Microsoft, Mistral, xAI and notable open-weight releases), using their own news or blog pages as the official source.
+- **Latest status check**: for every story you plan to include, search once more for a newer development (a later vote, signature, ruling or correction) and report the newest confirmed status. Never describe a step as upcoming if it has already happened.
+- **Blocked page**: if one page for a story is blocked, try at least two other pages for the same story (another outlet, the agency's press release, a law firm summary) before dropping it or its official link.
+- **Open at least 15 pages** in total across the run.
+
+Relevance test for each item: would a leader of a company that sells cloud software to cities and counties want to know this? Drop items that only matter to other industries.
+
+A day with fewer than 4 items in total is unusual. Before shipping one, widen the window to 72 hours and repeat the search passes with different wording. If it is still thin, say exactly which passes found nothing in the `note` field.
+
+If a brief for today already exists, still do the full collection. Replace the existing entry only if yours is at least as complete; otherwise add any confirmed new items to it and keep the rest.
+
 ## Step 1: collect
 
 Fetch these first, with `curl` or your web fetch tool. They are free and need no key.
