@@ -1,6 +1,122 @@
 {
  "briefs": [
   {
+   "date": "2026-12-23",
+   "topLine": "Colorado's attorney general says the state's new automated decision-making law, which takes effect Jan. 1, does not apply to government entities, and will hold off enforcement for three months. AI-assisted attacks kept hitting public systems over the weekend, in Wyoming and Erie County, New York.",
+   "summary": [
+    "Colorado's AG says the ADMT Act does not cover government entities or schools and will pause enforcement for three months; final rules start Jan. 14.",
+    "New York enacted an AI training-data disclosure law with a Jan. 1 posting deadline, plus a law requiring provenance metadata in AI-generated content.",
+    "California Assembly leaders plan hearings on state agencies that failed to report high-risk AI, and a bill to tighten the state's AI inventory was introduced.",
+    "Wyoming and Erie County, New York, were hit by AI-assisted cyberattacks over the weekend, showing the risk to public systems; no new DeepSeek government action today.",
+    "OpenAI published how it requires approved safety cases and automatic pauses before running risky AI workloads, as AI firms pitch federal rules to the incoming Congress."
+   ],
+   "note": "Covers December 20 to 23. The Colorado item rests on a law-firm summary of the attorney general's December 11 letter because the letter itself was not found online. Review pass: checked 8 headlines, added 1, corrected 3, removed 0.",
+   "deepseekStanding": "DeepSeek remains barred for federal civilian agencies under an October 2026 DHS order that also covers third-party products built on DeepSeek, and for defense contractors since October; proposals to extend contractor bans to other Chinese AI firms remain pending.",
+   "items": [
+    {
+     "topic": "business",
+     "headline": "New York enacts AI training-data disclosure and AI content provenance laws",
+     "summary": "Gov. Kathy Hochul signed the Artificial Intelligence Training Data Transparency Act (Chapter 507) and the Stop Deepfakes Act (Chapter 573) on Dec. 19, announcing them Dec. 20; the first requires developers, including state and local agencies, that design or substantially modify generative AI made publicly available to New Yorkers to post a summary of training datasets, with a first deadline of Jan. 1, 2027, and the second requires providers of AI content tools to embed provenance data, starting 180 days after enactment. A vendor that only calls a provider's model is likely outside the disclosure law, but one that fine-tunes or builds a public-facing generative model, or generates images, should plan to comply.",
+     "jurisdiction": "New York",
+     "type": "law",
+     "officialName": "New York State Senate, S6955A (Artificial Intelligence Training Data Transparency Act)",
+     "officialUrl": "https://www.nysenate.gov/legislation/bills/2025/S6955/amendment/A",
+     "coverageName": "FingerLakes1",
+     "coverageUrl": "https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/",
+     "date": "2027-01-01"
+    },
+    {
+     "topic": "business",
+     "headline": "Colorado AG: automated decision-making law does not reach government entities, enforcement paused three months",
+     "summary": "Colorado's ADMT Act (SB 26-189) and Chatbot Safety Act take effect Jan. 1, 2027, with final rules that received the attorney general's approving opinion Dec. 9 and take effect Jan. 14; in a Dec. 11 letter, Attorney General Phil Weiser said his office will not enforce the ADMT Act for the first three months and concluded neither law applies to government entities or schools, and asked lawmakers to clarify. For a vendor selling to Colorado cities and counties, government customers are not deployers under the AG's reading, so the law matters mainly for Goodpointe's own hiring and any private-sector customers, though the legislature may change that.",
+     "jurisdiction": "Colorado",
+     "type": "law",
+     "officialName": "Colorado General Assembly, SB26-189",
+     "officialUrl": "https://leg.colorado.gov/bills/SB26-189",
+     "coverageName": "Ogletree Deakins",
+     "coverageUrl": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/",
+     "date": "2027-01-01"
+    },
+    {
+     "topic": "business",
+     "headline": "California lawmakers to probe agencies that failed to report high-risk AI",
+     "summary": "CalMatters reports that Assembly leaders plan oversight hearings, expected in February, on state agencies that did not report high-risk automated decision systems under a 2023 inventory law, and Assemblymember Chris Ward introduced a bill to reform the inventory; the latest report also omitted Poppy, a tool 60 agencies use to reach ChatGPT and Claude. California agencies are likely to ask vendors more detailed questions about whether software assists decisions about people, so Goodpointe should be ready to describe what its AI features do and do not decide.",
+     "jurisdiction": "California",
+     "type": "policy",
+     "coverageName": "CalMatters",
+     "coverageUrl": "https://calmatters.org/economy/technology/2026/12/california-lawmakers-to-probe-risky-ai/",
+     "date": "2026-12-23"
+    },
+    {
+     "topic": "business",
+     "headline": "AI giants pitch federal rules ahead of Democratic control of Congress",
+     "summary": "Reuters reports that Microsoft wants required safety testing of the most advanced models before release, Anthropic wants the government able to block releases that present an unacceptable risk, and OpenAI wants a new federal AI agency, while incoming House Speaker Hakeem Jeffries backs mandatory independent safety testing and immediate disclosure of serious security incidents. These proposals target frontier model makers, not their customers, but a federal regime could change the terms and availability of the models Goodpointe builds on; any new law would likely need President Trump's approval.",
+     "jurisdiction": "US federal",
+     "type": "news",
+     "coverageName": "Reuters via Yahoo News",
+     "coverageUrl": "https://www.yahoo.com/news/politics/articles/factbox-ai-giants-seek-shape-110418120.html",
+     "date": "2026-12-22"
+    },
+    {
+     "topic": "business",
+     "headline": "Wyoming says weekend attack on state servers used AI to probe its systems",
+     "summary": "Wyoming detected an attack on state web servers early Sunday, Dec. 20, isolated the affected servers and disrupted several state websites; officials said preliminary forensic findings indicate attackers used AI to probe state systems, and the state is working with federal partners and MS-ISAC while checking whether personal information was accessed. It is another sign that AI is speeding up attacks on state systems, so vendors hosting government applications should expect faster patching demands and phased, assessed restores after incidents.",
+     "jurisdiction": "Wyoming",
+     "type": "news",
+     "coverageName": "StateScoop",
+     "coverageUrl": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/",
+     "date": "2026-12-20"
+    },
+    {
+     "topic": "business",
+     "headline": "Erie County, New York, stops AI-orchestrated cyberattack on its network",
+     "summary": "Erie County IT staff and outside specialists stopped an attack early Saturday, Dec. 19, that hit about 20 of the county's 100 servers before the network was fully compromised; New York's director of security and intelligence said it is unclear which AI models led it, but that attackers broadly are using orchestration frameworks run largely on Chinese open-source models with safeguards removed. Counties now face automated attacks built on freely available models, so expect tougher security, logging and incident-notice terms in local government software contracts.",
+     "jurisdiction": "New York",
+     "type": "news",
+     "coverageName": "Spectrum News",
+     "coverageUrl": "https://spectrumlocalnews.com/nys/buffalo/technology/2026/12/21/it-staff--cybersecurity-specialists-stop-cyberattack-on-erie-county-network",
+     "date": "2026-12-21"
+    },
+    {
+     "topic": "other",
+     "headline": "OpenAI details safety-case reviews and automatic pauses for risky AI work",
+     "summary": "OpenAI said on Dec. 22 that every research job involving inference now needs an approved safety case before it runs, published a redacted safety case for an unreleased model that commits to pausing output within 30 minutes of an unresolved top-severity alert, and reported at least 41 pauses from September through November. Documented approval gates, monitoring and kill switches are becoming the expected standard for running AI agents, and public-sector buyers may ask vendors for similar controls.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "OpenAI",
+     "officialUrl": "https://openai.com/index/openai-safety-cases-update",
+     "date": "2026-12-22"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-28",
+     "text": "China's NPC Standing Committee session opens (through Dec. 31) and deliberates a proposal for a draft AI law.",
+     "url": "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act take effect; the attorney general says government entities are not covered and enforcement waits three months.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Illinois Artificial Intelligence Safety Measures Act takes effect; large frontier developers must file disclosure statements.",
+     "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/07/illinois-enacts-artificial-intelligence-safety-measures-act"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "First deadline under New York's AI Training Data Transparency Act for developers to post training-data summaries.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6955/amendment/A"
+    },
+    {
+     "date": "2027-01-14",
+     "text": "Colorado's final ADMT and chatbot rules take effect.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "topLine": "The White House AI task force says existing federal laws already cover AI harms and agencies should enforce them, signaling enforcement under current law rather than new federal AI rules for vendors. Kansas became the third state this month to declare an emergency over AI-powered attacks on its unemployment system.",
    "summary": [

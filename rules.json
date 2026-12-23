@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "overview": [
     "Keep DeepSeek out of products and off work devices. Federal agencies, the Defense Department, Texas and several other states ban it, and government buyers ask for that in writing.",
     "Most state AI laws target decisions about people, such as hiring. Pavement and asset scoring is likely outside them, but AI used in Goodpointe's own hiring can be covered in Illinois, Colorado and California.",
@@ -22,7 +22,7 @@
       "impact": "Binding on federal buyers only, but it is the template many state and local contracts copy. Be ready to promise in writing that customer data is never used to train AI, and that data can be exported.",
       "officialName": "OMB Memorandum M-25-22 (White House)",
       "officialUrl": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "us-omb-m-26-04-unbiased-ai",
@@ -38,7 +38,9 @@
       "impact": "Applies only to federal purchases. If Goodpointe ships LLM features to a federal or federally aligned buyer, expect requests for the model provider's model card and usage policy. Keep those documents on file for each model used.",
       "coverageName": "Crowell & Moring client alert",
       "coverageUrl": "https://www.crowell.com/en/insights/client-alerts/in-bid-to-ban-woke-ai-white-house-imposes-transparency-requirements-on-contractors",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23",
+      "officialName": "OMB Memorandum M-26-04 (White House)",
+      "officialUrl": "https://www.whitehouse.gov/wp-content/uploads/2025/12/M-26-04-Increasing-Public-Trust-in-Artificial-Intelligence-Through-Unbiased-AI-Principles-1.pdf"
     },
     {
       "id": "us-ftc-ai-marketing-claims",
@@ -49,11 +51,12 @@
       "jurisdiction": "US federal",
       "kind": "guidance",
       "status": "in_force",
-      "summary": "The FTC uses Section 5 of the FTC Act against companies that overstate what their AI can do. Recent orders include Workado (unsupported accuracy claims for an AI detector) and Air AI (unsupported performance claims). A policy statement on AI accuracy was proposed July 1, 2026; no final version was found.",
+      "summary": "The FTC uses Section 5 of the FTC Act against companies that overstate what their AI can do. It finalized an order against Workado over unsupported accuracy claims and proposed one against Air AI over performance claims. A policy statement on AI accuracy was proposed July 1, 2026; no final version was found.",
       "impact": "Any accuracy, savings or performance claim about AI features in sales decks, proposals and the website needs evidence on file. Do not describe ordinary analytics as AI, and do not hide limits in fine print.",
       "coverageName": "Holland & Knight, A Look at the FTC's Current Approach to AI Regulation (Aug 2026)",
       "coverageUrl": "https://www.hklaw.com/en/insights/publications/2026/08/a-look-at-the-ftcs-current-approach-to-ai-regulation",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23",
+      "changed": "2026-12-23"
     },
     {
       "id": "us-eo-14365-state-ai-law-preemption",
@@ -71,7 +74,7 @@
       "officialUrl": "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/",
       "coverageName": "Cloud Security Alliance research note, State AI Laws Take Hold as Federal Preemption Stalls",
       "coverageUrl": "https://labs.cloudsecurityalliance.org/research/csa-research-note-us-ai-regulation-preemption-compliance-202/",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "mn-mnit-public-ai-services-security-standard",
@@ -130,13 +133,14 @@
       "kind": "law",
       "status": "upcoming",
       "effective": "2027-01-01",
-      "summary": "Signed May 14, 2026. Replaces the 2024 Colorado AI Act, which never took effect. From January 1, 2027, developers of technology that materially influences consequential decisions about people must give deployers documentation; deployers must notify consumers, explain adverse outcomes within 30 days and offer human review. Attorney General enforces, with a 60-day cure period until 2030.",
-      "impact": "Pavement and asset scoring is not a consequential decision about a person, so core products are likely outside it. It would apply if Goodpointe uses AI to screen Colorado job applicants. State this position in Colorado bids.",
+      "summary": "Signed May 14, 2026; replaces the 2024 Colorado AI Act. From January 1, 2027, developers of technology that materially influences consequential decisions must document it for deployers; deployers must notify people and offer human review. Final rules take effect January 14, 2027. The AG will not enforce for three months and says government entities and schools are not covered.",
+      "impact": "Under the AG's reading, Colorado cities and counties are not covered deployers, so sales to them are likely outside it. It would apply if Goodpointe uses AI to screen Colorado job applicants. Watch for legislative fixes.",
       "officialName": "Colorado General Assembly, SB26-189 Automated Decision-Making Technology",
       "officialUrl": "https://leg.colorado.gov/bills/SB26-189",
-      "coverageName": "Squire Patton Boggs, U.S. AI Law 2026 Midyear State Update (National Law Review)",
-      "coverageUrl": "https://natlawreview.com/article/us-ai-law-2026-midyear-state-update",
-      "checked": "2026-12-22"
+      "coverageName": "Ogletree Deakins, Colorado AI Rules Take Effect January 14, 2027 Amid AG Concerns",
+      "coverageUrl": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/",
+      "checked": "2026-12-23",
+      "changed": "2026-12-23"
     },
     {
       "id": "tx-traiga-hb149",
@@ -205,6 +209,25 @@
       "coverageName": "Cooley, State AI Laws: Where Are They Now (Apr 2026)",
       "coverageUrl": "https://www.cooley.com/news/insight/2026/2026-04-24-state-ai-laws-where-are-they-now",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "ny-ai-training-data-transparency-act",
+      "role": "building",
+      "topic": "business",
+      "group": "US states",
+      "title": "New York AI Training Data Transparency Act",
+      "jurisdiction": "New York",
+      "kind": "law",
+      "status": "in_force",
+      "effective": "2026-12-19",
+      "summary": "Signed December 19, 2026 (Chapter 507), effective immediately. Developers, including state and local agencies, that design, code or substantially modify generative AI models or services made publicly available to New Yorkers must post documentation of training data, including a high-level dataset summary. First deadline January 1, 2027, covering models released or substantially modified since January 1, 2022.",
+      "impact": "Applies only if Goodpointe builds or substantially modifies a generative AI model offered publicly in New York; then post a training-data summary. Calling a provider's model unchanged is likely outside it; keep the provider's summary on file.",
+      "officialName": "New York State Senate, S6955A",
+      "officialUrl": "https://www.nysenate.gov/legislation/bills/2025/S6955/amendment/A",
+      "coverageName": "FingerLakes1, Hochul signs New York laws to help identify deepfakes and disclose AI training data",
+      "coverageUrl": "https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/",
+      "checked": "2026-12-23",
+      "changed": "2026-12-23"
     },
     {
       "id": "eu-ai-act-obligations-in-force",
