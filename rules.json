@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "overview": [
     "Keep DeepSeek out of products and off work devices. Federal agencies, the Defense Department, Texas and several other states ban it, and government buyers ask for that in writing.",
     "Most state AI laws target decisions about people, such as hiring. Pavement and asset scoring is likely outside them, but AI used in Goodpointe's own hiring can be covered in Illinois, Colorado and California.",
@@ -41,6 +41,25 @@
       "checked": "2026-12-23",
       "officialName": "OMB Memorandum M-26-04 (White House)",
       "officialUrl": "https://www.whitehouse.gov/wp-content/uploads/2025/12/M-26-04-Increasing-Public-Trust-in-Artificial-Intelligence-Through-Unbiased-AI-Principles-1.pdf"
+    },
+    {
+      "id": "us-gsa-gsar-539-ai-clause",
+      "role": "selling",
+      "topic": "business",
+      "group": "US federal",
+      "title": "GSA AI acquisition clause (GSAR Part 539 class deviation)",
+      "jurisdiction": "US federal",
+      "kind": "regulation",
+      "status": "in_force",
+      "effective": "2026-10-19",
+      "summary": "GSA contract clause for buying AI, effective October 19, 2026. Applies when the government buys or directly uses LLM-enabled systems or tools that process government data. Keeps government ownership and control of its data, deletion and traceability, testing rights, and requires notice within seven days of material changes that weaken safeguards or degrade performance.",
+      "impact": "Applies only if Goodpointe sells AI-enabled products through GSA contracts. Its data ownership, deletion and change-notice terms are likely to appear in other public contracts, so keep model change logs and data deletion procedures ready.",
+      "officialName": "U.S. General Services Administration, GSAR 539 clause key changes",
+      "officialUrl": "https://www.gsa.gov/system/files/Flyer_GSAR%20539%20SI%20Clause.pdf",
+      "coverageName": "FedScoop, GSA issued an AI acquisition policy for new contracts",
+      "coverageUrl": "https://fedscoop.com/gsa-issued-an-ai-acquisition-policy-for-new-contracts-heres-what-it-says/",
+      "checked": "2026-12-24",
+      "changed": "2026-12-24"
     },
     {
       "id": "us-ftc-ai-marketing-claims",
@@ -89,7 +108,7 @@
       "impact": "Applies when working for Minnesota state agencies such as MnDOT, not directly to cities or counties. Expect Minnesota public buyers to ask how AI features handle protected data and whether the AI service is approved.",
       "officialName": "Minnesota IT Services, Public Artificial Intelligence Services Security Standard",
       "officialUrl": "https://mn.gov/mnit/government/policies/security/ai-standard/",
-      "checked": "2026-12-22"
+      "checked": "2026-12-24"
     },
     {
       "id": "mn-mndot-it-003-generative-ai-standard",
@@ -121,7 +140,7 @@
       "impact": "Goodpointe is likely under the threshold or within the small business exemption, and its government customers are exempt. Confirm that with counsel once, and recheck if a product starts holding data about residents.",
       "officialName": "Minnesota Statutes 325M.12 (applicability) and 325M.14 (consumer rights)",
       "officialUrl": "https://www.revisor.mn.gov/statutes/cite/325M.14",
-      "checked": "2026-12-22"
+      "checked": "2026-12-24"
     },
     {
       "id": "co-sb26-189-automated-decision-making",
@@ -158,7 +177,7 @@
       "officialUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
       "coverageName": "Greenberg Traurig, TRAIGA: Key Provisions",
       "coverageUrl": "https://www.gtlaw.com/en/insights/2025/6/traiga-key-provisions-of-texas-new-artificial-intelligence-governance-act",
-      "checked": "2026-12-22"
+      "checked": "2026-12-24"
     },
     {
       "id": "ca-ccpa-admt-regulations",
@@ -176,7 +195,7 @@
       "officialUrl": "https://cppa.ca.gov/regulations/ccpa_updates.html",
       "coverageName": "Ogletree Deakins, Deadline Approaches for California ADMT Rules (National Law Review, Nov 2026)",
       "coverageUrl": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology",
-      "checked": "2026-12-22"
+      "checked": "2026-12-24"
     },
     {
       "id": "il-hb3773-ai-in-employment",
@@ -188,11 +207,12 @@
       "kind": "law",
       "status": "in_force",
       "effective": "2026-01-01",
-      "summary": "Amends the Illinois Human Rights Act. Employers may not use AI, including generative AI, in hiring, promotion, discipline or other employment decisions in a way that discriminates on protected characteristics, even unintentionally. The law also calls for employee and applicant notice; state rules setting the notice details were drafted but are not final.",
-      "impact": "Applies to Goodpointe as an employer only if it has Illinois employees or applicants. If AI tools screen resumes or rate staff, tell Illinois candidates and employees, and keep a record of the tools used.",
-      "coverageName": "Ogletree Deakins, Illinois Unveils Draft Notice Rules on AI Use in Employment",
-      "coverageUrl": "https://ogletree.com/insights-resources/blog-posts/illinois-unveils-draft-notice-rules-on-ai-use-in-employment-ahead-of-discrimination-ban/",
-      "checked": "2026-12-22"
+      "summary": "Amends the Illinois Human Rights Act. Employers may not use AI in hiring, promotion, discipline or other employment decisions in a way that discriminates on protected characteristics. Notice is also required; revised proposed notice rules published December 18, 2026 would cover employers with one or more employees and require three years of records. Not final.",
+      "impact": "Applies only if Goodpointe has Illinois employees or applicants. If AI tools screen resumes or rate staff, list them now, tell Illinois candidates and employees, and keep records of the tools used.",
+      "coverageName": "Duane Morris, Illinois Proposes Rules Implementing AI Notice Requirements for Employers",
+      "coverageUrl": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html",
+      "checked": "2026-12-24",
+      "changed": "2026-12-24"
     },
     {
       "id": "ut-ai-policy-act",

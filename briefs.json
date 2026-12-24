@@ -1,6 +1,140 @@
 {
  "briefs": [
   {
+   "date": "2026-12-24",
+   "topLine": "Microsoft found attackers running a five-day automated hacking campaign on DeepSeek models for about $30, and Ivanti's cloud service desk has been offline since Dec. 21 after an attack using AI tools. Cheap AI-driven attacks are now the main AI risk for a cloud vendor to local government.",
+   "summary": [
+    "Microsoft says attackers used two DeepSeek models in agentic hacking campaigns that hit 25 financial-institution hostnames for about $30 in inference.",
+    "Ivanti suspended its cloud IT service management product after attackers using AI tools reached stored customer credentials; it remained suspended on Dec. 24.",
+    "The Justice Department dropped its court challenge to Colorado's AI law after the state replaced it; the new law still takes effect Jan. 1.",
+    "Illinois published revised proposed rules on notifying workers when AI influences employment decisions, and Cloudflare reports a 3,000% jump in AI-driven attack-response calls.",
+    "Sam Altman called for a federal agency to oversee the most powerful AI systems, while Google and Anthropic released new AI tools for cyber defense."
+   ],
+   "note": "Covers December 22 to 24. The Illinois item rests on a law-firm summary because the proposed rules were not found on the state's own site. Review pass: checked 8 headlines, added 1, corrected 4, removed 0.",
+   "deepseekStanding": "DeepSeek remains barred for federal civilian agencies under an October 2026 DHS order that also covers third-party products built on DeepSeek, and for defense contractors since October; proposals to extend contractor bans to other Chinese AI firms remain pending.",
+   "items": [
+    {
+     "topic": "business",
+     "headline": "Justice Department drops its challenge to Colorado's AI law after the state replaced it",
+     "summary": "On Dec. 23 the Justice Department voluntarily dismissed, without prejudice, its complaint in intervention against Colorado because the state repealed its algorithmic discrimination law (SB24-205) and replaced it with new legislation that omits the challenged provisions; xAI, which brought the original April 2026 suit, has also dismissed its case, and the department said it will keep closely watching state efforts to regulate AI. Colorado's replacement automated decision-making law now faces no federal court challenge as it takes effect Jan. 1, but federal pressure on state AI laws continues.",
+     "jurisdiction": "Colorado",
+     "type": "court",
+     "officialName": "U.S. Department of Justice",
+     "officialUrl": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
+     "date": "2026-12-23"
+    },
+    {
+     "topic": "business",
+     "headline": "Illinois proposes revised rules on notice when AI influences employment decisions",
+     "summary": "The Illinois Department of Human Rights published proposed rules in the Illinois Register on Dec. 18 to implement the notice part of the state's AI-in-employment law (HB 3773, in effect since Jan. 1, 2026); they would apply to every employer with one or more employees, require notices naming the AI product, developer and vendor, the decisions it affects and the data it uses, and require three years of records, with comments due about Feb. 1, 2027, the day of a public hearing. If Goodpointe recruits or employs anyone in Illinois and uses AI tools in screening, hiring or reviews, it should list those tools now so it can issue notices once the rules are final.",
+     "jurisdiction": "Illinois",
+     "type": "policy",
+     "coverageName": "Duane Morris",
+     "coverageUrl": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html",
+     "date": "2027-02-01"
+    },
+    {
+     "topic": "business",
+     "headline": "Sam Altman calls for a federal agency to oversee the most powerful AI systems",
+     "summary": "In a Dec. 23 post on X, OpenAI CEO Sam Altman called for a new federal agency focused only on the most capable AI labs and systems that could cause catastrophic harm, with common capability limits and safety-case requirements, and said it will eventually need to limit how intelligent AI can become relative to people. The proposal targets frontier model makers, not companies that build on their models, but if Congress acts it could change which models are available and on what terms; no White House response was reported.",
+     "jurisdiction": "US federal",
+     "type": "news",
+     "coverageName": "TechCrunch",
+     "coverageUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "date": "2026-12-23"
+    },
+    {
+     "topic": "deepseek",
+     "headline": "Microsoft: attackers ran a five-day agentic hacking campaign on DeepSeek models for about $30",
+     "summary": "Microsoft's Dec. 23 security report, built from attackers' own logs on exposed servers, says two DeepSeek models, deepseek-flash and an uncensored deepseek-v4.1-flash variant, powered agentic attack frameworks that consumed nearly 1.6 billion tokens over five days against 25 financial-institution hostnames, at an estimated $30 in inference. Cheap, capable Chinese open-weight models are now a documented attack tool, which strengthens the case for keeping DeepSeek out of products and expecting customers to ask for proof that it is.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "Microsoft Security Blog",
+     "officialUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+     "date": "2026-12-23"
+    },
+    {
+     "topic": "other",
+     "headline": "Ivanti takes its cloud service desk offline after an attack using AI tools",
+     "summary": "Ivanti first saw suspicious activity on Dec. 17 and suspended its cloud IT Service Management and IT Asset Management service on Dec. 21 after attackers, using automated AI tools including the ARTEX framework, abused legitimate product functions and reached integration credentials customers had stored; the service was still suspended on Dec. 24 with no restore date. It shows how AI agents can turn one SaaS breach into access to customers' connected systems, so Goodpointe should limit and rotate stored integration secrets and expect customers to ask how it protects them.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "Ivanti Cloud Status",
+     "officialUrl": "https://status.ivanticloud.com/incidents/7s1snlgcr914",
+     "coverageName": "TechTarget",
+     "coverageUrl": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/",
+     "date": "2026-12-21"
+    },
+    {
+     "topic": "other",
+     "headline": "Cloudflare reports 3,000% jump in attack-response calls as AI hacking spreads",
+     "summary": "Cloudflare said calls to its incident-response team have risen 3,000% since Dec. 1, attributing the surge to agentic offensive frameworks used by threat actors, including nation-states, against government targets, and warned that these tools hit weakly protected staging, test and QA sites first. Vendors hosting government applications should give non-production systems production-level security and keep a full inventory of public domains and APIs.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "coverageName": "TechCrunch",
+     "coverageUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "date": "2026-12-23"
+    },
+    {
+     "topic": "other",
+     "headline": "Google releases Gemini Helium for cyber to approved defenders",
+     "summary": "On Dec. 23 Google made Gemini Helium for cyber available through its API to approved accounts in its Fairwind program, saying it scores 70.5% on a vulnerability-patching benchmark, nearly matching its Neon model's 70.7% at about half the cost, and 47.2% recall on a web penetration-test benchmark. Cheaper defensive models make automated code scanning and patching more affordable for small software companies, though access requires Google's approval.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "Google",
+     "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "date": "2026-12-23"
+    },
+    {
+     "topic": "other",
+     "headline": "Anthropic's free scanner has sent 85,000 vulnerability reports to open-source projects; 21,000 patched",
+     "summary": "Anthropic reported on Dec. 22 that its free, opt-in OSS Scanner, which uses its most capable models to find vulnerabilities and suggest patches, had sent 85,077 reports by Dec. 15, and maintainers had patched 21,337 of the reported issues, about 25%; 594 open-source projects have enrolled. Most products, including Goodpointe's, depend on open-source libraries, so a wave of AI-found flaws means more frequent dependency updates and patching.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "Anthropic",
+     "officialUrl": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+     "date": "2026-12-22"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-28",
+     "text": "China's NPC Standing Committee session opens (through Dec. 31) and deliberates a proposal for a draft AI law.",
+     "url": "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act take effect; the attorney general says government entities are not covered and enforcement waits three months.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Illinois Artificial Intelligence Safety Measures Act takes effect; large frontier developers must file disclosure statements.",
+     "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/07/illinois-enacts-artificial-intelligence-safety-measures-act"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "First deadline under New York's AI Training Data Transparency Act for developers to post training-data summaries.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6955/amendment/A"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "California CCPA rules on automated decision-making technology apply to covered businesses using it for significant decisions.",
+     "url": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology"
+    },
+    {
+     "date": "2027-01-14",
+     "text": "Colorado's final ADMT and chatbot rules take effect.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-02-01",
+     "text": "Approximate comment deadline and public hearing on Illinois' proposed rules for notice of AI use in employment decisions.",
+     "url": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html"
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "topLine": "Colorado's attorney general says the state's new automated decision-making law, which takes effect Jan. 1, does not apply to government entities, and will hold off enforcement for three months. AI-assisted attacks kept hitting public systems over the weekend, in Wyoming and Erie County, New York.",
    "summary": [
