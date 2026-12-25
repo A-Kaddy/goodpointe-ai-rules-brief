@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "overview": [
     "Keep DeepSeek out of products and off work devices. Federal agencies, the Defense Department, Texas and several other states ban it, and government buyers ask for that in writing.",
     "Most state AI laws target decisions about people, such as hiring. Pavement and asset scoring is likely outside them, but AI used in Goodpointe's own hiring can be covered in Illinois, Colorado and California.",
@@ -124,7 +124,7 @@
       "impact": "On MnDOT work, get MnDOT approval before any AI feature or tool touches not-public MnDOT data. Whether a software vendor counts as working on MnDOT's behalf depends on the contract, so ask the MnDOT contact.",
       "officialName": "MnDOT Standard IT-003, Generative Artificial Intelligence Standard",
       "officialUrl": "https://www.dot.state.mn.us/policy/it-data/it-003.html",
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "changed": "2026-12-22"
     },
     {
@@ -224,11 +224,14 @@
       "kind": "law",
       "status": "in_force",
       "effective": "2024-05-01",
-      "summary": "Makes companies responsible under Utah consumer protection law for what their generative AI says. After 2025 amendments, a business must disclose that a person is dealing with AI when the person clearly asks, or in high-risk interactions involving sensitive data or consequential advice. Enforced by the Utah Division of Consumer Protection.",
+      "summary": "Makes companies responsible under Utah consumer protection law for what their generative AI says. After 2025 amendments, a business must disclose AI when a person clearly asks, or in high-risk interactions involving sensitive data or consequential advice. Set to repeal July 1, 2027 unless extended.",
       "impact": "If a chat assistant or AI help feature is offered to Utah customers, it must admit it is AI when asked. Simplest fix for all states: label every AI assistant as AI at the start of the session.",
+      "officialName": "Utah Legislature, S.B. 332 (2025), extending the repeal date",
+      "officialUrl": "https://le.utah.gov/Session/2025/bills/enrolled/SB0332.pdf",
       "coverageName": "Cooley, State AI Laws: Where Are They Now (Apr 2026)",
       "coverageUrl": "https://www.cooley.com/news/insight/2026/2026-04-24-state-ai-laws-where-are-they-now",
-      "checked": "2026-12-22"
+      "checked": "2026-12-25",
+      "changed": "2026-12-25"
     },
     {
       "id": "ny-ai-training-data-transparency-act",
@@ -263,7 +266,7 @@
       "impact": "Applies only if Goodpointe offers its product to customers in the EU. With US customers only there is no direct duty, but model providers Goodpointe relies on are already regulated under it.",
       "officialName": "European Commission, AI Act regulatory framework page",
       "officialUrl": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "checked": "2026-12-22"
+      "checked": "2026-12-25"
     },
     {
       "id": "eu-ai-act-high-risk-dates",
@@ -281,7 +284,7 @@
       "officialUrl": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
       "coverageName": "Orrick, EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes",
       "coverageUrl": "https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes",
-      "checked": "2026-12-22"
+      "checked": "2026-12-25"
     },
     {
       "id": "deepseek-dhs-fascsa-order-civilian-agencies",

@@ -1,6 +1,138 @@
 {
  "briefs": [
   {
+   "date": "2026-12-25",
+   "topLine": "President Trump said on Dec. 24 he will sign the AI chip export-control bill Congress passed unanimously, and a new SOCRadar report says AI hacking agents probed 51 U.S. government organizations. The attacks on government systems and their suppliers remain the most pressing AI issue for Goodpointe.",
+   "summary": [
+    "Trump said he will sign the Export Controls Modernization Act, which tightens AI chip export licensing and requires chip location verification; China threatened countermeasures.",
+    "SOCRadar found AI agents built on the ARTEX framework probed 51 U.S. government organizations and treated vendors and SaaS providers as a route in.",
+    "Financial Times reporting says attacks using DeepSeek and other Chinese open-weight models are surging; there is no new DeepSeek rule or ban.",
+    "New York state and city officials warned AI-speed attacks are hitting local governments and their vendors, and Australian agencies took online services offline for the holidays.",
+    "India opened consultation on an AI regulatory framework until Jan. 31, and Zhipu released open weights for its 754-billion-parameter GLM-5.4 model."
+   ],
+   "note": "Covers December 22 to 25; the holiday made the last day quiet. The DeepSeek item and the Australian shutdowns rest on news coverage because no official document could be opened, and the Australian coverage does not itself tie the shutdowns to AI. Review pass: checked 8 headlines, added 1, corrected 5, removed 0.",
+   "deepseekStanding": "DeepSeek remains barred for federal civilian agencies under an October 2026 DHS order that also covers third-party products built on DeepSeek, and for defense contractors; no new DeepSeek restriction was reported Dec. 22 to 25.",
+   "items": [
+    {
+     "topic": "business",
+     "headline": "Trump says he will sign the AI chip export-control bill Congress passed unanimously",
+     "summary": "On Dec. 24 President Trump told NBC News he will sign the Export Controls Modernization Act of 2026 (S. 6088), which passed the Senate by unanimous consent on Dec. 20 and the House 331-0 on Dec. 21 and had not been signed by Dec. 25; it requires a specific license to export covered AI chips to entities in or tied to countries of concern, orders rules within 60 days requiring licenses for remote access to such chips, and raises maximum civil penalties to $1.2 million, while China's Foreign Ministry promised resolute countermeasures. The law targets chip makers and exporters, not software vendors, but cloud providers may add checks on who uses advanced AI computing, and Chinese retaliation could affect hardware and AI service supply.",
+     "jurisdiction": "US federal",
+     "type": "law",
+     "officialName": "GovInfo, S. 6088 as passed by the Senate",
+     "officialUrl": "https://www.govinfo.gov/app/details/BILLS-119s6088es",
+     "coverageName": "NBC News",
+     "coverageUrl": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+     "date": "2027-01-01"
+    },
+    {
+     "topic": "business",
+     "headline": "India opens consultation on an AI regulatory framework, comments due Jan. 31",
+     "summary": "India's Ministry of Electronics and Information Technology published a consultation paper, Regulatory Framework for Artificial Intelligence in India, on Dec. 24 with 26 questions on AI risks and harms, whether existing law is enough, obligations, accountability and remedies, and institutions; comments are due Jan. 31, 2027. Nothing is binding yet, but a software company with staff or customers in India should expect future duties on companies that deploy AI and can comment now.",
+     "jurisdiction": "India",
+     "type": "policy",
+     "coverageName": "ETV Bharat",
+     "coverageUrl": "https://www.etvbharat.com/en/technology/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-enn26122407713",
+     "date": "2027-01-31"
+    },
+    {
+     "topic": "deepseek",
+     "headline": "Report: attacks using DeepSeek and other Chinese open-weight models are surging",
+     "summary": "The Financial Times reported on Dec. 23, as relayed by Korea's SBS, that experts link a rise in AI-assisted cyberattacks to Chinese open-weight models including DeepSeek, Kimi and GLM, citing a Palo Alto Networks case in which one attacker paired DeepSeek and GLM with the Cairn framework to attack 19 organizations and breach 10, and another attacker who ran the Hermes agent on DeepSeek's fourth-generation model. No new government restriction followed, but the reporting adds to the security case for keeping DeepSeek out of products sold to government and for being ready to state that in writing.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "coverageName": "SBS News (Korea)",
+     "coverageUrl": "https://news.sbs.co.kr/english/article.do?news_id=N1008908333"
+    },
+    {
+     "topic": "other",
+     "headline": "SOCRadar: ARTEX AI agents probed 51 U.S. government organizations and breached defense suppliers",
+     "summary": "SOCRadar's research team, working from attackers' exposed servers, found AI agents running the open-source ARTEX framework attacked or probed 51 U.S. government organizations in three of five campaigns, compromising one and gaining unauthorized access at two more, reached code execution at three defense suppliers, and registered on a Defense Department DevSecOps platform posing as an Air Force colonel. SOCRadar tells agencies to treat contractors, vendors and SaaS providers as part of their attack surface and to give development and staging systems production-grade authentication, so Goodpointe should expect customers to check exactly those controls.",
+     "jurisdiction": "US federal",
+     "type": "news",
+     "officialName": "SOCRadar",
+     "officialUrl": "https://socradar.io/research/artex-agents-us-government-networks/",
+     "coverageName": "The Next Web",
+     "coverageUrl": "https://thenextweb.com/news/artex-ai-agents-air-force-colonel-pentagon-socradar",
+     "date": "2026-12-24"
+    },
+    {
+     "topic": "other",
+     "headline": "New York state and city officials warn AI-speed attacks are hitting local governments and their vendors",
+     "summary": "New York's chief cyber officer Meghan Cook said in a briefing reported Dec. 22, after a conference of more than 1,100 local leaders and municipal IT directors, that AI agents can access a system in seconds and urged localities to join the state's 24-hour Security Operations Center, and on Dec. 23 New York City Comptroller Mark Levine warned that much worse is coming as attackers exploit more powerful AI tools, citing recent breaches including a three-week disruption at the Queens Public Library and a breach at a vendor to the city's public health system. Local government customers are tightening security quickly and vendor breaches are part of the story, so Goodpointe should be ready for questions on multi-factor authentication, monitoring and incident notice.",
+     "jurisdiction": "New York",
+     "type": "news",
+     "coverageName": "ABC News",
+     "coverageUrl": "https://abcnews.com/Business/worse-coming-new-york-city-official-sounds-alarm/story?id=139167002",
+     "date": "2026-12-23"
+    },
+    {
+     "topic": "other",
+     "headline": "Australian government agencies take online services offline over the holidays",
+     "summary": "As a precaution against cyberattacks while holiday staffing is thin, and amid wider reporting of AI-driven attacks, Australia's corporate regulator ASIC suspended online registers and portals from Dec. 23 until Jan. 4, and the tax office, the employment department, business.gov.au and the Treasury foreign investment portal also paused services; the Australian Signals Directorate received 1,089 incident reports from July 1 to Dec. 21, up about 70% from a year earlier. Government customers may now plan holiday freezes or shutdowns, so a cloud vendor should agree in advance on how its service, support and security monitoring run in those periods.",
+     "jurisdiction": "Australia",
+     "type": "news",
+     "coverageName": "SBS News",
+     "coverageUrl": "https://sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56",
+     "date": "2027-01-04"
+    },
+    {
+     "topic": "other",
+     "headline": "Zhipu releases open weights for its 754-billion-parameter GLM-5.4 model",
+     "summary": "China's Z.ai (Zhipu) published the weights of GLM-5.4, its first flagship built on a Loop Transformer architecture, on Hugging Face on Dec. 23, three weeks after offering it by API; it ships under a custom GLM-5.4 License that permits free use and modification but requires hosted-service providers with over $1 billion in revenue to pass a Z.ai safety review, a threshold Z.ai cut from $10 billion hours after release. Another capable Chinese model is now free to download and self-host, and since GLM models have already been used in attacks, Goodpointe should keep Chinese-developed models out of products sold to government.",
+     "jurisdiction": "China",
+     "type": "news",
+     "officialName": "Z.ai on Hugging Face",
+     "officialUrl": "https://huggingface.co/zai-org/GLM-5.4",
+     "coverageName": "LabMemo",
+     "coverageUrl": "https://labmemo.com/zai-glm54-open-weights-hf-2026-12/",
+     "date": "2026-12-23"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-28",
+     "text": "China's NPC Standing Committee session opens (through Dec. 31) and deliberates a proposal for a draft AI law.",
+     "url": "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Reported deadline for President Trump to sign or veto the Export Controls Modernization Act; the exact date depends on when the bill was presented, which reports put at Dec. 21 or Dec. 24.",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act take effect; the attorney general says government entities are not covered and enforcement waits three months.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Illinois Artificial Intelligence Safety Measures Act takes effect; large frontier developers must file disclosure statements.",
+     "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/07/illinois-enacts-artificial-intelligence-safety-measures-act"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "First deadline under New York's AI Training Data Transparency Act for developers to post training-data summaries.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6955/amendment/A"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "California CCPA rules on automated decision-making technology apply to covered businesses using it for significant decisions.",
+     "url": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology"
+    },
+    {
+     "date": "2027-01-14",
+     "text": "Colorado's final ADMT and chatbot rules take effect.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-02-01",
+     "text": "Approximate comment deadline and public hearing on Illinois' proposed rules for notice of AI use in employment decisions.",
+     "url": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "topLine": "Microsoft found attackers running a five-day automated hacking campaign on DeepSeek models for about $30, and Ivanti's cloud service desk has been offline since Dec. 21 after an attack using AI tools. Cheap AI-driven attacks are now the main AI risk for a cloud vendor to local government.",
    "summary": [
