@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "overview": [
     "Keep DeepSeek out of products and off work devices. Federal agencies, the Defense Department, Texas and several other states ban it, and government buyers ask for that in writing.",
     "Most state AI laws target decisions about people, such as hiring. Pavement and asset scoring is likely outside them, but AI used in Goodpointe's own hiring can be covered in Illinois, Colorado and California.",
@@ -253,6 +253,25 @@
       "changed": "2026-12-23"
     },
     {
+      "id": "ny-raise-act-frontier-developers",
+      "role": "background",
+      "topic": "business",
+      "group": "US states",
+      "title": "New York RAISE Act (frontier AI model developers)",
+      "jurisdiction": "New York",
+      "kind": "law",
+      "status": "upcoming",
+      "effective": "2027-01-01",
+      "summary": "From January 1, 2027, developers of frontier models trained with more than 10^26 operations must publish transparency reports and report critical safety incidents to the Department of Financial Services within 72 hours. Large developers with over $500 million in revenue must file disclosure statements and publish safety frameworks. The attorney general enforces it, with penalties up to $1 million for a first violation.",
+      "impact": "No direct duty unless Goodpointe trains a frontier model. Its AI model providers will be covered, so their New York safety frameworks and incident reports can answer customer questions about the models behind ICON features.",
+      "officialName": "New York Department of Financial Services, information for frontier developers",
+      "officialUrl": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+      "coverageName": "Wiley, New York Finalizes RAISE Act for Frontier AI Models",
+      "coverageUrl": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+      "checked": "2026-12-27",
+      "changed": "2026-12-27"
+    },
+    {
       "id": "eu-ai-act-obligations-in-force",
       "role": "background",
       "topic": "business",
@@ -361,7 +380,7 @@
       "impact": "State-level bans are common and growing, so a single company-wide rule of no DeepSeek in products or on work devices is the practical answer. Recheck Minnesota's position periodically.",
       "coverageName": "Government Technology, Where's DeepSeek Banned? The States Blocking Chinese-Made AI",
       "coverageUrl": "https://www.govtech.com/biz/data/wheres-deepseek-banned-the-states-blocking-chinese-made-ai",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "deepseek-foreign-government-bans",
@@ -376,7 +395,7 @@
       "impact": "No direct duty for a US vendor. It shows that allied governments reach the same conclusion as US agencies, which supports a firm no-DeepSeek answer in security questionnaires.",
       "coverageName": "Insurance Journal (Reuters factbox), Governments, Regulators Increase Scrutiny of DeepSeek (Jan 2026)",
       "coverageUrl": "https://www.insurancejournal.com/news/international/2026/01/07/853376.htm",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "tools-nist-ai-rmf",
@@ -393,7 +412,7 @@
       "officialUrl": "https://www.nist.gov/itl/ai-risk-management-framework",
       "coverageName": "Foley & Lardner, From AI to SI: NIST's Draft Risk Management Framework 2.0 (Dec 2026)",
       "coverageUrl": "https://www.foley.com/insights/publications/2026/12/from-ai-to-si-what-nists-draft-risk-management-framework-2-0-means-for-your-ai-governance-program/",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "tools-anthropic-usage-policy-commercial-terms",
@@ -411,7 +430,7 @@
       "officialUrl": "https://www.anthropic.com/legal/aup",
       "coverageName": "Anthropic Commercial Terms of Service",
       "coverageUrl": "https://www.anthropic.com/legal/commercial-terms",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "tools-openai-usage-policies",

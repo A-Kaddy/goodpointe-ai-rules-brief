@@ -1,6 +1,117 @@
 {
  "briefs": [
   {
+   "date": "2026-12-27",
+   "topLine": "AI-generated attacks are hitting internet-facing PaperCut print servers, software that public agencies may run, with a fix due Dec. 28, and New York's RAISE Act begins binding the frontier model makers whose models AI products are built on from Jan. 1. Goodpointe should check its own exposure and expect government buyers to ask how its suppliers handle AI-driven attacks.",
+   "summary": [
+    "PaperCut warned on Dec. 24 that AI-generated, multi-step attacks are exploiting internet-facing NG and MF print servers, with fixes scheduled for Dec. 28 at 23:00 UTC.",
+    "New York's RAISE Act takes effect Jan. 1, requiring frontier model developers to report critical safety incidents within 72 hours and publish safety and transparency documents.",
+    "The White House is backing the industry's Frontier Model Forum to coordinate voluntary AI safety commitments instead of creating an independent regulator, according to reports citing The Information.",
+    "A Wall Street Journal investigation found North Korean hackers used Gemini, ChatGPT, Claude and Grok throughout a crypto-theft scheme the FBI ties to more than $400 million.",
+    "There was no new DeepSeek action, the chip export-control bill remained unsigned as of Dec. 27, and Ant Group released open weights for its Ling-3.3-flash model."
+   ],
+   "note": "Covers December 24 to 27; holiday news was light, and the DeepSeek, Minnesota, EU, UK and Canada searches found no new government action. The Frontier Model Forum item rests on news reports citing The Information because no official document was found. Review pass: checked 8 headlines, added 1, corrected 4, removed 0.",
+   "deepseekStanding": "DeepSeek remains barred for federal civilian agencies under an October 2026 DHS order that also covers third-party products built on DeepSeek, and for defense contractors under the FY2026 NDAA; no new DeepSeek restriction was reported Dec. 24 to 27.",
+   "items": [
+    {
+     "topic": "business",
+     "headline": "New York's RAISE Act begins binding frontier AI developers Jan. 1",
+     "summary": "From Jan. 1, 2027, New York's RAISE Act requires developers of frontier models, those trained with more than 10^26 operations, to publish transparency reports and report critical safety incidents to the Department of Financial Services within 72 hours, and large developers with over $500 million in revenue to file disclosure statements and publish safety frameworks, with penalties of up to $1 million for a first violation enforced by the attorney general. Goodpointe is not a frontier developer, but the model providers behind any AI features it sells will now have state-supervised incident reporting that public buyers may ask vendors to account for.",
+     "jurisdiction": "New York",
+     "type": "law",
+     "officialName": "New York Department of Financial Services, information for frontier developers",
+     "officialUrl": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+     "coverageName": "Wiley",
+     "coverageUrl": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+     "date": "2027-01-01"
+    },
+    {
+     "topic": "business",
+     "headline": "White House leans on industry's Frontier Model Forum rather than a new AI regulator",
+     "summary": "According to The Information, as reported by Investing.com on Dec. 24, the administration asked the Frontier Model Forum, the industry group founded by Anthropic, OpenAI, Google and Microsoft and now joined by Nvidia and SpaceX, to hire outside counsel, which it did by retaining Simpson Thacher & Bartlett, and build an AI incident-reporting framework expected early next year, while signatories to September's voluntary White House accord must retain external auditors by Dec. 31 and set internal technical controls by Jan. 31. Federal AI safety oversight is staying voluntary and industry-led for now, so Goodpointe's AI duties will keep coming mainly from state laws and customer contracts.",
+     "jurisdiction": "US federal",
+     "type": "policy",
+     "coverageName": "Yahoo News (Investing.com)",
+     "coverageUrl": "https://www.yahoo.com/news/politics/articles/ai-rivals-tap-frontier-model-145318871.html",
+     "date": "2026-12-31"
+    },
+    {
+     "topic": "other",
+     "headline": "PaperCut warns AI-generated attacks are exploiting internet-facing print servers",
+     "summary": "PaperCut said on Dec. 24 that attackers are exploiting multiple zero-day flaws in internet-facing PaperCut NG and MF servers through AI-generated multi-step attacks, deliberately timed for low holiday staffing, and told customers to block public internet access until fixed versions 26.0.8 and 25.0.15 ship on Dec. 28 at 23:00 UTC (10 a.m. Dec. 29 Australian Eastern time), warning that automated bots are reverse-engineering and weaponizing fixes within 24 to 48 hours. AI is shrinking the time between a fix and an attack, so a vendor serving local governments needs to patch within a day or two and be ready to show customers it does.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "PaperCut",
+     "officialUrl": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+     "coverageName": "The Hacker News",
+     "coverageUrl": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "date": "2026-12-28"
+    },
+    {
+     "topic": "other",
+     "headline": "WSJ: North Korean hackers used four US chatbots throughout a $400 million crypto-theft scheme",
+     "summary": "A Wall Street Journal investigation, summarized by The Next Web on Dec. 26, found that North Korean operatives in the scheme the FBI calls FaceStealer visited Gemini on 121 days, ChatGPT on 107, Claude on 49 and Grok on 39 over a year to help build password-stealing malware and fake meeting links and to profile victims; Anthropic and OpenAI said they had closed linked accounts, and the FBI ties the scheme to more than $400 million in stolen crypto. Mainstream AI tools are now part of the attacker toolkit, so phishing defenses, staff training and verification of video-call requests matter more for any company holding government data.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "coverageName": "The Next Web",
+     "coverageUrl": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    },
+    {
+     "topic": "other",
+     "headline": "Ant Group's inclusionAI releases open weights for its 560-billion-parameter Ling-3.3-flash model",
+     "summary": "inclusionAI, Ant Group's AI lab, announced on Dec. 26 that it had published Ling-3.3-flash on Hugging Face under the MIT license: a mixture-of-experts model with 560 billion total and 25 billion active parameters, a 1-million-token context window and text, image and video input, scoring 41 on the Artificial Analysis Intelligence Index, up from 30 for its predecessor. Another capable Chinese model is now freely downloadable with few license limits, so public-sector customers may ask vendors to state which models, and from which countries, power any AI features.",
+     "jurisdiction": "China",
+     "type": "news",
+     "officialName": "inclusionAI on Hugging Face, Ling-3.3-flash model card",
+     "officialUrl": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+     "coverageName": "Forethreat",
+     "coverageUrl": "https://forethreat.com/news/ant-ling-3-3-flash-open-weights-dec-2026/"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-28",
+     "text": "China's NPC Standing Committee session opens (through Dec. 31) and deliberates a State Council proposal to submit a draft AI law.",
+     "url": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Reported deadline for President Trump to sign or veto the Export Controls Modernization Act; he said on Dec. 24 he will sign it, and no signing had been reported by Dec. 27.",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act take effect; the attorney general says government entities are not covered and enforcement waits three months.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Illinois Artificial Intelligence Safety Measures Act takes effect; large frontier developers must file disclosure statements.",
+     "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/07/illinois-enacts-artificial-intelligence-safety-measures-act"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "New York's RAISE Act takes effect, and the first deadline arrives under New York's AI Training Data Transparency Act for developers to post training-data summaries.",
+     "url": "https://www.dfs.ny.gov/digit/Frontier-Developers"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "California CCPA rules on automated decision-making technology apply to covered businesses using it for significant decisions.",
+     "url": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology"
+    },
+    {
+     "date": "2027-01-14",
+     "text": "Colorado's final ADMT and chatbot rules take effect.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-02-01",
+     "text": "Approximate comment deadline and public hearing on Illinois' proposed rules for notice of AI use in employment decisions.",
+     "url": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html"
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "topLine": "New California rules on AI customer-service chatbots and AI-driven layoffs take effect Jan. 1, and reviews at Anthropic and OpenAI showed that monitoring of AI agents can fail. Goodpointe should label any AI assistant it offers and be ready to explain how its AI tools are supervised.",
    "summary": [
