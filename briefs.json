@@ -1,6 +1,126 @@
 {
  "briefs": [
   {
+   "date": "2026-12-28",
+   "topLine": "California has revised how its state agencies vet and buy generative AI, with signed risk assessments now required, and the AI chip export-control bill becomes law Jan. 1 without the President's signature. Goodpointe should be ready to hand California public buyers written risk and safeguard details for every AI feature it sells.",
+   "summary": [
+    "California's technology department now requires one five-factor risk assessment, with signed approvals, for generative AI its state agencies buy, accepting older-form assessments through Jan. 29.",
+    "Washington's AI companion chatbot law takes effect Jan. 1, but it excludes business, productivity and customer-service bots that do not sustain relationships, which likely covers typical software assistants.",
+    "President Trump said Dec. 27 he will not sign the AI chip export-control bill, so it becomes law Jan. 1, tightening chip sales to China without regulating software vendors.",
+    "China's top legislature began reviewing an 81-article draft national AI law on Dec. 28 that would set tiered, risk-based oversight and liability for unmet safety duties.",
+    "Google added safeguards stopping Gemini from helping break encryption, Mistral disclosed a breach of its Vibe coding sandboxes, and there was no new DeepSeek action or major model release."
+   ],
+   "note": "Covers December 25 to 28; holiday news was light, and the DeepSeek, EU, UK, Canada and Minnesota searches found no new qualifying development. The China draft AI law item rests on Xinhua and other news reports because the official draft text was not found. Review pass: checked 8 headlines, added 2, corrected 8, removed 0.",
+   "deepseekStanding": "DeepSeek remains barred for federal civilian agencies and their contractors under the October 2026 DHS order, which also covers products built on DeepSeek, and in the Defense Department under the FY2026 NDAA; no new DeepSeek restriction was reported Dec. 25 to 28.",
+   "items": [
+    {
+     "topic": "business",
+     "headline": "California overhauls risk assessments and buying rules for generative AI in state agencies",
+     "summary": "The California Department of Technology's Technology Letter 26-04, effective Dec. 4 and reported by StateScoop on Dec. 28, replaces separate reviews with one generative AI risk assessment (SIMM 5305-F) scored on five factors: data types, influence on decisions, public safety, public interaction and capabilities, requires sign-off by the business sponsor, information security officer and CIO plus agency-level review for moderate and high risk, revises the procurement rule in SAM 4986.9 to match, and accepts assessments started on the old forms through Jan. 29, 2027. Any AI feature sold to a California state entity will need vendor-supplied details on data, decision influence and safeguards to get through these sign-offs, and cities and counties often borrow state rules like these.",
+     "jurisdiction": "California",
+     "type": "policy",
+     "officialName": "California Department of Technology, Technology Letter 26-04",
+     "officialUrl": "https://www.cdt.ca.gov/policy/technology-letters/technology-letter-26-04/",
+     "coverageName": "StateScoop",
+     "coverageUrl": "https://statescoop.com/california-revises-ai-oversight-rules-as-agencies-prepare-for-emerging-technologies/",
+     "date": "2027-01-29"
+    },
+    {
+     "topic": "business",
+     "headline": "Washington's AI companion chatbot law takes effect Jan. 1",
+     "summary": "From Jan. 1, Washington's ESHB 2225 requires operators of AI companion chatbots to disclose clearly that the bot is not human at the start of each interaction and at least every three hours (hourly for known minors or bots aimed at children), to keep bots from claiming to be human, to add protections for minors and to publish self-harm response protocols, with violations enforceable under the state Consumer Protection Act. The law excludes bots used only for business operations, productivity, technical assistance or customer service that do not sustain a relationship or elicit emotional responses, so a pavement-management assistant is likely outside it, but labeling any chatbot as AI remains the safe default.",
+     "jurisdiction": "Washington",
+     "type": "law",
+     "officialName": "Washington State Legislature, ESHB 2225 as enacted (Chapter 168, Laws of 2026)",
+     "officialUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm",
+     "coverageName": "Washington State Standard",
+     "coverageUrl": "https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/",
+     "date": "2027-01-01"
+    },
+    {
+     "topic": "business",
+     "headline": "Trump will let the AI chip export-control bill become law without his signature",
+     "summary": "Reversing his Dec. 24 pledge to sign, President Trump wrote on Dec. 27 that he will not sign the Export Controls Modernization Act of 2026 (S. 6088), calling it unnecessary and damaging to relations with China, but will let it move forward; the bill, passed unanimously by the Senate and 331-0 by the House, bars licenses to export the most advanced chips such as Nvidia's Blackwell to Chinese companies, allows older covered chips with 15 days' notice to Congress, limits Chinese access to advanced chips through cloud providers and requires tracking of exported data-center chips. Because it was presented to him on Dec. 21, it becomes law on Jan. 1 without his signature; it targets chipmakers and cloud providers rather than software vendors, but Chinese retaliation could affect hardware and AI service supply.",
+     "jurisdiction": "US federal",
+     "type": "law",
+     "officialName": "GovInfo, S. 6088 as passed by the Senate",
+     "officialUrl": "https://www.govinfo.gov/app/details/BILLS-119s6088es",
+     "coverageName": "NBC News",
+     "coverageUrl": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+     "date": "2027-01-01"
+    },
+    {
+     "topic": "business",
+     "headline": "China's top legislature begins first reading of a national AI law",
+     "summary": "The NPC Standing Committee, meeting Dec. 28 to 31, took up an 81-article, six-chapter draft AI law on Dec. 28 that, according to Xinhua's account as reported by Reuters and RTHK, sets graded, category-based oversight, special rules for key AI technologies, lifecycle safety duties and legal liability where safety obligations are not met. A first reading is an early step and the text can still change, but a binding national AI law would apply to AI products and services offered in China and is worth tracking for Goodpointe's Asian staff and clients.",
+     "jurisdiction": "China",
+     "type": "law",
+     "coverageName": "Resultsense (citing Xinhua via Reuters and RTHK)",
+     "coverageUrl": "https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/"
+    },
+    {
+     "topic": "other",
+     "headline": "Google blocks Gemini from being used to break encryption",
+     "summary": "Google DeepMind said on Dec. 27 it has begun rolling out safeguards on its latest Gemini models, presently Carbon and Neon, that refuse requests to break widely used cryptography, weaken its underlying hardness assumptions or narrow complexity-class gaps that affect it, and will update its Generative AI Prohibited Use Policy to say so, while defensive work such as porting code to post-quantum cryptography, security reviews and textbook study stays allowed. Major model providers are now writing cryptography-specific limits into their terms, so teams building security features on Gemini should expect occasional unnecessary refusals and should keep moving their own systems toward post-quantum encryption, as the Dec. 2 NSA, CISA and National Cyber Director advisory urged.",
+     "jurisdiction": "Global",
+     "type": "policy",
+     "officialName": "Google DeepMind, Dedicated cryptanalysis safeguards for Gemini",
+     "officialUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "topic": "other",
+     "headline": "Mistral AI discloses a breach of its Vibe coding sandboxes",
+     "summary": "Mistral AI began notifying affected customers on Dec. 24 and confirmed to AFP on Dec. 27 that an intruder reached a limited number of the cloud sandboxes behind its Vibe coding and productivity tools that were created on Nov. 3 and 4, possibly exposing GitHub source code, uploaded files and session histories; it says access was contained within a few hours, cannot confirm what was copied, and told affected users to replace any stored credentials. AI coding workspaces hold source code and secrets, so a vendor should keep credentials and customer data out of third-party AI tools and ask its AI suppliers how they isolate and monitor such environments.",
+     "jurisdiction": "France",
+     "type": "news",
+     "coverageName": "SecurityWeek",
+     "coverageUrl": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-31",
+     "text": "China's NPC Standing Committee session, which began reviewing the draft national AI law on Dec. 28, closes.",
+     "url": "https://english.news.cn/20261228/3cfad8b03c9b404b8c425c72d2aae513/c.html"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "The Export Controls Modernization Act (S. 6088) becomes law without the President's signature; it was presented to him Dec. 21.",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act take effect; the attorney general says government entities are not covered and ADMT Act enforcement waits three months.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "New York's RAISE Act takes effect; large frontier AI developers must file a disclosure statement and register with the Department of Financial Services.",
+     "url": "https://www.dfs.ny.gov/digit/Frontier-Developers"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "California CCPA rules on automated decision-making technology apply to covered businesses using it for significant decisions.",
+     "url": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Washington's AI companion chatbot law (ESHB 2225) takes effect.",
+     "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm"
+    },
+    {
+     "date": "2027-01-14",
+     "text": "Colorado's final ADMT and chatbot rules take effect.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-02-01",
+     "text": "Approximate comment deadline and public hearing on Illinois' proposed rules for notice of AI use in employment decisions.",
+     "url": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "topLine": "AI-generated attacks are hitting internet-facing PaperCut print servers, software that public agencies may run, with a fix due Dec. 28, and New York's RAISE Act begins binding the frontier model makers whose models AI products are built on from Jan. 1. Goodpointe should check its own exposure and expect government buyers to ask how its suppliers handle AI-driven attacks.",
    "summary": [

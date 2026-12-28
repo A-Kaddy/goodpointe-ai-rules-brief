@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "overview": [
     "Keep DeepSeek out of products and off work devices. Federal agencies, the Defense Department, Texas and several other states ban it, and government buyers ask for that in writing.",
     "Most state AI laws target decisions about people, such as hiring. Pavement and asset scoring is likely outside them, but AI used in Goodpointe's own hiring can be covered in Illinois, Colorado and California.",
     "Label every AI assistant as AI, and keep evidence on file for each AI claim in sales material. Those two habits cover the main duties under the FTC, Texas and Utah rules.",
-    "Government buyers are the main source of AI requirements. Expect questions on data use, model providers and security, and answer them with the NIST framework and GovRAMP guidance.",
+    "Government buyers are the main source of AI requirements. Expect questions on data use, model providers and security; California now requires signed risk assessments for AI its agencies buy. Answer with the NIST framework and GovRAMP guidance.",
     "No federal law has replaced state AI laws. The executive order pushing to override them has not changed what applies today."
   ],
   "rules": [
@@ -198,6 +198,25 @@
       "checked": "2026-12-24"
     },
     {
+      "id": "ca-cdt-tl-26-04-genai-procurement",
+      "role": "selling",
+      "topic": "business",
+      "group": "US states",
+      "title": "California Technology Letter 26-04: generative AI risk assessment and buying rules",
+      "jurisdiction": "California",
+      "kind": "policy",
+      "status": "in_force",
+      "effective": "2026-12-04",
+      "summary": "California Department of Technology policy for all generative AI procured or developed by a state entity. One risk assessment (SIMM 5305-F) scores data types, influence on decisions, public safety, public interaction and capabilities, needs sign-off by the business sponsor, security officer and CIO, and feeds revised procurement rules in SAM 4986.9.",
+      "impact": "When selling AI features to a California state entity, be ready to document data used, decision influence and safeguards so the agency can complete its signed risk assessment. Older-form assessments are accepted only through Jan. 29, 2027.",
+      "officialName": "California Department of Technology, Technology Letter 26-04",
+      "officialUrl": "https://www.cdt.ca.gov/policy/technology-letters/technology-letter-26-04/",
+      "coverageName": "StateScoop",
+      "coverageUrl": "https://statescoop.com/california-revises-ai-oversight-rules-as-agencies-prepare-for-emerging-technologies/",
+      "checked": "2026-12-28",
+      "changed": "2026-12-28"
+    },
+    {
       "id": "il-hb3773-ai-in-employment",
       "role": "internal",
       "topic": "business",
@@ -270,6 +289,25 @@
       "coverageUrl": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
       "checked": "2026-12-27",
       "changed": "2026-12-27"
+    },
+    {
+      "id": "wa-eshb-2225-ai-companion-chatbots",
+      "role": "building",
+      "topic": "business",
+      "group": "US states",
+      "title": "Washington ESHB 2225: AI companion chatbot law",
+      "jurisdiction": "Washington",
+      "kind": "law",
+      "status": "upcoming",
+      "effective": "2027-01-01",
+      "summary": "From Jan. 1, 2027, operators of AI companion chatbots must disclose that the bot is not human at the start of each interaction and at least every three hours, hourly for known minors, stop bots claiming to be human, protect minors and publish self-harm protocols. Enforced under the Consumer Protection Act.",
+      "impact": "Business, productivity and customer-service bots that do not sustain a relationship or elicit emotional responses are excluded, so a pavement-management assistant is likely outside it. Still label every chatbot as AI.",
+      "officialName": "Washington State Legislature, ESHB 2225 as enacted (Chapter 168, Laws of 2026)",
+      "officialUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm",
+      "coverageName": "Washington State Standard",
+      "coverageUrl": "https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/",
+      "checked": "2026-12-28",
+      "changed": "2026-12-28"
     },
     {
       "id": "eu-ai-act-obligations-in-force",
@@ -446,7 +484,7 @@
       "impact": "If products use OpenAI models: infrastructure and government services are named sensitive areas, so AI output that drives repair or funding decisions should pass through a human reviewer. Record that review step in product documentation.",
       "officialName": "OpenAI Usage Policies",
       "officialUrl": "https://openai.com/policies/usage-policies/",
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     },
     {
       "id": "tools-google-gemini-api-terms",
@@ -462,7 +500,7 @@
       "impact": "Never send customer or agency data through a free Gemini or AI Studio tier, including during prototyping. Use only paid tiers under the data processing addendum for anything touching customer data.",
       "officialName": "Google, Gemini API Additional Terms of Service",
       "officialUrl": "https://aistudio.google.com/docs/terms",
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     },
     {
       "id": "tools-cisa-ai-data-security",
@@ -478,7 +516,7 @@
       "impact": "Use it as the security baseline for customer data that feeds AI features: know where data comes from, protect it in transit and at rest, and watch for tampering. Cite it in security questionnaires.",
       "officialName": "CISA advisory AA25-142A, AI Data Security",
       "officialUrl": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-142a",
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     },
     {
       "id": "tools-owasp-top-10-llm",
@@ -489,11 +527,14 @@
       "jurisdiction": "Global",
       "kind": "guidance",
       "status": "in_force",
-      "summary": "Industry list of the ten main security risks in applications built on large language models. The 2025 edition covers prompt injection, sensitive information disclosure, supply chain, data and model poisoning, improper output handling, excessive agency, system prompt leakage, vector and embedding weaknesses, misinformation and unbounded consumption. The site also links a 2026 edition and an agentic list.",
+      "summary": "Industry list of the ten main security risks in applications built on large language models. The 2026 edition, released August 2026, keeps prompt injection first and sensitive information disclosure second, moves excessive agency up to third, and renames system prompt leakage as hidden context exposure. A separate Agentic Top 10 covers AI agents.",
       "impact": "Make it the engineering review checklist for every AI feature before release, especially prompt injection, data leakage between customers, and limits on what an AI agent can do on its own.",
       "officialName": "OWASP GenAI Security Project, LLM Top 10",
       "officialUrl": "https://genai.owasp.org/llm-top-10/",
-      "checked": "2026-12-22"
+      "checked": "2026-12-28",
+      "coverageName": "Help Net Security",
+      "coverageUrl": "https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/",
+      "changed": "2026-12-28"
     },
     {
       "id": "tools-govramp-ai-security-task-force",
