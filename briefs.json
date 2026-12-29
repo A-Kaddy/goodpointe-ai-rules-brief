@@ -1,6 +1,102 @@
 {
  "briefs": [
   {
+   "date": "2026-12-29",
+   "topLine": "Sworn statements from former OpenAI and Anthropic researchers now back four states' bid to make AI labs prove model safety to outside reviewers, and Google disclosed that an intruder copied Gemini model code. Goodpointe should expect its model providers' safety and security practices to face more scrutiny from courts and government buyers.",
+   "summary": [
+    "Seven current and former OpenAI and Anthropic researchers filed declarations supporting four states' request to block more advanced AI releases until independent reviews establish safety.",
+    "Japan's Digital Agency opened a call on Dec. 28 to buy rights to use foundation models in its government AI system, citing AI sovereignty; applications are due Jan. 27.",
+    "Google said an intruder exploited a vulnerability involving an employee credential on Dec. 24 and 25 to copy code for two Gemini 4 models from a testing environment, with no customer data accessed.",
+    "Anthropic switched off a hidden fraud check in Claude Desktop that gathered device and security details from some personal accounts, and is deleting the data.",
+    "There was no new DeepSeek action; DeepSeek remains barred for federal civilian agencies, their contractors and the Defense Department."
+   ],
+   "note": "Covers December 26 to 29; holiday news was light, and the DeepSeek, EU, UK, Canada, Minnesota and US procurement searches found no new qualifying development. The four-state lawsuit item rests on Reuters coverage because the attorneys general's own pages could not be opened. Review pass: checked 8 headlines, added 0, corrected 5, removed 0.",
+   "deepseekStanding": "DeepSeek remains barred for federal civilian agencies and their contractors under the October 2026 DHS order, which also covers products built on DeepSeek, and in the Defense Department under the FY2026 NDAA; it is also among the companies named in the four-state AI safety lawsuit filed Dec. 16, and no new DeepSeek restriction was reported Dec. 26 to 29.",
+   "items": [
+    {
+     "topic": "business",
+     "headline": "Former OpenAI and Anthropic researchers back states' bid to force independent AI safety reviews",
+     "summary": "In declarations reported by Reuters on Dec. 28, seven current and former OpenAI and Anthropic researchers swore the companies lowered safety standards to speed launches, supporting the December lawsuit in which the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico seek an injunction against developing or releasing more advanced models until an independent process establishes their safety; OpenAI called one researcher's account of an internal discussion a \"complete mischaracterization\", Meta declined to comment, and Anthropic said it disagrees with the claims while supporting legally required independent evaluation. No ruling has been reported, but if the states succeed, the frontier models behind AI features in government software could face release delays and outside audits, so vendors should track which provider models they depend on.",
+     "jurisdiction": "US states",
+     "type": "court",
+     "coverageName": "Reuters (via Yahoo News)",
+     "coverageUrl": "https://www.yahoo.com/news/us/articles/former-openai-anthropic-researchers-detail-170731112.html"
+    },
+    {
+     "topic": "business",
+     "headline": "Japan's Digital Agency seeks foundation models for its government AI system, citing AI sovereignty",
+     "summary": "On Dec. 28 Japan's Digital Agency opened a procurement to buy rights to use foundation models in its government AI system, GENAI, under the heading of securing AI sovereignty; the notice's exhibits include an explanation of the domestic core model configuration and evaluation-test guidelines, applications and contracts are in Japanese only, submissions close at 5 p.m. on Jan. 27, 2027, and the contract runs to March 31, 2028. It is another sign that governments are starting to prefer domestic or sovereign models, so vendors serving public clients in Asia should be ready to say which models power their AI features and where those models come from.",
+     "jurisdiction": "Japan",
+     "type": "policy",
+     "officialName": "Digital Agency of Japan, procurement notice for GENAI model usage rights",
+     "officialUrl": "https://www.digital.go.jp/en/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e",
+     "date": "2027-01-27"
+    },
+    {
+     "topic": "other",
+     "headline": "Google says an intruder copied code for two Gemini models from a testing environment",
+     "summary": "Google said on Dec. 29 that an attacker exploited a vulnerability involving an employee credential on Dec. 24 and 25 to enter a standalone cloud testing environment hosting Gemini models and obtained copies of code for Gemini 4 Hydrogen and Gemini 4 Carbon, with no signs of model tampering, insider involvement or access to customer, user or training data; it blocked the access and is working with law enforcement. Even the largest AI providers are now targets for model theft, so a vendor building on their models should keep asking suppliers how they protect credentials and test environments, and should lock down its own staff credentials the same way.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "Google, Unauthorized exfiltration from a testing environment",
+     "officialUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "topic": "other",
+     "headline": "Anthropic removes a hidden device check from Claude Desktop and deletes the data",
+     "summary": "Anthropic said a fraud-prevention test that ran Dec. 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts collected hashed device identifiers, hardware details, security settings such as disk encryption and antivirus status, VPN or proxy use and whether a device was employer-managed, but not chats or documents; it has turned the test off, is deleting the data except where the law requires keeping it, and removes the code in Claude Desktop 20.3155.2 or later on the default Stable channel (20.9373.0 or higher on Latest, 19.39161.8 or higher on Staggered). Team, Enterprise, API, Claude for Government and terminal Claude Code were excluded, but personal accounts on work devices may have been included, so staff should use company-managed AI accounts and keep desktop AI apps updated.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "Anthropic Help Center, Removing a fraud prevention test from Claude",
+     "officialUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "coverageName": "Hardware Busters",
+     "coverageUrl": "https://hwbusters.com/news/anthropic-pulls-hidden-claude-desktop-device-check/"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-31",
+     "text": "China's NPC Standing Committee session, which began reviewing the draft national AI law on Dec. 28, closes.",
+     "url": "https://english.news.cn/20261228/3cfad8b03c9b404b8c425c72d2aae513/c.html"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "The Export Controls Modernization Act (S. 6088) becomes law without the President's signature; it was presented to him Dec. 21.",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act take effect; the attorney general says government entities are not covered and ADMT Act enforcement waits three months.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "New York's RAISE Act takes effect; large frontier AI developers must file a disclosure statement and register with the Department of Financial Services.",
+     "url": "https://www.dfs.ny.gov/digit/Frontier-Developers"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "California CCPA rules on automated decision-making technology apply to covered businesses using it for significant decisions.",
+     "url": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Washington's AI companion chatbot law (ESHB 2225) takes effect.",
+     "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm"
+    },
+    {
+     "date": "2027-01-14",
+     "text": "Colorado's final ADMT and chatbot rules take effect.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-02-01",
+     "text": "Approximate comment deadline and public hearing on Illinois' proposed rules for notice of AI use in employment decisions.",
+     "url": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html"
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "topLine": "California has revised how its state agencies vet and buy generative AI, with signed risk assessments now required, and the AI chip export-control bill becomes law Jan. 1 without the President's signature. Goodpointe should be ready to hand California public buyers written risk and safeguard details for every AI feature it sells.",
    "summary": [

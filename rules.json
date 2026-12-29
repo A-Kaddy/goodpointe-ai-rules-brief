@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "overview": [
     "Keep DeepSeek out of products and off work devices. Federal agencies, the Defense Department, Texas and several other states ban it, and government buyers ask for that in writing.",
     "Most state AI laws target decisions about people, such as hiring. Pavement and asset scoring is likely outside them, but AI used in Goodpointe's own hiring can be covered in Illinois, Colorado and California.",
     "Label every AI assistant as AI, and keep evidence on file for each AI claim in sales material. Those two habits cover the main duties under the FTC, Texas and Utah rules.",
-    "Government buyers are the main source of AI requirements. Expect questions on data use, model providers and security; California now requires signed risk assessments for AI its agencies buy. Answer with the NIST framework and GovRAMP guidance.",
+    "Government buyers are the main source of AI requirements. Expect questions on data use, model providers and security; California requires signed risk assessments and Texas lists vendor questions. Answer with the NIST framework and GovRAMP guidance.",
     "No federal law has replaced state AI laws. The executive order pushing to override them has not changed what applies today."
   ],
   "rules": [
@@ -22,7 +22,7 @@
       "impact": "Binding on federal buyers only, but it is the template many state and local contracts copy. Be ready to promise in writing that customer data is never used to train AI, and that data can be exported.",
       "officialName": "OMB Memorandum M-25-22 (White House)",
       "officialUrl": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf",
-      "checked": "2026-12-23"
+      "checked": "2026-12-29"
     },
     {
       "id": "us-omb-m-26-04-unbiased-ai",
@@ -38,7 +38,7 @@
       "impact": "Applies only to federal purchases. If Goodpointe ships LLM features to a federal or federally aligned buyer, expect requests for the model provider's model card and usage policy. Keep those documents on file for each model used.",
       "coverageName": "Crowell & Moring client alert",
       "coverageUrl": "https://www.crowell.com/en/insights/client-alerts/in-bid-to-ban-woke-ai-white-house-imposes-transparency-requirements-on-contractors",
-      "checked": "2026-12-23",
+      "checked": "2026-12-29",
       "officialName": "OMB Memorandum M-26-04 (White House)",
       "officialUrl": "https://www.whitehouse.gov/wp-content/uploads/2025/12/M-26-04-Increasing-Public-Trust-in-Artificial-Intelligence-Through-Unbiased-AI-Principles-1.pdf"
     },
@@ -70,12 +70,12 @@
       "jurisdiction": "US federal",
       "kind": "guidance",
       "status": "in_force",
-      "summary": "The FTC uses Section 5 of the FTC Act against companies that overstate what their AI can do. It finalized an order against Workado over unsupported accuracy claims and proposed one against Air AI over performance claims. A policy statement on AI accuracy was proposed July 1, 2026; no final version was found.",
+      "summary": "The FTC uses Section 5 of the FTC Act against companies that overstate what their AI can do, mostly in claims made to business buyers. In May 2026 it proposed $930,000 in orders against CMG Media and two firms over a fake AI ad tool, its thirteenth AI-washing case since 2024. A proposed AI accuracy policy statement is not final.",
       "impact": "Any accuracy, savings or performance claim about AI features in sales decks, proposals and the website needs evidence on file. Do not describe ordinary analytics as AI, and do not hide limits in fine print.",
-      "coverageName": "Holland & Knight, A Look at the FTC's Current Approach to AI Regulation (Aug 2026)",
-      "coverageUrl": "https://www.hklaw.com/en/insights/publications/2026/08/a-look-at-the-ftcs-current-approach-to-ai-regulation",
-      "checked": "2026-12-23",
-      "changed": "2026-12-23"
+      "coverageName": "DLA Piper, FTC AI-washing action underscores enforcement in business-to-business context (May 2026)",
+      "coverageUrl": "https://www.dlapiper.com/en-us/insights/publications/2026/05/ftc-ai-washing-action-underscores-enforcement-in-business-to-business-context",
+      "checked": "2026-12-29",
+      "changed": "2026-12-29"
     },
     {
       "id": "us-eo-14365-state-ai-law-preemption",
@@ -308,6 +308,22 @@
       "coverageUrl": "https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/",
       "checked": "2026-12-28",
       "changed": "2026-12-28"
+    },
+    {
+      "id": "tx-dir-ai-vendor-questions",
+      "role": "selling",
+      "topic": "business",
+      "group": "US states",
+      "title": "Texas DIR: Questions to Ask AI Vendors (December 2026)",
+      "jurisdiction": "Texas",
+      "kind": "guidance",
+      "status": "in_force",
+      "summary": "Texas's Department of Information Resources gives state agencies a starter list of questions for AI vendors before adoption: use of agency data for training, retention and public-records export, U.S. data location, TX-RAMP coverage of AI features, incident notice, underlying model providers, desktop app controls, sign-in, audit logs and accuracy. It is guidance, not a requirement.",
+      "impact": "If selling to Texas agencies, prepare written answers to the starred questions, especially no training on customer data, configurable retention, TX-RAMP coverage of AI features and which model providers handle data. Other buyers ask similar questions.",
+      "officialName": "Texas Department of Information Resources, Questions to Ask AI Vendors",
+      "officialUrl": "https://dir.texas.gov/sites/default/files/2026-12/AI%20Vendor%20Questions.pdf",
+      "checked": "2026-12-29",
+      "changed": "2026-12-29"
     },
     {
       "id": "eu-ai-act-obligations-in-force",
@@ -549,7 +565,7 @@
       "impact": "State and local buyers increasingly require GovRAMP status. Prepare answers to its AI question guide now, and plan to notify customers and update security paperwork whenever a generative AI feature is added.",
       "officialName": "GovRAMP AI Security Task Force",
       "officialUrl": "https://govramp.org/ai-security-task-force",
-      "checked": "2026-12-22"
+      "checked": "2026-12-29"
     }
   ]
 }
