@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "overview": [
     "Keep DeepSeek out of products and off work devices. Federal agencies, the Defense Department, Texas and several other states ban it, and government buyers ask for that in writing.",
     "Most state AI laws target decisions about people, such as hiring. Pavement and asset scoring is likely outside them, but AI used in Goodpointe's own hiring can be covered in Illinois, Colorado and California.",
@@ -58,7 +58,7 @@
       "officialUrl": "https://www.gsa.gov/system/files/Flyer_GSAR%20539%20SI%20Clause.pdf",
       "coverageName": "FedScoop, GSA issued an AI acquisition policy for new contracts",
       "coverageUrl": "https://fedscoop.com/gsa-issued-an-ai-acquisition-policy-for-new-contracts-heres-what-it-says/",
-      "checked": "2026-12-24",
+      "checked": "2026-12-30",
       "changed": "2026-12-24"
     },
     {
@@ -93,7 +93,7 @@
       "officialUrl": "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/",
       "coverageName": "Cloud Security Alliance research note, State AI Laws Take Hold as Federal Preemption Stalls",
       "coverageUrl": "https://labs.cloudsecurityalliance.org/research/csa-research-note-us-ai-regulation-preemption-compliance-202/",
-      "checked": "2026-12-23"
+      "checked": "2026-12-30"
     },
     {
       "id": "mn-mnit-public-ai-services-security-standard",
@@ -158,7 +158,7 @@
       "officialUrl": "https://leg.colorado.gov/bills/SB26-189",
       "coverageName": "Ogletree Deakins, Colorado AI Rules Take Effect January 14, 2027 Amid AG Concerns",
       "coverageUrl": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/",
-      "checked": "2026-12-23",
+      "checked": "2026-12-30",
       "changed": "2026-12-23"
     },
     {
@@ -268,7 +268,7 @@
       "officialUrl": "https://www.nysenate.gov/legislation/bills/2025/S6955/amendment/A",
       "coverageName": "FingerLakes1, Hochul signs New York laws to help identify deepfakes and disclose AI training data",
       "coverageUrl": "https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/",
-      "checked": "2026-12-23",
+      "checked": "2026-12-30",
       "changed": "2026-12-23"
     },
     {
@@ -478,13 +478,14 @@
       "kind": "policy",
       "status": "in_force",
       "effective": "2026-12-08",
-      "summary": "Usage Policy effective December 8, 2026. Customer-facing chatbots must disclose that users are talking to AI. High-risk recommendations in areas such as employment, public benefits or legal matters need qualified human review and disclosure. Commercial Terms state Anthropic may not train models on customer content, the customer owns outputs, and users must be told to verify factual statements.",
-      "impact": "If products use Claude: label AI assistants, keep a person in the loop for decisions about people, tell users to verify AI output, and cite the no-training term when customers ask about their data.",
+      "summary": "Usage Policy effective December 8, 2026: customer-facing chatbots must disclose AI, and high-risk recommendations such as employment or public benefits need qualified human review. Commercial Terms bar training on customer content; the customer owns outputs. Claude Opus 5.6 is a covered model: prompts and outputs kept 30 days, including for most zero-retention customers.",
+      "impact": "If products use Claude: label AI assistants, keep a person in the loop for decisions about people, and cite the no-training term. If a contract promises no data retention, use Opus 5.5 or confirm an exemption before Opus 5.6.",
       "officialName": "Anthropic Usage Policy",
       "officialUrl": "https://www.anthropic.com/legal/aup",
-      "coverageName": "Anthropic Commercial Terms of Service",
-      "coverageUrl": "https://www.anthropic.com/legal/commercial-terms",
-      "checked": "2026-12-27"
+      "coverageName": "Anthropic Help Center, Data retention practices for covered models",
+      "coverageUrl": "https://support.claude.com/articles/15425996-data-retention-practices-for-covered-models/",
+      "checked": "2026-12-30",
+      "changed": "2026-12-30"
     },
     {
       "id": "tools-openai-usage-policies",

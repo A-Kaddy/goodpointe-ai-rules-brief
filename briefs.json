@@ -1,6 +1,115 @@
 {
  "briefs": [
   {
+   "date": "2026-12-30",
+   "topLine": "The incoming House Energy and Commerce chairman has called the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX to testify Feb. 9, and five governors set out shared rules for frontier AI developers. Goodpointe should expect its model providers to face new safety and liability rules from Congress and the states in 2027.",
+   "summary": [
+    "Rep. Frank Pallone set a Feb. 9 House hearing with the heads of Anthropic, Google, Meta, OpenAI and SpaceX, saying Congress must set AI rules.",
+    "Governors of New Jersey, Pennsylvania, Delaware, Virginia and Maryland released five shared principles for frontier AI, including liability, kill procedures and company-paid independent testing.",
+    "India told parliament that departments may run approved Indian open-weight models on government infrastructure but must not upload sensitive data to unapproved external AI platforms.",
+    "Alphabet told the SEC that the theft of Gemini model code is a material cybersecurity incident, and Wyoming declared a cyber emergency that cites AI-enabled attackers and a state vendor.",
+    "There was no new DeepSeek action; DeepSeek remains barred for federal civilian agencies, their contractors and the Defense Department."
+   ],
+   "note": "Covers December 28 to 30; the DeepSeek, EU, UK, Canada, Minnesota, US procurement and court-ruling searches found no new qualifying development. The India item rests on news coverage because the written parliamentary reply itself could not be found. Review pass: checked 10 headlines, added 0, corrected 2, removed 0.",
+   "deepseekStanding": "DeepSeek remains barred for federal civilian agencies and their contractors under the October 2026 DHS order, which also covers products built on DeepSeek, and in the Defense Department under the FY2026 NDAA; it is also among the companies named in the four-state AI safety lawsuit filed Dec. 16, and no new DeepSeek restriction was reported Dec. 28 to 30.",
+   "items": [
+    {
+     "topic": "business",
+     "headline": "House Energy and Commerce sets Feb. 9 hearing with five AI company CEOs",
+     "summary": "On Dec. 29 Rep. Frank Pallone, the incoming chairman of the House Energy and Commerce Committee, announced a Feb. 9 hearing with Dario Amodei of Anthropic, Sundar Pichai of Google and Alphabet, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Elon Musk of SpaceX, saying Congress has a responsibility to set governing rules for AI; Democrats take control of Congress on Jan. 3. A federal AI law written through this committee could set duties for the model providers that government software is built on, and could change how far state AI laws reach, so vendors should follow the hearing and any bill that comes out of it.",
+     "jurisdiction": "US federal",
+     "type": "policy",
+     "officialName": "House Energy and Commerce Committee Democrats, Pallone Announces February 9 Hearing with AI CEOs",
+     "officialUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+     "coverageName": "PBS News",
+     "coverageUrl": "https://www.pbs.org/newshour/politics/top-ai-leaders-are-set-to-testify-before-congress-as-security-fears-grow",
+     "date": "2027-02-09"
+    },
+    {
+     "topic": "business",
+     "headline": "Five governors adopt a shared framework for regulating frontier AI developers",
+     "summary": "On Dec. 30 New Jersey Gov. Mikie Sherrill announced a joint effort with Govs. Josh Shapiro of Pennsylvania, Matt Meyer of Delaware, Abigail Spanberger of Virginia and Wes Moore of Maryland, whose Washington Post op-ed sets five principles as a blueprint for their states: prompt disclosure of imminent safety concerns with whistleblower protections and government kill procedures, liability for harms, human control over AI building AI, independent testing before and after release paid for by the companies, and preparation for AI-driven emergencies including threats to cryptography. These are principles, not law, and they target the companies building the most powerful models, but any resulting state rules would reach the providers behind AI features in government software, so vendors should watch for bills in these states.",
+     "jurisdiction": "US states",
+     "type": "policy",
+     "officialName": "Office of the Governor of New Jersey, Governor Sherrill Announces Joint Effort on AI Safety with Other Governors",
+     "officialUrl": "https://www.nj.gov/governor/news/2026/20261230a.shtml",
+     "coverageName": "NJ Today",
+     "coverageUrl": "https://njtoday.news/2026/12/30/sherrill-4-other-democratic-governors-propose-joint-framework-to-regulate-ai/"
+    },
+    {
+     "topic": "business",
+     "headline": "India lets departments run approved Indian AI models in-house and bars sensitive data from unapproved AI platforms",
+     "summary": "In a written reply to the Lok Sabha on Dec. 30, Minister of State Jitin Prasada said government departments can download open-weight models from the IndiaAI Mission's AIKosh platform, naming models from Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ and Gnani AI, and host them on government-owned infrastructure for drafting, summarising and translating official documents, while confidential or sensitive government information must not be uploaded to unapproved external AI platforms and officials remain bound by the Official Secrets Act. Public buyers in Asia are moving toward approved, locally hosted models, so a vendor offering AI features to public clients there should be ready to say where its models run and keep client data off unapproved external services.",
+     "jurisdiction": "India",
+     "type": "guidance",
+     "coverageName": "Elets eGov",
+     "coverageUrl": "https://egov.eletsonline.com/2026/12/indiaai-models-government-networks/"
+    },
+    {
+     "topic": "other",
+     "headline": "Alphabet tells the SEC the Gemini code theft is a material cybersecurity incident",
+     "summary": "In an 8-K filed Dec. 29 under the item for material cybersecurity incidents, Alphabet said an attacker exploited a vulnerability involving an employee credential on Dec. 24 and 25 to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone testing environment, with no signs of model tampering or access to customer, user or training data and no indication its other or unreleased models were accessed; The Decoder, citing the Financial Times, reports the FBI is investigating and says it is still unclear whether model weights were taken. When the largest provider treats a model-code theft as material to investors, government buyers are likely to ask vendors more pointed questions about their AI suppliers' security, so keep provider security attestations and incident terms on file.",
+     "jurisdiction": "Global",
+     "type": "news",
+     "officialName": "Alphabet Inc., Form 8-K, Item 1.05 Material Cybersecurity Incidents",
+     "officialUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+     "coverageName": "The Decoder",
+     "coverageUrl": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+    },
+    {
+     "topic": "other",
+     "headline": "Wyoming declares a cyber emergency, citing AI-enabled attackers and a breach at its payroll vendor",
+     "summary": "On Dec. 28 Gov. Mark Gordon declared a state of emergency over a string of cyberattacks on state systems and vendors, activating the state Department of Homeland Security and putting the National Guard on alert; the order describes suspicious activity in the data center of payroll vendor CGI, Gordon cited the rapid advancement of AI and its use by bad actors, and he said personal information was stolen. State attacks are now reaching through vendors, so a cloud vendor to state and local government should expect tighter security questions and incident-reporting terms and should review its own credential and data-center controls now.",
+     "jurisdiction": "Wyoming",
+     "type": "news",
+     "coverageName": "Cowboy State Daily",
+     "coverageUrl": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-31",
+     "text": "China's NPC Standing Committee session, which began reviewing the draft national AI law on Dec. 28, closes.",
+     "url": "https://english.news.cn/20261228/3cfad8b03c9b404b8c425c72d2aae513/c.html"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "The Export Controls Modernization Act (S. 6088) becomes law without the President's signature; it was presented to him Dec. 21.",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act take effect, with final rules on Jan. 14; the attorney general says government entities are not covered and ADMT Act enforcement waits three months.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "New York's RAISE Act takes effect; large frontier AI developers must file a disclosure statement and register with the Department of Financial Services.",
+     "url": "https://www.dfs.ny.gov/digit/Frontier-Developers"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "California CCPA rules on automated decision-making technology apply to covered businesses using it for significant decisions.",
+     "url": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Washington's AI companion chatbot law (ESHB 2225) takes effect.",
+     "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm"
+    },
+    {
+     "date": "2027-02-01",
+     "text": "Approximate comment deadline and public hearing on Illinois' proposed rules for notice of AI use in employment decisions.",
+     "url": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html"
+    },
+    {
+     "date": "2027-02-09",
+     "text": "House Energy and Commerce hearing with the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX on AI rules.",
+     "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "topLine": "Sworn statements from former OpenAI and Anthropic researchers now back four states' bid to make AI labs prove model safety to outside reviewers, and Google disclosed that an intruder copied Gemini model code. Goodpointe should expect its model providers' safety and security practices to face more scrutiny from courts and government buyers.",
    "summary": [
@@ -66,7 +175,7 @@
     },
     {
      "date": "2027-01-01",
-     "text": "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act take effect; the attorney general says government entities are not covered and ADMT Act enforcement waits three months.",
+     "text": "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act take effect, with final rules on Jan. 14; the attorney general says government entities are not covered and ADMT Act enforcement waits three months.",
      "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
     },
     {
