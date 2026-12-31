@@ -1,6 +1,122 @@
 {
  "briefs": [
   {
+   "date": "2026-12-31",
+   "topLine": "Five federal agencies told organizations on Dec. 30 to speed up moving off older encryption because of math findings by U.S. AI labs, and NIST set Dec. 31, 2027 as the cutoff for common curves such as P-256. Goodpointe should inventory the encryption in ICON and its hosting now, because government buyers will start asking.",
+   "summary": [
+    "ODNI, the cyber director's office, NSA, CISA and NIST said AI-lab findings put some public key cryptography at risk and named DSA, old Diffie-Hellman groups and P-256 curves for migration.",
+    "NIST's updated timeline disallows elliptic curves under 384 bits, including P-256 and Ed25519, after Dec. 31, 2027 for organizations that follow its standards.",
+    "Sen. Chuck Schumer, the incoming majority leader, called for Congress to pass AI safety and security guardrails immediately after the theft of Gemini model code.",
+    "South Korea issued emergency rules letting public-office staff hang up on AI agents that call repeatedly, abuse staff or do not say they are AI.",
+    "The Pentagon's China military report says the PLA sought DeepSeek and Alibaba models in 2025, which supports existing DeepSeek bans; there was no new DeepSeek restriction."
+   ],
+   "note": "Covers December 29 to 31; the EU, UK, Canada, Minnesota, US procurement and court-ruling searches found no new qualifying development. The Schumer item rests on news coverage because his post could not be opened, and the Pentagon item rests on coverage because the report itself could not be opened. Review pass: checked 10 headlines, added 1, corrected 0, removed 0.",
+   "deepseekStanding": "DeepSeek remains barred for federal civilian agencies and their contractors under the October 2026 DHS order, which also covers products built on DeepSeek, and in the Defense Department under the FY2026 NDAA; Texas and several other states also ban it on government devices, and no new DeepSeek restriction was reported Dec. 29 to 31.",
+   "items": [
+    {
+     "topic": "business",
+     "headline": "South Korea lets public-office staff hang up on AI agents that call them",
+     "summary": "On Dec. 30 South Korea's Ministry of the Interior and Safety, with other ministries, issued emergency guidelines for AI agents that phone public institutions: staff may hang up on agents that call repeatedly, tie up lines, insult staff or do not identify themselves as AI, without harm to their performance ratings, and requests that need identity checks must come from the person. The government asks agent providers to say clearly when an AI is on the line and plans broader rules next year on the legal status and liability of AI agents, so any AI voice or chat feature sold to public clients in Asia should announce itself as AI and hand off identity-checked requests to a person.",
+     "jurisdiction": "South Korea",
+     "type": "guidance",
+     "officialName": "Ministry of the Interior and Safety, emergency guidelines for AI agent phone consultations in the public sector (Korean)",
+     "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796022",
+     "coverageName": "The Decoder",
+     "coverageUrl": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+    },
+    {
+     "topic": "business",
+     "headline": "Schumer calls for immediate AI safety and security law after the Gemini code theft",
+     "summary": "Sen. Chuck Schumer, who becomes Senate majority leader when Democrats take control of Congress, this week called for Congress to act immediately on AI safety and security guardrails after a hacker used an employee credential to copy code from two Google Gemini 4 models on Dec. 24 and 25. With the House hearing on Feb. 9 and Senate leadership now pressing, a federal AI law with security duties for model providers is more likely in 2027, and vendors should expect those duties to show up in their providers' contract terms.",
+     "jurisdiction": "US federal",
+     "type": "policy",
+     "coverageName": "TLDR Daily News",
+     "coverageUrl": "https://tldrdailynews.com/news/business/technology/schumer-urges-ai-guardrails-after-hacker-steals-google-gemini-code-jykrcqtgu7"
+    },
+    {
+     "topic": "business",
+     "headline": "China's legislature closes its session without passing the national AI law",
+     "summary": "The NPC Standing Committee session that began the first reading of China's draft AI law ended Dec. 31 after passing a financial law, a revised banking supervision law and other measures, with no AI law adopted, so the draft remains at an early stage. A vendor with staff or clients in Asia has no new Chinese AI obligation yet, but should watch for the draft to be published for public comment.",
+     "jurisdiction": "China",
+     "type": "law",
+     "officialName": "Xinhua, China's top legislature passes financial law, revises banking supervision and regulation law",
+     "officialUrl": "https://english.news.cn/20261231/64f8aa90ebc64da2a284bdec219f70bb/c.html"
+    },
+    {
+     "topic": "business",
+     "headline": "Puerto Rico bill would set AI inventory, audit and data rules for government vendors",
+     "summary": "House Bill 1549, the Algorithmic Transparency in the Government of Puerto Rico Act filed Oct. 28 by Rep. Swanny Vargas-Laureano and referred to the House Government Committee, would require agencies to keep annual inventories of automated decision systems, run impact assessments before using high-risk systems for decisions such as permits and benefits, and give people notice and a human review. Vendors would have to provide technical documentation, allow independent audits, report significant errors or security incidents within 48 hours, and not use government data to build commercial products without written permission, terms that mirror what many US state and local buyers already ask for.",
+     "jurisdiction": "Puerto Rico",
+     "type": "law",
+     "coverageName": "News is my Business",
+     "coverageUrl": "https://newsismybusiness.com/puerto-rico-bill-would-require-transparency-in-government-ai/"
+    },
+    {
+     "topic": "deepseek",
+     "headline": "Pentagon report says China's military sought DeepSeek and Alibaba AI models",
+     "summary": "The Defense Department's 2026 China Military Power Report, released Dec. 29, says the People's Liberation Army sought especially powerful AI models from DeepSeek and Alibaba in 2025, and Focus Taiwan reports it says the PLA bought such models and state-owned arms makers used DeepSeek in military vehicle and aircraft design research. This official finding strengthens the case behind existing federal and state DeepSeek bans and makes wider restrictions on Chinese models in government work more likely, so keep DeepSeek and other Chinese models out of ICON and be ready to certify that.",
+     "jurisdiction": "US federal",
+     "type": "news",
+     "coverageName": "The Defense Post",
+     "coverageUrl": "https://thedefensepost.com/2026/12/30/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025/"
+    },
+    {
+     "topic": "other",
+     "headline": "US agencies name encryption at risk from AI-lab math findings; NIST sets 2027 cutoff for P-256",
+     "summary": "On Dec. 30 ODNI, the Office of the National Cyber Director, NSA, CISA and NIST said novel mathematical findings from U.S. frontier AI labs put some traditional public key cryptography at risk, told organizations to mitigate DSA, deprecated Diffie-Hellman groups and pairing-based cryptography immediately and to move off other prime-field elliptic curves such as P-256 and Ed25519 on an accelerated timeline; NIST's updated transition page, revised the same day, disallows curves under 384 bits after Dec. 31, 2027 and plans to disallow all quantum-vulnerable public-key algorithms after 2032. P-256 is common in web certificates and cloud services, so a cloud vendor should inventory the encryption in its product, hosting and providers now and plan the move, because federal contractors are covered first and state and local security questionnaires will follow.",
+     "jurisdiction": "US federal",
+     "type": "guidance",
+     "officialName": "CISA, USG Follow-Up Joint Statement on Post Quantum Cryptography",
+     "officialUrl": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+     "coverageName": "Cybersecurity Dive",
+     "coverageUrl": "https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/",
+     "date": "2027-12-31"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2027-01-01",
+     "text": "The Export Controls Modernization Act (S. 6088) becomes law without the President's signature; it was presented to him Dec. 21.",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act take effect, with final rules on Jan. 14; the attorney general says government entities are not covered and ADMT Act enforcement waits three months.",
+     "url": "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "New York's RAISE Act takes effect; large frontier AI developers must file a disclosure statement and register with the Department of Financial Services.",
+     "url": "https://www.dfs.ny.gov/digit/Frontier-Developers"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "California CCPA rules on automated decision-making technology apply to covered businesses using it for significant decisions.",
+     "url": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Washington's AI companion chatbot law (ESHB 2225) takes effect.",
+     "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm"
+    },
+    {
+     "date": "2027-02-01",
+     "text": "Approximate comment deadline and public hearing on Illinois' proposed rules for notice of AI use in employment decisions.",
+     "url": "https://www.duanemorris.com/alerts/illinois_proposes_rules_implementing_ai_notice_requirements_employers_1226.html"
+    },
+    {
+     "date": "2027-02-09",
+     "text": "House Energy and Commerce hearing with the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX on AI rules.",
+     "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    },
+    {
+     "date": "2027-12-31",
+     "text": "NIST disallows elliptic curves under 384 bits, including P-256 and Ed25519, for organizations that follow its standards, except for legacy uses.",
+     "url": "https://csrc.nist.gov/projects/crypto-transitions"
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "topLine": "The incoming House Energy and Commerce chairman has called the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX to testify Feb. 9, and five governors set out shared rules for frontier AI developers. Goodpointe should expect its model providers to face new safety and liability rules from Congress and the states in 2027.",
    "summary": [

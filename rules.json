@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "overview": [
     "Keep DeepSeek out of products and off work devices. Federal agencies, the Defense Department, Texas and several other states ban it, and government buyers ask for that in writing.",
     "Most state AI laws target decisions about people, such as hiring. Pavement and asset scoring is likely outside them, but AI used in Goodpointe's own hiring can be covered in Illinois, Colorado and California.",
@@ -108,7 +108,7 @@
       "impact": "Applies when working for Minnesota state agencies such as MnDOT, not directly to cities or counties. Expect Minnesota public buyers to ask how AI features handle protected data and whether the AI service is approved.",
       "officialName": "Minnesota IT Services, Public Artificial Intelligence Services Security Standard",
       "officialUrl": "https://mn.gov/mnit/government/policies/security/ai-standard/",
-      "checked": "2026-12-24"
+      "checked": "2026-12-31"
     },
     {
       "id": "mn-mndot-it-003-generative-ai-standard",
@@ -140,7 +140,7 @@
       "impact": "Goodpointe is likely under the threshold or within the small business exemption, and its government customers are exempt. Confirm that with counsel once, and recheck if a product starts holding data about residents.",
       "officialName": "Minnesota Statutes 325M.12 (applicability) and 325M.14 (consumer rights)",
       "officialUrl": "https://www.revisor.mn.gov/statutes/cite/325M.14",
-      "checked": "2026-12-24"
+      "checked": "2026-12-31"
     },
     {
       "id": "co-sb26-189-automated-decision-making",
@@ -177,7 +177,7 @@
       "officialUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
       "coverageName": "Greenberg Traurig, TRAIGA: Key Provisions",
       "coverageUrl": "https://www.gtlaw.com/en/insights/2025/6/traiga-key-provisions-of-texas-new-artificial-intelligence-governance-act",
-      "checked": "2026-12-24"
+      "checked": "2026-12-31"
     },
     {
       "id": "ca-ccpa-admt-regulations",
@@ -195,7 +195,7 @@
       "officialUrl": "https://cppa.ca.gov/regulations/ccpa_updates.html",
       "coverageName": "Ogletree Deakins, Deadline Approaches for California ADMT Rules (National Law Review, Nov 2026)",
       "coverageUrl": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology",
-      "checked": "2026-12-24"
+      "checked": "2026-12-31"
     },
     {
       "id": "ca-cdt-tl-26-04-genai-procurement",
@@ -567,6 +567,25 @@
       "officialName": "GovRAMP AI Security Task Force",
       "officialUrl": "https://govramp.org/ai-security-task-force",
       "checked": "2026-12-29"
+    },
+    {
+      "id": "tools-us-pqc-transition-ai-crypto-findings",
+      "role": "building",
+      "topic": "other",
+      "group": "AI tools and models",
+      "title": "US guidance to retire encryption at risk from AI findings, and NIST's transition dates",
+      "jurisdiction": "US federal",
+      "kind": "guidance",
+      "status": "in_force",
+      "effective": "2026-12-30",
+      "summary": "A Dec. 30, 2026 statement from ODNI, ONCD, NSA, CISA and NIST says AI-lab math findings put some public key cryptography at risk: mitigate DSA, deprecated Diffie-Hellman groups and pairing-based cryptography now, and move off P-256 and Ed25519 quickly. NIST disallows curves under 384 bits after Dec. 31, 2027, and all quantum-vulnerable public-key algorithms after 2032.",
+      "impact": "Inventory the encryption in ICON, its hosting and its providers, and plan the move to NIST post-quantum or P-384 algorithms before 2028. Expect government security questionnaires to ask for that plan.",
+      "officialName": "CISA, USG Follow-Up Joint Statement on Post Quantum Cryptography; NIST Crypto Transitions page",
+      "officialUrl": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+      "coverageName": "Cybersecurity Dive",
+      "coverageUrl": "https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/",
+      "checked": "2026-12-31",
+      "changed": "2026-12-31"
     }
   ]
 }
